@@ -18,6 +18,8 @@ From the repository root, use the project's Python environment. The review was v
 
 Open the [cached demonstration notebook](notebooks/CSE480_10_Milestone1_Cached_Demo.ipynb) with Python 3.11+, NumPy, and threadpoolctl. It covers all five result tables. Table 1.3a recomputes all 72 VAL accuracy and macro-F1 pairs using cached TRAIN and VAL vectors. The other tables display saved report evidence, including supplementary TEST scores, confusion-matrix paths, and scoped timing and memory measurements. For Colab, select a CPU runtime and set the working directory to a project copy with the Git LFS caches downloaded. Historical extraction notebooks 01–09 may require Colab/Drive, Torch and TorchVision.
 
+The [interactive inference notebook](notebooks/CSE480_11_Interactive_Live_Inference_Demo.ipynb) explains a cached VAL prediction or classifies one new photo. Mode A runs offline with the project caches, NumPy, Pillow, Matplotlib, and threadpoolctl. An optional Oxford image directory or archive supplies thumbnails. Mode B adds PyTorch, TorchVision, and the official ViT-B/16 IMAGENET1K_V1 checkpoint. In Colab, set `PROJECT_DIR` to the extracted project or Git LFS checkout and select **Colab upload** in the Mode B controls.
+
 To regenerate the review CSV and figures from the saved inputs, run:
 
 ```powershell
