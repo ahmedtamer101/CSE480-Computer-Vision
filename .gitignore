@@ -1,0 +1,35 @@
+﻿# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter and testing caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files and archives
+*.log
+*.zip
+*.7z
+*.rar
+temp/
+tmp/
+
+# Downloaded raw datasets
+data/
+dataset/
+datasets/

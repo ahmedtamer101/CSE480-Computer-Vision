@@ -1,0 +1,1507 @@
+{
+  "lock_sha256": "3e504421dedeb1a4571f105ac2f1620d737ff9985391525df9656fd82f687689",
+  "cases": [
+    {
+      "case_id": "color__1nn",
+      "feature_key": "color",
+      "variant": "1nn",
+      "feature_count": 90,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_color.npy",
+          "features/y_train_color.npy"
+        ],
+        "val": [
+          "features/X_val_color.npy",
+          "features/y_val_color.npy"
+        ],
+        "test": [
+          "features/X_test_color.npy",
+          "features/y_test_color.npy"
+        ]
+      },
+      "VAL_accuracy": 0.12771739130434784,
+      "VAL_macro_F1": 0.12103927158205466,
+      "VAL_prediction_s": 0.24118610000004992,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "color__knn",
+      "feature_key": "color",
+      "variant": "knn",
+      "feature_count": 90,
+      "K": 3,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_color.npy",
+          "features/y_train_color.npy"
+        ],
+        "val": [
+          "features/X_val_color.npy",
+          "features/y_val_color.npy"
+        ],
+        "test": [
+          "features/X_test_color.npy",
+          "features/y_test_color.npy"
+        ]
+      },
+      "VAL_accuracy": 0.13722826086956522,
+      "VAL_macro_F1": 0.13176067002759434,
+      "VAL_prediction_s": 0.15431990000070073,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "lbp__1nn",
+      "feature_key": "lbp",
+      "variant": "1nn",
+      "feature_count": 170,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_revision_v2/X_train_lbp.npy",
+          "features/milestone1_revision_v2/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_revision_v2/X_val_lbp.npy",
+          "features/milestone1_revision_v2/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_revision_v2/test_only/X_test_lbp.npy",
+          "features/milestone1_revision_v2/test_only/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.13451086956521738,
+      "VAL_macro_F1": 0.1280180517151149,
+      "VAL_prediction_s": 0.3577845999971032,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "lbp__knn",
+      "feature_key": "lbp",
+      "variant": "knn",
+      "feature_count": 170,
+      "K": 5,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_revision_v2/X_train_lbp.npy",
+          "features/milestone1_revision_v2/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_revision_v2/X_val_lbp.npy",
+          "features/milestone1_revision_v2/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_revision_v2/test_only/X_test_lbp.npy",
+          "features/milestone1_revision_v2/test_only/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.14402173913043478,
+      "VAL_macro_F1": 0.13842229858216862,
+      "VAL_prediction_s": 0.41026830000191694,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "glcm__1nn",
+      "feature_key": "glcm",
+      "variant": "1nn",
+      "feature_count": 48,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.06657608695652174,
+      "VAL_macro_F1": 0.06739352896068754,
+      "VAL_prediction_s": 0.17441859999962617,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "glcm__knn",
+      "feature_key": "glcm",
+      "variant": "knn",
+      "feature_count": 48,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_glcm.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.08559782608695653,
+      "VAL_macro_F1": 0.07636297977953392,
+      "VAL_prediction_s": 0.11791619999712566,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "hog__1nn",
+      "feature_key": "hog",
+      "variant": "1nn",
+      "feature_count": 1764,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_hog.npy",
+          "features/y_train_hog.npy"
+        ],
+        "val": [
+          "features/X_val_hog.npy",
+          "features/y_val_hog.npy"
+        ],
+        "test": [
+          "features/X_test_hog.npy",
+          "features/y_test_hog.npy"
+        ]
+      },
+      "VAL_accuracy": 0.06385869565217392,
+      "VAL_macro_F1": 0.06469934448980066,
+      "VAL_prediction_s": 5.561609100004716,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "hog__knn",
+      "feature_key": "hog",
+      "variant": "knn",
+      "feature_count": 1764,
+      "K": 5,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_hog.npy",
+          "features/y_train_hog.npy"
+        ],
+        "val": [
+          "features/X_val_hog.npy",
+          "features/y_val_hog.npy"
+        ],
+        "test": [
+          "features/X_test_hog.npy",
+          "features/y_test_hog.npy"
+        ]
+      },
+      "VAL_accuracy": 0.12771739130434784,
+      "VAL_macro_F1": 0.12017503987428971,
+      "VAL_prediction_s": 0.2554402999958256,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "hog_pooled__1nn",
+      "feature_key": "hog_pooled",
+      "variant": "1nn",
+      "feature_count": 144,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_hog_pooled.npy",
+          "features/y_train_hog_pooled.npy"
+        ],
+        "val": [
+          "features/X_val_hog_pooled.npy",
+          "features/y_val_hog_pooled.npy"
+        ],
+        "test": [
+          "features/X_test_hog_pooled.npy",
+          "features/y_test_hog_pooled.npy"
+        ]
+      },
+      "VAL_accuracy": 0.08831521739130435,
+      "VAL_macro_F1": 0.08844790669691763,
+      "VAL_prediction_s": 0.30347920000349404,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "hog_pooled__knn",
+      "feature_key": "hog_pooled",
+      "variant": "knn",
+      "feature_count": 144,
+      "K": 9,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_hog_pooled.npy",
+          "features/y_train_hog_pooled.npy"
+        ],
+        "val": [
+          "features/X_val_hog_pooled.npy",
+          "features/y_val_hog_pooled.npy"
+        ],
+        "test": [
+          "features/X_test_hog_pooled.npy",
+          "features/y_test_hog_pooled.npy"
+        ]
+      },
+      "VAL_accuracy": 0.09510869565217392,
+      "VAL_macro_F1": 0.09263771839456766,
+      "VAL_prediction_s": 0.12365319999662461,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_handcrafted__1nn",
+      "feature_key": "all_handcrafted",
+      "variant": "1nn",
+      "feature_count": 2216,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.11548913043478261,
+      "VAL_macro_F1": 0.1110199773274537,
+      "VAL_prediction_s": 6.9262576999972225,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_handcrafted__knn",
+      "feature_key": "all_handcrafted",
+      "variant": "knn",
+      "feature_count": 2216,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.15896739130434784,
+      "VAL_macro_F1": 0.1505370753413847,
+      "VAL_prediction_s": 0.2916944999960833,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_handcrafted__mrmr_20",
+      "feature_key": "all_handcrafted",
+      "variant": "mrmr_20",
+      "feature_count": 20,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        154,
+        2097,
+        33,
+        1272,
+        1368,
+        420,
+        206,
+        86,
+        1667,
+        200,
+        644,
+        16,
+        196,
+        994,
+        292,
+        194,
+        153,
+        25,
+        400,
+        161
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.10733695652173914,
+      "VAL_macro_F1": 0.10304240442263046,
+      "VAL_prediction_s": 0.11690600000292761,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_handcrafted__mrmr_50",
+      "feature_key": "all_handcrafted",
+      "variant": "mrmr_50",
+      "feature_count": 50,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        154,
+        2097,
+        33,
+        1272,
+        1368,
+        420,
+        206,
+        86,
+        1667,
+        200,
+        644,
+        16,
+        196,
+        994,
+        292,
+        194,
+        153,
+        25,
+        400,
+        161,
+        192,
+        2092,
+        284,
+        72,
+        900,
+        203,
+        2197,
+        84,
+        202,
+        630,
+        2084,
+        164,
+        73,
+        151,
+        156,
+        918,
+        21,
+        2128,
+        193,
+        2156,
+        208,
+        2083,
+        291,
+        150,
+        87,
+        2096,
+        204,
+        92,
+        1479,
+        26
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.15760869565217392,
+      "VAL_macro_F1": 0.14681550917936909,
+      "VAL_prediction_s": 0.11428530000557657,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_handcrafted__mrmr_100",
+      "feature_key": "all_handcrafted",
+      "variant": "mrmr_100",
+      "feature_count": 100,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        154,
+        2097,
+        33,
+        1272,
+        1368,
+        420,
+        206,
+        86,
+        1667,
+        200,
+        644,
+        16,
+        196,
+        994,
+        292,
+        194,
+        153,
+        25,
+        400,
+        161,
+        192,
+        2092,
+        284,
+        72,
+        900,
+        203,
+        2197,
+        84,
+        202,
+        630,
+        2084,
+        164,
+        73,
+        151,
+        156,
+        918,
+        21,
+        2128,
+        193,
+        2156,
+        208,
+        2083,
+        291,
+        150,
+        87,
+        2096,
+        204,
+        92,
+        1479,
+        26,
+        508,
+        163,
+        302,
+        191,
+        1927,
+        1269,
+        816,
+        607,
+        1138,
+        17,
+        75,
+        162,
+        159,
+        285,
+        2155,
+        169,
+        747,
+        1466,
+        166,
+        190,
+        236,
+        1750,
+        608,
+        306,
+        82,
+        2118,
+        160,
+        2088,
+        24,
+        199,
+        290,
+        152,
+        760,
+        977,
+        88,
+        201,
+        157,
+        1387,
+        458,
+        882,
+        36,
+        2007,
+        209,
+        303,
+        481,
+        1954,
+        634,
+        1264,
+        1682,
+        280
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_handcrafted.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.17527173913043478,
+      "VAL_macro_F1": 0.16343923189006362,
+      "VAL_prediction_s": 0.11836829999811016,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "vit__1nn",
+      "feature_key": "vit",
+      "variant": "1nn",
+      "feature_count": 768,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_vit.npy",
+          "features/y_train_vit.npy"
+        ],
+        "val": [
+          "features/X_val_vit.npy",
+          "features/y_val_vit.npy"
+        ],
+        "test": [
+          "features/X_test_vit.npy",
+          "features/y_test_vit.npy"
+        ]
+      },
+      "VAL_accuracy": 0.9116847826086957,
+      "VAL_macro_F1": 0.9125573392831644,
+      "VAL_prediction_s": 2.3384020000012242,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "vit__knn",
+      "feature_key": "vit",
+      "variant": "knn",
+      "feature_count": 768,
+      "K": 9,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_vit.npy",
+          "features/y_train_vit.npy"
+        ],
+        "val": [
+          "features/X_val_vit.npy",
+          "features/y_val_vit.npy"
+        ],
+        "test": [
+          "features/X_test_vit.npy",
+          "features/y_test_vit.npy"
+        ]
+      },
+      "VAL_accuracy": 0.9252717391304348,
+      "VAL_macro_F1": 0.9251010235443834,
+      "VAL_prediction_s": 0.17055519999848912,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "vit__mrmr_20",
+      "feature_key": "vit",
+      "variant": "mrmr_20",
+      "feature_count": 20,
+      "K": 9,
+      "distance": "cosine",
+      "columns": [
+        256,
+        7,
+        184,
+        688,
+        51,
+        313,
+        607,
+        84,
+        196,
+        506,
+        24,
+        396,
+        519,
+        582,
+        387,
+        177,
+        99,
+        611,
+        543,
+        596
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_vit.npy",
+          "features/y_train_vit.npy"
+        ],
+        "val": [
+          "features/X_val_vit.npy",
+          "features/y_val_vit.npy"
+        ],
+        "test": [
+          "features/X_test_vit.npy",
+          "features/y_test_vit.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8152173913043478,
+      "VAL_macro_F1": 0.8110495778181598,
+      "VAL_prediction_s": 0.11394959999597631,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "vit__mrmr_50",
+      "feature_key": "vit",
+      "variant": "mrmr_50",
+      "feature_count": 50,
+      "K": 9,
+      "distance": "cosine",
+      "columns": [
+        256,
+        7,
+        184,
+        688,
+        51,
+        313,
+        607,
+        84,
+        196,
+        506,
+        24,
+        396,
+        519,
+        582,
+        387,
+        177,
+        99,
+        611,
+        543,
+        596,
+        403,
+        367,
+        680,
+        332,
+        663,
+        91,
+        576,
+        698,
+        683,
+        581,
+        525,
+        406,
+        266,
+        169,
+        555,
+        547,
+        6,
+        108,
+        409,
+        232,
+        233,
+        566,
+        447,
+        306,
+        759,
+        171,
+        764,
+        696,
+        483,
+        694
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_vit.npy",
+          "features/y_train_vit.npy"
+        ],
+        "val": [
+          "features/X_val_vit.npy",
+          "features/y_val_vit.npy"
+        ],
+        "test": [
+          "features/X_test_vit.npy",
+          "features/y_test_vit.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8967391304347826,
+      "VAL_macro_F1": 0.8959342768751073,
+      "VAL_prediction_s": 0.1157463000054122,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "vit__mrmr_100",
+      "feature_key": "vit",
+      "variant": "mrmr_100",
+      "feature_count": 100,
+      "K": 9,
+      "distance": "cosine",
+      "columns": [
+        256,
+        7,
+        184,
+        688,
+        51,
+        313,
+        607,
+        84,
+        196,
+        506,
+        24,
+        396,
+        519,
+        582,
+        387,
+        177,
+        99,
+        611,
+        543,
+        596,
+        403,
+        367,
+        680,
+        332,
+        663,
+        91,
+        576,
+        698,
+        683,
+        581,
+        525,
+        406,
+        266,
+        169,
+        555,
+        547,
+        6,
+        108,
+        409,
+        232,
+        233,
+        566,
+        447,
+        306,
+        759,
+        171,
+        764,
+        696,
+        483,
+        694,
+        708,
+        583,
+        713,
+        752,
+        201,
+        675,
+        264,
+        640,
+        408,
+        365,
+        413,
+        203,
+        459,
+        137,
+        115,
+        311,
+        676,
+        612,
+        17,
+        411,
+        182,
+        414,
+        211,
+        498,
+        338,
+        548,
+        501,
+        104,
+        48,
+        490,
+        457,
+        455,
+        453,
+        252,
+        132,
+        481,
+        693,
+        433,
+        528,
+        682,
+        269,
+        159,
+        143,
+        335,
+        14,
+        670,
+        460,
+        500,
+        120,
+        80
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_vit.npy",
+          "features/y_train_vit.npy"
+        ],
+        "val": [
+          "features/X_val_vit.npy",
+          "features/y_val_vit.npy"
+        ],
+        "test": [
+          "features/X_test_vit.npy",
+          "features/y_test_vit.npy"
+        ]
+      },
+      "VAL_accuracy": 0.9035326086956522,
+      "VAL_macro_F1": 0.9029129462167514,
+      "VAL_prediction_s": 0.11905669999396196,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "sift_bovw_200__1nn",
+      "feature_key": "sift_bovw_200",
+      "variant": "1nn",
+      "feature_count": 200,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_sift_bovw_200.npy",
+          "features/y_train_sift_bovw_200.npy"
+        ],
+        "val": [
+          "features/X_val_sift_bovw_200.npy",
+          "features/y_val_sift_bovw_200.npy"
+        ],
+        "test": [
+          "features/X_test_sift_bovw_200.npy",
+          "features/y_test_sift_bovw_200.npy"
+        ]
+      },
+      "VAL_accuracy": 0.07201086956521739,
+      "VAL_macro_F1": 0.06970152110641366,
+      "VAL_prediction_s": 0.3774847000022419,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "sift_bovw_200__knn",
+      "feature_key": "sift_bovw_200",
+      "variant": "knn",
+      "feature_count": 200,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/X_train_sift_bovw_200.npy",
+          "features/y_train_sift_bovw_200.npy"
+        ],
+        "val": [
+          "features/X_val_sift_bovw_200.npy",
+          "features/y_val_sift_bovw_200.npy"
+        ],
+        "test": [
+          "features/X_test_sift_bovw_200.npy",
+          "features/y_test_sift_bovw_200.npy"
+        ]
+      },
+      "VAL_accuracy": 0.12228260869565218,
+      "VAL_macro_F1": 0.113520623102,
+      "VAL_prediction_s": 0.12678470000537345,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "sift_bovw_200__mrmr_20",
+      "feature_key": "sift_bovw_200",
+      "variant": "mrmr_20",
+      "feature_count": 20,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        182,
+        64,
+        157,
+        36,
+        187,
+        83,
+        58,
+        140,
+        15,
+        63,
+        147,
+        122,
+        108,
+        80,
+        173,
+        4,
+        116,
+        17,
+        65,
+        168
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_sift_bovw_200.npy",
+          "features/y_train_sift_bovw_200.npy"
+        ],
+        "val": [
+          "features/X_val_sift_bovw_200.npy",
+          "features/y_val_sift_bovw_200.npy"
+        ],
+        "test": [
+          "features/X_test_sift_bovw_200.npy",
+          "features/y_test_sift_bovw_200.npy"
+        ]
+      },
+      "VAL_accuracy": 0.06114130434782609,
+      "VAL_macro_F1": 0.05789210317153631,
+      "VAL_prediction_s": 0.11329439999826718,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "sift_bovw_200__mrmr_50",
+      "feature_key": "sift_bovw_200",
+      "variant": "mrmr_50",
+      "feature_count": 50,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        182,
+        64,
+        157,
+        36,
+        187,
+        83,
+        58,
+        140,
+        15,
+        63,
+        147,
+        122,
+        108,
+        80,
+        173,
+        4,
+        116,
+        17,
+        65,
+        168,
+        96,
+        33,
+        106,
+        100,
+        71,
+        121,
+        28,
+        193,
+        11,
+        141,
+        30,
+        61,
+        114,
+        186,
+        66,
+        138,
+        162,
+        137,
+        49,
+        69,
+        159,
+        161,
+        154,
+        148,
+        167,
+        47,
+        118,
+        197,
+        109,
+        113
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_sift_bovw_200.npy",
+          "features/y_train_sift_bovw_200.npy"
+        ],
+        "val": [
+          "features/X_val_sift_bovw_200.npy",
+          "features/y_val_sift_bovw_200.npy"
+        ],
+        "test": [
+          "features/X_test_sift_bovw_200.npy",
+          "features/y_test_sift_bovw_200.npy"
+        ]
+      },
+      "VAL_accuracy": 0.08831521739130435,
+      "VAL_macro_F1": 0.07909964344702408,
+      "VAL_prediction_s": 0.11444150000170339,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "sift_bovw_200__mrmr_100",
+      "feature_key": "sift_bovw_200",
+      "variant": "mrmr_100",
+      "feature_count": 100,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        182,
+        64,
+        157,
+        36,
+        187,
+        83,
+        58,
+        140,
+        15,
+        63,
+        147,
+        122,
+        108,
+        80,
+        173,
+        4,
+        116,
+        17,
+        65,
+        168,
+        96,
+        33,
+        106,
+        100,
+        71,
+        121,
+        28,
+        193,
+        11,
+        141,
+        30,
+        61,
+        114,
+        186,
+        66,
+        138,
+        162,
+        137,
+        49,
+        69,
+        159,
+        161,
+        154,
+        148,
+        167,
+        47,
+        118,
+        197,
+        109,
+        113,
+        51,
+        139,
+        31,
+        152,
+        41,
+        146,
+        176,
+        172,
+        92,
+        151,
+        24,
+        91,
+        62,
+        130,
+        94,
+        3,
+        178,
+        56,
+        160,
+        40,
+        16,
+        44,
+        189,
+        129,
+        153,
+        6,
+        35,
+        1,
+        165,
+        55,
+        99,
+        158,
+        37,
+        181,
+        77,
+        13,
+        18,
+        43,
+        111,
+        32,
+        191,
+        194,
+        98,
+        68,
+        25,
+        21,
+        89,
+        74,
+        145,
+        85
+      ],
+      "paths": {
+        "train": [
+          "features/X_train_sift_bovw_200.npy",
+          "features/y_train_sift_bovw_200.npy"
+        ],
+        "val": [
+          "features/X_val_sift_bovw_200.npy",
+          "features/y_val_sift_bovw_200.npy"
+        ],
+        "test": [
+          "features/X_test_sift_bovw_200.npy",
+          "features/y_test_sift_bovw_200.npy"
+        ]
+      },
+      "VAL_accuracy": 0.09103260869565218,
+      "VAL_macro_F1": 0.08277252588520409,
+      "VAL_prediction_s": 0.11945640000340063,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_features__1nn",
+      "feature_key": "all_features",
+      "variant": "1nn",
+      "feature_count": 3184,
+      "K": 1,
+      "distance": "euclidean",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.7309782608695652,
+      "VAL_macro_F1": 0.7225410598938028,
+      "VAL_prediction_s": 10.247577499998442,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_features__knn",
+      "feature_key": "all_features",
+      "variant": "knn",
+      "feature_count": 3184,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8396739130434783,
+      "VAL_macro_F1": 0.8376336993259236,
+      "VAL_prediction_s": 0.36616959999810206,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_features__mrmr_20",
+      "feature_key": "all_features",
+      "variant": "mrmr_20",
+      "feature_count": 20,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        2472,
+        2223,
+        2400,
+        2904,
+        2267,
+        2529,
+        2823,
+        2300,
+        2412,
+        2722,
+        2240,
+        2612,
+        2735,
+        2798,
+        2603,
+        2393,
+        2315,
+        2827,
+        2759,
+        2812
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8233695652173914,
+      "VAL_macro_F1": 0.8207448314793836,
+      "VAL_prediction_s": 0.11246569999639178,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_features__mrmr_50",
+      "feature_key": "all_features",
+      "variant": "mrmr_50",
+      "feature_count": 50,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        2472,
+        2223,
+        2400,
+        2904,
+        2267,
+        2529,
+        2823,
+        2300,
+        2412,
+        2722,
+        2240,
+        2612,
+        2735,
+        2798,
+        2603,
+        2393,
+        2315,
+        2827,
+        2759,
+        2812,
+        2619,
+        2583,
+        2896,
+        2548,
+        2879,
+        2307,
+        2792,
+        2914,
+        2899,
+        2797,
+        2741,
+        2622,
+        2482,
+        2385,
+        2771,
+        2763,
+        2222,
+        2324,
+        2625,
+        2448,
+        2449,
+        2782,
+        2663,
+        2522,
+        2975,
+        2387,
+        2980,
+        2912,
+        2699,
+        2910
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8913043478260869,
+      "VAL_macro_F1": 0.8908153160890456,
+      "VAL_prediction_s": 0.11457930000324268,
+      "archived_test_reused": false
+    },
+    {
+      "case_id": "all_features__mrmr_100",
+      "feature_key": "all_features",
+      "variant": "mrmr_100",
+      "feature_count": 100,
+      "K": 15,
+      "distance": "cosine",
+      "columns": [
+        2472,
+        2223,
+        2400,
+        2904,
+        2267,
+        2529,
+        2823,
+        2300,
+        2412,
+        2722,
+        2240,
+        2612,
+        2735,
+        2798,
+        2603,
+        2393,
+        2315,
+        2827,
+        2759,
+        2812,
+        2619,
+        2583,
+        2896,
+        2548,
+        2879,
+        2307,
+        2792,
+        2914,
+        2899,
+        2797,
+        2741,
+        2622,
+        2482,
+        2385,
+        2771,
+        2763,
+        2222,
+        2324,
+        2625,
+        2448,
+        2449,
+        2782,
+        2663,
+        2522,
+        2975,
+        2387,
+        2980,
+        2912,
+        2699,
+        2910,
+        2924,
+        2799,
+        2929,
+        2968,
+        2417,
+        2891,
+        2480,
+        2856,
+        2624,
+        2581,
+        2629,
+        2419,
+        2675,
+        2353,
+        2331,
+        2527,
+        2892,
+        2828,
+        2233,
+        2627,
+        2398,
+        2630,
+        2427,
+        2714,
+        2554,
+        2764,
+        2717,
+        2320,
+        2264,
+        2706,
+        2673,
+        2671,
+        2669,
+        2468,
+        2348,
+        2697,
+        2909,
+        2649,
+        2744,
+        2898,
+        2485,
+        2375,
+        2359,
+        2551,
+        2230,
+        2886,
+        2676,
+        2716,
+        2336,
+        2296
+      ],
+      "paths": {
+        "train": [
+          "features/milestone1_comprehensive_v3/X_train_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_train.npy"
+        ],
+        "val": [
+          "features/milestone1_comprehensive_v3/X_val_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_val.npy"
+        ],
+        "test": [
+          "features/milestone1_comprehensive_v3/X_test_all_features.npy",
+          "features/milestone1_comprehensive_v3/y_test.npy"
+        ]
+      },
+      "VAL_accuracy": 0.8953804347826086,
+      "VAL_macro_F1": 0.8947307800829937,
+      "VAL_prediction_s": 0.11891950000426732,
+      "archived_test_reused": false
+    }
+  ]
+}

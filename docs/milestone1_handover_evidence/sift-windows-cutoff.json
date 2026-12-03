@@ -1,0 +1,3916 @@
+﻿{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "opencv": "5.0.0",
+  "sklearn": "1.6.1",
+  "opencv_build": "\nGeneral configuration for OpenCV 5.0.0 =====================================\n  Version control:               5.0.0\n\n  Platform:\n    Timestamp:                   2026-07-01T09:07:40Z\n    Host:                        Windows 10.0.20348 AMD64\n    CMake:                       4.3.2\n    CMake generator:             Visual Studio 17 2022\n    CMake build tool:            C:/Program Files/Microsoft Visual Studio/2022/Enterprise/MSBuild/Current/Bin/amd64/MSBuild.exe\n    MSVC:                        1944\n    Configuration:               Debug Release\n    Algorithm Hint:              ALGO_HINT_ACCURATE\n\n  CPU/HW features:\n    Baseline:                    SSE SSE2 SSE3\n      requested:                 SSE3\n    Dispatched code generation:  SSE4_1 SSE4_2 AVX FP16 AVX2 AVX512_SKX\n      SSE4_1 (18 files):         + SSSE3 SSE4_1\n      SSE4_2 (1 files):          + SSSE3 SSE4_1 POPCNT SSE4_2\n      AVX (17 files):            + SSSE3 SSE4_1 POPCNT SSE4_2 AVX\n      FP16 (0 files):            + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16\n      AVX2 (49 files):           + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3\n      AVX512_SKX (9 files):      + SSSE3 SSE4_1 POPCNT SSE4_2 AVX FP16 AVX2 FMA3 AVX_512F AVX512_COMMON AVX512_SKX\n\n  C/C++:\n    Built as dynamic libs?:      NO\n    C++ standard:                17\n    C++ Compiler:                C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe  (ver 19.44.35228.0)\n    C++ flags (Release):         /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819 /MP  /O2 /Ob2 /DNDEBUG \n    C++ flags (Debug):           /DWIN32 /D_WINDOWS /W4 /GR  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise    /EHa /wd4127 /wd4251 /wd4324 /wd4275 /wd4512 /wd4589 /wd4819 /MP  /Zi /Ob0 /Od /RTC1 \n    C Compiler:                  C:/Program Files/Microsoft Visual Studio/2022/Enterprise/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe\n    C flags (Release):           /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise    /MP   /O2 /Ob2 /DNDEBUG \n    C flags (Debug):             /DWIN32 /D_WINDOWS /W3  /D _CRT_SECURE_NO_DEPRECATE /D _CRT_NONSTDC_NO_DEPRECATE /D _SCL_SECURE_NO_WARNINGS /Gy /bigobj /Oi  /fp:precise    /MP /Zi /Ob0 /Od /RTC1 \n    Linker flags (Release):      /machine:x64  /NODEFAULTLIB:atlthunk.lib /INCREMENTAL:NO  /NODEFAULTLIB:libcmtd.lib /NODEFAULTLIB:libcpmtd.lib /NODEFAULTLIB:msvcrtd.lib\n    Linker flags (Debug):        /machine:x64  /NODEFAULTLIB:atlthunk.lib /debug /INCREMENTAL  /NODEFAULTLIB:libcmt.lib /NODEFAULTLIB:libcpmt.lib /NODEFAULTLIB:msvcrt.lib\n    ccache:                      NO\n    Precompiled headers:         YES\n    Extra dependencies:          comctl32 gdi32 ole32 setupapi ws2_32\n    3rdparty dependencies:       ittnotify libprotobuf libjpeg-turbo libwebp libpng libtiff libopenjp2 zlib libclapack ipphal ippiw ippicv\n\n  OpenCV modules:\n    To be built:                 calib core dnn features flann geometry highgui imgcodecs imgproc objdetect photo ptcloud python3 stereo stitching video videoio\n    Disabled:                    java world\n    Disabled by dependency:      -\n    Unavailable:                 ts\n    Applications:                -\n    Documentation:               NO\n    Non-free algorithms:         NO\n\n  Windows RT support:            NO\n\n  GUI:                           NONE\n    VTK support:                 NO\n    Built-in Unicode font:       YES\n\n  Media I/O: \n    ZLib:                        build (ver 1.3.2)\n    JPEG:                        build-libjpeg-turbo (ver 3.1.2-70)\n      SIMD Support Request:      YES\n      SIMD Support:              YES\n    WEBP:                        build (ver decoder: 0x0210, encoder: 0x0210, demux: 0x0107)\n    AVIF:                        NO\n    PNG:                         build (ver 1.6.57)\n      SIMD Support Request:      YES\n      SIMD Support:              YES (Intel SSE)\n      Metadata Support:          EXIF XMP ICC cICP\n    TIFF:                        build (ver 42 - 4.7.1)\n    JPEG 2000:                   build (ver 2.5.3)\n    OpenEXR:                     NO\n    GIF:                         YES\n    HDR:                         YES\n    SUNRASTER:                   YES\n    PXM:                         YES\n    PFM:                         YES\n\n  Video I/O:\n    FFMPEG:                      YES (prebuilt binaries)\n      avcodec:                   YES (61.19.100)\n      avformat:                  YES (61.7.100)\n      avutil:                    YES (59.39.100)\n      swscale:                   YES (8.3.100)\n      avdevice:                  NO\n    GStreamer:                   NO\n    DirectShow:                  YES\n    Orbbec:                      NO\n\n  Parallel framework:            Concurrency\n\n  Trace:                         YES (with Intel ITT(3.25.4))\n\n  Other third-party libraries:\n    Intel IPP:                   2026.0.0 [2026.0.0]\n           at:                   D:/a/opencv-python/opencv-python/_skbuild/win-amd64-3.9/cmake-build/3rdparty/ippicv/ippicv_win/icv\n    Intel IPP IW:                sources (2026.0.0)\n              at:                D:/a/opencv-python/opencv-python/_skbuild/win-amd64-3.9/cmake-build/3rdparty/ippicv/ippicv_win/iw\n    Lapack:                      YES (Built-In libclapack)\n    DNN MLAS:                    NO (no ASM compiler available for AMD64)\n    Eigen:                       NO\n    Custom HAL:                  YES (ipp (ver 0.0.1))\n    Protobuf:                    build (3.19.1)\n    Flatbuffers:                 builtin/3rdparty (25.9.23)\n\n  OpenCL:                        YES (NVD3D11)\n    Include path:                D:/a/opencv-python/opencv-python/opencv/3rdparty/include/opencl/1.2\n    Link libraries:              Dynamic load\n\n  ONNX Runtime:                  NO\n\n  Python 3:\n    Interpreter:                 C:/hostedtoolcache/windows/Python/3.9.13/x64/python.exe (ver 3.9.13)\n    Libraries:                   C:/hostedtoolcache/windows/Python/3.9.13/x64/libs/python39.lib (ver 3.9.13)\n    Limited API:                 YES (ver 0x03060000)\n    numpy:                       C:/hostedtoolcache/windows/Python/3.9.13/x64/lib/site-packages/numpy/_core/include (ver 2.0.2)\n    install path:                python/cv2/python-3\n\n  Python (for build):            C:\\hostedtoolcache\\windows\\Python\\3.9.13\\x64\\python.exe\n\n  Java:                          \n    ant:                         NO\n    Java:                        YES (ver 1.8.0.492)\n    JNI:                         C:/hostedtoolcache/windows/Java_Temurin-Hotspot_jdk/8.0.492-9/x64/include C:/hostedtoolcache/windows/Java_Temurin-Hotspot_jdk/8.0.492-9/x64/include/win32 C:/hostedtoolcache/windows/Java_Temurin-Hotspot_jdk/8.0.492-9/x64/include\n    Java wrappers:               NO\n    Java tests:                  NO\n\n  Install to:                    D:/a/opencv-python/opencv-python/_skbuild/win-amd64-3.9/cmake-install\n-----------------------------------------------------------------\n\n",
+  "counts": {
+    "rows": 2944,
+    "native_exact": 2805,
+    "geometric_exact": 2800,
+    "geometric_changes_native_histogram": 143,
+    "cutoff_ties": 286,
+    "native_mismatch_rows_with_exact_assignment_agreement": 139,
+    "native_mismatches_explained_by_cutoff_ties": 139
+  },
+  "native_descriptor_order_sha256": "dbdc5d982a1eeedd157875e65aa33509227bac59a7e0f67a4b4b566458ac8e98",
+  "geometric_descriptor_order_sha256": "3c38c2a888f5342dbb86d7e46939258c10b968b97009629b9a4da50bdb051604",
+  "histogram_sha256_in_archive_order": {
+    "native": "ea00ac9e9914e1b4dc1b4d78be2a77937aab780671f62c1db6d4cd89a33f939f",
+    "geometric": "73d8ce93c8774ae62938b867c69b8b35f087b1f1fe46892eebac5c334b3f3119"
+  },
+  "native_mismatches": [
+    {
+      "row": 2780,
+      "image": "leonberger_164",
+      "changed_bins": [
+        26,
+        43
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01498216949403286,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 49.510746002197266,
+          "y": 200.4287567138672,
+          "angle": 188.276123046875,
+          "word": 43,
+          "retained": true
+        },
+        {
+          "x": 49.510746002197266,
+          "y": 200.4287567138672,
+          "angle": 294.19110107421875,
+          "word": 26,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2837,
+      "image": "shiba_inu_175",
+      "changed_bins": [
+        147,
+        164
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019506502896547318,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 213.62701416015625,
+          "y": 58.82843780517578,
+          "angle": 299.7418518066406,
+          "word": 147,
+          "retained": true
+        },
+        {
+          "x": 213.62701416015625,
+          "y": 58.82843780517578,
+          "angle": 224.19454956054688,
+          "word": 164,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 545,
+      "image": "Bombay_107",
+      "changed_bins": [
+        6,
+        83
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0202398132532835,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 203.54937744140625,
+          "y": 78.36485290527344,
+          "angle": 149.4849395751953,
+          "word": 83,
+          "retained": true
+        },
+        {
+          "x": 203.54937744140625,
+          "y": 78.36485290527344,
+          "angle": 353.1169738769531,
+          "word": 6,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1008,
+      "image": "shiba_inu_156",
+      "changed_bins": [
+        92,
+        188
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0274554044008255,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 152.91842651367188,
+          "y": 12.390713691711426,
+          "angle": 73.837646484375,
+          "word": 92,
+          "retained": true
+        },
+        {
+          "x": 152.91842651367188,
+          "y": 12.390713691711426,
+          "angle": 324.46539306640625,
+          "word": 188,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2399,
+      "image": "american_pit_bull_terrier_172",
+      "changed_bins": [
+        20,
+        98
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019653113558888435,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 80.73599243164062,
+          "y": 104.19515228271484,
+          "angle": 313.9087829589844,
+          "word": 20,
+          "retained": true
+        },
+        {
+          "x": 80.73599243164062,
+          "y": 104.19515228271484,
+          "angle": 196.3263702392578,
+          "word": 98,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 580,
+      "image": "leonberger_142",
+      "changed_bins": [
+        86,
+        90
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014473030343651772,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 27.312509536743164,
+          "y": 194.01858520507812,
+          "angle": 210.75967407226562,
+          "word": 86,
+          "retained": true
+        },
+        {
+          "x": 27.312509536743164,
+          "y": 194.01858520507812,
+          "angle": 47.67919921875,
+          "word": 90,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 777,
+      "image": "beagle_183",
+      "changed_bins": [
+        98,
+        150
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.021505851298570633,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 185.88575744628906,
+          "y": 134.62466430664062,
+          "angle": 86.75894165039062,
+          "word": 98,
+          "retained": true
+        },
+        {
+          "x": 185.88575744628906,
+          "y": 134.62466430664062,
+          "angle": 167.65878295898438,
+          "word": 150,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "image": "boxer_156",
+      "changed_bins": [
+        112,
+        158
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.018517177551984787,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 11.924688339233398,
+          "y": 9.320618629455566,
+          "angle": 251.25454711914062,
+          "word": 112,
+          "retained": true
+        },
+        {
+          "x": 11.924688339233398,
+          "y": 9.320618629455566,
+          "angle": 31.28118896484375,
+          "word": 158,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1471,
+      "image": "havanese_165",
+      "changed_bins": [
+        54,
+        81
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02944505587220192,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 198.7030792236328,
+          "y": 177.50985717773438,
+          "angle": 70.884521484375,
+          "word": 81,
+          "retained": true
+        },
+        {
+          "x": 198.7030792236328,
+          "y": 177.50985717773438,
+          "angle": 258.2476806640625,
+          "word": 54,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1307,
+      "image": "British_Shorthair_101",
+      "changed_bins": [
+        162,
+        169
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01507091149687767,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 203.2521514892578,
+          "y": 215.3837432861328,
+          "angle": 182.64364624023438,
+          "word": 162,
+          "retained": true
+        },
+        {
+          "x": 203.2521514892578,
+          "y": 215.3837432861328,
+          "angle": 281.6173095703125,
+          "word": 169,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1288,
+      "image": "Egyptian_Mau_161",
+      "changed_bins": [
+        14,
+        115
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.02463175542652607,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 111.11640930175781,
+          "y": 129.02503967285156,
+          "angle": 43.7298583984375,
+          "word": 115,
+          "retained": true
+        },
+        {
+          "x": 111.11640930175781,
+          "y": 129.02503967285156,
+          "angle": 221.05191040039062,
+          "word": 14,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 166,
+      "image": "staffordshire_bull_terrier_112",
+      "changed_bins": [
+        23,
+        133
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.026154622435569763,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 60.03127670288086,
+          "y": 105.2912368774414,
+          "angle": 11.537628173828125,
+          "word": 133,
+          "retained": true
+        },
+        {
+          "x": 60.03127670288086,
+          "y": 105.2912368774414,
+          "angle": 64.95925903320312,
+          "word": 23,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2621,
+      "image": "Egyptian_Mau_188",
+      "changed_bins": [
+        52,
+        182
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.029194151982665062,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 44.93321990966797,
+          "y": 147.41561889648438,
+          "angle": 306.0476379394531,
+          "word": 182,
+          "retained": true
+        },
+        {
+          "x": 44.93321990966797,
+          "y": 147.41561889648438,
+          "angle": 90.4422607421875,
+          "word": 52,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2117,
+      "image": "keeshond_134",
+      "changed_bins": [
+        140,
+        166
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01616770587861538,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 58.691619873046875,
+          "y": 170.2694854736328,
+          "angle": 346.9085998535156,
+          "word": 140,
+          "retained": true
+        },
+        {
+          "x": 58.691619873046875,
+          "y": 170.2694854736328,
+          "angle": 33.838134765625,
+          "word": 92,
+          "retained": false
+        },
+        {
+          "x": 58.691619873046875,
+          "y": 170.2694854736328,
+          "angle": 56.567779541015625,
+          "word": 166,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2779,
+      "image": "Maine_Coon_137",
+      "changed_bins": [
+        95,
+        125
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.020241307094693184,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 70.92292022705078,
+          "y": 33.26514434814453,
+          "angle": 118.15704345703125,
+          "word": 95,
+          "retained": true
+        },
+        {
+          "x": 70.92292022705078,
+          "y": 33.26514434814453,
+          "angle": 342.64825439453125,
+          "word": 125,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2294,
+      "image": "basset_hound_163",
+      "changed_bins": [
+        81,
+        162
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019420215860009193,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 213.75201416015625,
+          "y": 120.5301513671875,
+          "angle": 122.00234985351562,
+          "word": 81,
+          "retained": true
+        },
+        {
+          "x": 213.75201416015625,
+          "y": 120.5301513671875,
+          "angle": 281.431884765625,
+          "word": 162,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1733,
+      "image": "pug_132",
+      "changed_bins": [
+        73,
+        179
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.026172157377004623,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 101.01679229736328,
+          "y": 48.79663848876953,
+          "angle": 28.420867919921875,
+          "word": 179,
+          "retained": true
+        },
+        {
+          "x": 101.01679229736328,
+          "y": 48.79663848876953,
+          "angle": 240.28204345703125,
+          "word": 73,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1459,
+      "image": "english_setter_120",
+      "changed_bins": [
+        141,
+        192
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022670580074191093,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 60.89251708984375,
+          "y": 209.5084991455078,
+          "angle": 201.9640350341797,
+          "word": 141,
+          "retained": true
+        },
+        {
+          "x": 60.89251708984375,
+          "y": 209.5084991455078,
+          "angle": 73.36087036132812,
+          "word": 192,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "image": "samoyed_10",
+      "changed_bins": [
+        125,
+        137
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.028382720425724983,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 66.13056182861328,
+          "y": 49.756004333496094,
+          "angle": 52.632354736328125,
+          "word": 125,
+          "retained": true
+        },
+        {
+          "x": 66.13056182861328,
+          "y": 49.756004333496094,
+          "angle": 178.8982391357422,
+          "word": 137,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1570,
+      "image": "english_cocker_spaniel_168",
+      "changed_bins": [
+        131,
+        135
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01969657838344574,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 58.58851623535156,
+          "y": 149.80908203125,
+          "angle": 161.9271697998047,
+          "word": 135,
+          "retained": true
+        },
+        {
+          "x": 58.58851623535156,
+          "y": 149.80908203125,
+          "angle": 50.170318603515625,
+          "word": 131,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2793,
+      "image": "great_pyrenees_115",
+      "changed_bins": [
+        21,
+        123
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.025090524926781654,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 36.0814208984375,
+          "y": 122.38716125488281,
+          "angle": 269.4963684082031,
+          "word": 21,
+          "retained": true
+        },
+        {
+          "x": 36.0814208984375,
+          "y": 122.38716125488281,
+          "angle": 122.51374816894531,
+          "word": 123,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1859,
+      "image": "Egyptian_Mau_192",
+      "changed_bins": [
+        10,
+        163
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03263792023062706,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 132.31887817382812,
+          "y": 87.3385238647461,
+          "angle": 102.8782958984375,
+          "word": 10,
+          "retained": true
+        },
+        {
+          "x": 132.31887817382812,
+          "y": 87.3385238647461,
+          "angle": 275.4483947753906,
+          "word": 163,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2025,
+      "image": "miniature_pinscher_121",
+      "changed_bins": [
+        117,
+        120
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02853778749704361,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 114.22115325927734,
+          "y": 186.47793579101562,
+          "angle": 327.48638916015625,
+          "word": 117,
+          "retained": true
+        },
+        {
+          "x": 114.22115325927734,
+          "y": 186.47793579101562,
+          "angle": 304.375732421875,
+          "word": 120,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 542,
+      "image": "english_setter_127",
+      "changed_bins": [
+        81,
+        87
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.017347726970911026,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 184.29583740234375,
+          "y": 142.04910278320312,
+          "angle": 174.52218627929688,
+          "word": 87,
+          "retained": true
+        },
+        {
+          "x": 184.29583740234375,
+          "y": 142.04910278320312,
+          "angle": 353.70465087890625,
+          "word": 81,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 409,
+      "image": "english_setter_145",
+      "changed_bins": [
+        91,
+        103
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0288462582975626,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 134.7193603515625,
+          "y": 93.25830078125,
+          "angle": 151.62673950195312,
+          "word": 91,
+          "retained": true
+        },
+        {
+          "x": 134.7193603515625,
+          "y": 93.25830078125,
+          "angle": 193.84458923339844,
+          "word": 103,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 270,
+      "image": "japanese_chin_121",
+      "changed_bins": [
+        37,
+        104
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.027704456821084023,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 189.50669860839844,
+          "y": 23.819137573242188,
+          "angle": 72.95977783203125,
+          "word": 37,
+          "retained": true
+        },
+        {
+          "x": 189.50669860839844,
+          "y": 23.819137573242188,
+          "angle": 267.9358215332031,
+          "word": 104,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 699,
+      "image": "keeshond_140",
+      "changed_bins": [
+        153,
+        168
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.024065811187028885,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 210.0968017578125,
+          "y": 53.649192810058594,
+          "angle": 192.49192810058594,
+          "word": 168,
+          "retained": true
+        },
+        {
+          "x": 210.0968017578125,
+          "y": 53.649192810058594,
+          "angle": 354.83038330078125,
+          "word": 153,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1758,
+      "image": "newfoundland_108",
+      "changed_bins": [
+        130,
+        145
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02065236121416092,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 89.87078857421875,
+          "y": 101.51969146728516,
+          "angle": 69.67886352539062,
+          "word": 145,
+          "retained": true
+        },
+        {
+          "x": 89.87078857421875,
+          "y": 101.51969146728516,
+          "angle": 90.46624755859375,
+          "word": 130,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1203,
+      "image": "japanese_chin_140",
+      "changed_bins": [
+        20,
+        183
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03301476687192917,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 170.0841827392578,
+          "y": 184.85568237304688,
+          "angle": 43.318389892578125,
+          "word": 183,
+          "retained": true
+        },
+        {
+          "x": 170.0841827392578,
+          "y": 184.85568237304688,
+          "angle": 115.16397094726562,
+          "word": 20,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 477,
+      "image": "leonberger_104",
+      "changed_bins": [
+        62,
+        88
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.04041628539562225,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 46.55169677734375,
+          "y": 54.07051467895508,
+          "angle": 277.86773681640625,
+          "word": 88,
+          "retained": true
+        },
+        {
+          "x": 46.55169677734375,
+          "y": 54.07051467895508,
+          "angle": 102.53610229492188,
+          "word": 62,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2803,
+      "image": "Bombay_137",
+      "changed_bins": [
+        94,
+        197
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.015101563185453415,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 119.41242980957031,
+          "y": 149.96304321289062,
+          "angle": 39.376708984375,
+          "word": 94,
+          "retained": true
+        },
+        {
+          "x": 119.41242980957031,
+          "y": 149.96304321289062,
+          "angle": 211.02175903320312,
+          "word": 197,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2557,
+      "image": "yorkshire_terrier_180",
+      "changed_bins": [
+        27,
+        89
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0330362543463707,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 135.94676208496094,
+          "y": 171.58843994140625,
+          "angle": 208.21043395996094,
+          "word": 89,
+          "retained": true
+        },
+        {
+          "x": 135.94676208496094,
+          "y": 171.58843994140625,
+          "angle": 138.04940795898438,
+          "word": 27,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1651,
+      "image": "boxer_151",
+      "changed_bins": [
+        23,
+        74
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.016890527680516243,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 11.239052772521973,
+          "y": 145.73922729492188,
+          "angle": 227.36659240722656,
+          "word": 23,
+          "retained": true
+        },
+        {
+          "x": 11.239052772521973,
+          "y": 145.73922729492188,
+          "angle": 39.81866455078125,
+          "word": 27,
+          "retained": true
+        },
+        {
+          "x": 11.239052772521973,
+          "y": 145.73922729492188,
+          "angle": 100.69918823242188,
+          "word": 74,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2643,
+      "image": "boxer_127",
+      "changed_bins": [
+        6,
+        180
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02791464328765869,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 72.80608367919922,
+          "y": 66.29034423828125,
+          "angle": 89.0975341796875,
+          "word": 180,
+          "retained": true
+        },
+        {
+          "x": 72.80608367919922,
+          "y": 66.29034423828125,
+          "angle": 259.81060791015625,
+          "word": 6,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2788,
+      "image": "Bombay_135",
+      "changed_bins": [
+        135,
+        167
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.015087196603417397,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 165.97740173339844,
+          "y": 177.40016174316406,
+          "angle": 44.92083740234375,
+          "word": 135,
+          "retained": true
+        },
+        {
+          "x": 165.97740173339844,
+          "y": 177.40016174316406,
+          "angle": 268.72003173828125,
+          "word": 167,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1411,
+      "image": "american_bulldog_15",
+      "changed_bins": [
+        53,
+        69
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01686675474047661,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 151.66029357910156,
+          "y": 41.5252799987793,
+          "angle": 10.57586669921875,
+          "word": 53,
+          "retained": true
+        },
+        {
+          "x": 151.66029357910156,
+          "y": 41.5252799987793,
+          "angle": 175.79843139648438,
+          "word": 69,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1900,
+      "image": "scottish_terrier_118",
+      "changed_bins": [
+        0,
+        169
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019921107217669487,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 152.8130340576172,
+          "y": 115.37397766113281,
+          "angle": 252.39346313476562,
+          "word": 0,
+          "retained": true
+        },
+        {
+          "x": 152.8130340576172,
+          "y": 115.37397766113281,
+          "angle": 325.5496826171875,
+          "word": 169,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 135,
+      "image": "pomeranian_106",
+      "changed_bins": [
+        118,
+        160
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.013816982507705688,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 205.45840454101562,
+          "y": 137.77757263183594,
+          "angle": 2.8499755859375,
+          "word": 160,
+          "retained": true
+        },
+        {
+          "x": 205.45840454101562,
+          "y": 137.77757263183594,
+          "angle": 121.98492431640625,
+          "word": 118,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1755,
+      "image": "keeshond_100",
+      "changed_bins": [
+        150,
+        171
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022372636944055557,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 172.49903869628906,
+          "y": 188.28892517089844,
+          "angle": 359.0570983886719,
+          "word": 124,
+          "retained": true
+        },
+        {
+          "x": 172.49903869628906,
+          "y": 188.28892517089844,
+          "angle": 316.8114013671875,
+          "word": 171,
+          "retained": true
+        },
+        {
+          "x": 172.49903869628906,
+          "y": 188.28892517089844,
+          "angle": 94.1507568359375,
+          "word": 150,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2470,
+      "image": "boxer_148",
+      "changed_bins": [
+        7,
+        150
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.04409264400601387,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 186.64649963378906,
+          "y": 125.73209381103516,
+          "angle": 300.63958740234375,
+          "word": 7,
+          "retained": true
+        },
+        {
+          "x": 186.64649963378906,
+          "y": 125.73209381103516,
+          "angle": 142.78334045410156,
+          "word": 150,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1373,
+      "image": "wheaten_terrier_181",
+      "changed_bins": [
+        8,
+        129
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.018791470676660538,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 110.15705108642578,
+          "y": 159.09152221679688,
+          "angle": 196.32220458984375,
+          "word": 129,
+          "retained": true
+        },
+        {
+          "x": 110.15705108642578,
+          "y": 159.09152221679688,
+          "angle": 12.499420166015625,
+          "word": 8,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 249,
+      "image": "boxer_110",
+      "changed_bins": [
+        98,
+        112
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.018107984215021133,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 153.00099182128906,
+          "y": 51.77519607543945,
+          "angle": 180.95985412597656,
+          "word": 98,
+          "retained": true
+        },
+        {
+          "x": 153.00099182128906,
+          "y": 51.77519607543945,
+          "angle": 268.50799560546875,
+          "word": 112,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 739,
+      "image": "staffordshire_bull_terrier_137",
+      "changed_bins": [
+        182,
+        188
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02834843285381794,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 88.61814880371094,
+          "y": 66.01302337646484,
+          "angle": 109.89234924316406,
+          "word": 182,
+          "retained": true
+        },
+        {
+          "x": 88.61814880371094,
+          "y": 66.01302337646484,
+          "angle": 324.3310852050781,
+          "word": 188,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 824,
+      "image": "yorkshire_terrier_178",
+      "changed_bins": [
+        169,
+        185
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03425418213009834,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 37.787109375,
+          "y": 63.85701370239258,
+          "angle": 161.244140625,
+          "word": 169,
+          "retained": true
+        },
+        {
+          "x": 37.787109375,
+          "y": 63.85701370239258,
+          "angle": 33.3887939453125,
+          "word": 56,
+          "retained": false
+        },
+        {
+          "x": 37.787109375,
+          "y": 63.85701370239258,
+          "angle": 94.22177124023438,
+          "word": 185,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1790,
+      "image": "shiba_inu_162",
+      "changed_bins": [
+        8,
+        82
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.024496037513017654,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 127.828369140625,
+          "y": 83.46546173095703,
+          "angle": 165.38104248046875,
+          "word": 8,
+          "retained": true
+        },
+        {
+          "x": 127.828369140625,
+          "y": 83.46546173095703,
+          "angle": 357.53570556640625,
+          "word": 129,
+          "retained": true
+        },
+        {
+          "x": 127.828369140625,
+          "y": 83.46546173095703,
+          "angle": 134.7532958984375,
+          "word": 82,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1151,
+      "image": "saint_bernard_136",
+      "changed_bins": [
+        52,
+        162
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014724766835570335,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 168.37054443359375,
+          "y": 177.02052307128906,
+          "angle": 82.39398193359375,
+          "word": 52,
+          "retained": true
+        },
+        {
+          "x": 168.37054443359375,
+          "y": 177.02052307128906,
+          "angle": 19.1480712890625,
+          "word": 162,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 520,
+      "image": "leonberger_114",
+      "changed_bins": [
+        37,
+        87
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.029006045311689377,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 187.9935302734375,
+          "y": 17.801740646362305,
+          "angle": 128.05380249023438,
+          "word": 37,
+          "retained": true
+        },
+        {
+          "x": 187.9935302734375,
+          "y": 17.801740646362305,
+          "angle": 297.6998596191406,
+          "word": 87,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2202,
+      "image": "great_pyrenees_105",
+      "changed_bins": [
+        150,
+        183
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01876414194703102,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 73.91809844970703,
+          "y": 34.03084945678711,
+          "angle": 335.70892333984375,
+          "word": 114,
+          "retained": true
+        },
+        {
+          "x": 73.91809844970703,
+          "y": 34.03084945678711,
+          "angle": 177.10043334960938,
+          "word": 150,
+          "retained": true
+        },
+        {
+          "x": 73.91809844970703,
+          "y": 34.03084945678711,
+          "angle": 56.912933349609375,
+          "word": 183,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 0,
+      "image": "Sphynx_179",
+      "changed_bins": [
+        56,
+        161
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02238226868212223,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 3.4138104915618896,
+          "y": 94.44425201416016,
+          "angle": 287.53369140625,
+          "word": 56,
+          "retained": true
+        },
+        {
+          "x": 3.4138104915618896,
+          "y": 94.44425201416016,
+          "angle": 43.738525390625,
+          "word": 161,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1709,
+      "image": "english_setter_183",
+      "changed_bins": [
+        62,
+        105
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02634344808757305,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 190.60227966308594,
+          "y": 176.1173858642578,
+          "angle": 70.95401000976562,
+          "word": 62,
+          "retained": true
+        },
+        {
+          "x": 190.60227966308594,
+          "y": 176.1173858642578,
+          "angle": 187.50144958496094,
+          "word": 105,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 901,
+      "image": "miniature_pinscher_111",
+      "changed_bins": [
+        84,
+        133
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.025352271273732185,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 119.34886169433594,
+          "y": 145.93099975585938,
+          "angle": 61.0789794921875,
+          "word": 133,
+          "retained": true
+        },
+        {
+          "x": 119.34886169433594,
+          "y": 145.93099975585938,
+          "angle": 86.43731689453125,
+          "word": 173,
+          "retained": true
+        },
+        {
+          "x": 119.34886169433594,
+          "y": 145.93099975585938,
+          "angle": 324.9794006347656,
+          "word": 84,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2651,
+      "image": "scottish_terrier_15",
+      "changed_bins": [
+        33,
+        48
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02616960182785988,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 3.42854905128479,
+          "y": 73.58161163330078,
+          "angle": 101.002197265625,
+          "word": 33,
+          "retained": true
+        },
+        {
+          "x": 3.42854905128479,
+          "y": 73.58161163330078,
+          "angle": 64.33486938476562,
+          "word": 48,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1823,
+      "image": "havanese_166",
+      "changed_bins": [
+        67,
+        199
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01611408218741417,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 74.28019714355469,
+          "y": 100.32263946533203,
+          "angle": 26.21661376953125,
+          "word": 199,
+          "retained": true
+        },
+        {
+          "x": 74.28019714355469,
+          "y": 100.32263946533203,
+          "angle": 194.40733337402344,
+          "word": 67,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2525,
+      "image": "german_shorthaired_117",
+      "changed_bins": [
+        89,
+        107
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01920727640390396,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 114.19951629638672,
+          "y": 189.9180450439453,
+          "angle": 24.9688720703125,
+          "word": 89,
+          "retained": true
+        },
+        {
+          "x": 114.19951629638672,
+          "y": 189.9180450439453,
+          "angle": 146.22352600097656,
+          "word": 107,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 640,
+      "image": "american_pit_bull_terrier_105",
+      "changed_bins": [
+        52,
+        98
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02273641899228096,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 61.80256652832031,
+          "y": 109.31058502197266,
+          "angle": 12.20977783203125,
+          "word": 98,
+          "retained": true
+        },
+        {
+          "x": 61.80256652832031,
+          "y": 109.31058502197266,
+          "angle": 63.4581298828125,
+          "word": 52,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1193,
+      "image": "Maine_Coon_16",
+      "changed_bins": [
+        118,
+        146
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.029146570712327957,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 148.84060668945312,
+          "y": 117.05237579345703,
+          "angle": 327.61138916015625,
+          "word": 118,
+          "retained": true
+        },
+        {
+          "x": 148.84060668945312,
+          "y": 117.05237579345703,
+          "angle": 250.69482421875,
+          "word": 146,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "image": "english_cocker_spaniel_112",
+      "changed_bins": [
+        136,
+        160
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.018284395337104797,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 134.62806701660156,
+          "y": 158.37132263183594,
+          "angle": 323.1059265136719,
+          "word": 136,
+          "retained": true
+        },
+        {
+          "x": 134.62806701660156,
+          "y": 158.37132263183594,
+          "angle": 236.00401306152344,
+          "word": 160,
+          "retained": false
+        },
+        {
+          "x": 134.62806701660156,
+          "y": 158.37132263183594,
+          "angle": 13.17724609375,
+          "word": 74,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1573,
+      "image": "pomeranian_103",
+      "changed_bins": [
+        0,
+        91
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014336243271827698,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 133.39356994628906,
+          "y": 186.90626525878906,
+          "angle": 154.1372833251953,
+          "word": 91,
+          "retained": true
+        },
+        {
+          "x": 133.39356994628906,
+          "y": 186.90626525878906,
+          "angle": 75.759521484375,
+          "word": 0,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 281,
+      "image": "pug_13",
+      "changed_bins": [
+        56,
+        161
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014161922037601471,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 137.53652954101562,
+          "y": 63.3253173828125,
+          "angle": 316.5810852050781,
+          "word": 161,
+          "retained": true
+        },
+        {
+          "x": 137.53652954101562,
+          "y": 63.3253173828125,
+          "angle": 207.9527587890625,
+          "word": 56,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2057,
+      "image": "saint_bernard_160",
+      "changed_bins": [
+        27,
+        133
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.039077166467905045,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 73.72792053222656,
+          "y": 104.65200805664062,
+          "angle": 305.2095947265625,
+          "word": 133,
+          "retained": true
+        },
+        {
+          "x": 73.72792053222656,
+          "y": 104.65200805664062,
+          "angle": 158.45399475097656,
+          "word": 27,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2580,
+      "image": "staffordshire_bull_terrier_128",
+      "changed_bins": [
+        59,
+        152
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.025619249790906906,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 152.2874298095703,
+          "y": 131.2315216064453,
+          "angle": 45.093505859375,
+          "word": 59,
+          "retained": true
+        },
+        {
+          "x": 152.2874298095703,
+          "y": 131.2315216064453,
+          "angle": 281.3829345703125,
+          "word": 152,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2782,
+      "image": "basset_hound_126",
+      "changed_bins": [
+        56,
+        59
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.023682203143835068,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 181.05271911621094,
+          "y": 215.8383331298828,
+          "angle": 243.2394256591797,
+          "word": 56,
+          "retained": true
+        },
+        {
+          "x": 181.05271911621094,
+          "y": 215.8383331298828,
+          "angle": 337.0470886230469,
+          "word": 59,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1926,
+      "image": "Siamese_204",
+      "changed_bins": [
+        117,
+        120
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.020646387711167336,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 199.8391571044922,
+          "y": 140.00506591796875,
+          "angle": 311.2589111328125,
+          "word": 117,
+          "retained": true
+        },
+        {
+          "x": 199.8391571044922,
+          "y": 140.00506591796875,
+          "angle": 222.6392822265625,
+          "word": 168,
+          "retained": true
+        },
+        {
+          "x": 199.8391571044922,
+          "y": 140.00506591796875,
+          "angle": 63.384368896484375,
+          "word": 120,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 899,
+      "image": "pug_162",
+      "changed_bins": [
+        67,
+        175
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.027467602863907814,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 193.50205993652344,
+          "y": 51.837501525878906,
+          "angle": 253.1936492919922,
+          "word": 175,
+          "retained": true
+        },
+        {
+          "x": 193.50205993652344,
+          "y": 51.837501525878906,
+          "angle": 191.67645263671875,
+          "word": 67,
+          "retained": false
+        },
+        {
+          "x": 193.50205993652344,
+          "y": 51.837501525878906,
+          "angle": 69.34378051757812,
+          "word": 27,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 861,
+      "image": "Persian_175",
+      "changed_bins": [
+        14,
+        189
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022923244163393974,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 212.18545532226562,
+          "y": 145.93890380859375,
+          "angle": 270.64764404296875,
+          "word": 14,
+          "retained": true
+        },
+        {
+          "x": 212.18545532226562,
+          "y": 145.93890380859375,
+          "angle": 80.524169921875,
+          "word": 189,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2576,
+      "image": "chihuahua_110",
+      "changed_bins": [
+        2,
+        56
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014401677995920181,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 180.60658264160156,
+          "y": 61.938560485839844,
+          "angle": 140.48910522460938,
+          "word": 2,
+          "retained": true
+        },
+        {
+          "x": 180.60658264160156,
+          "y": 61.938560485839844,
+          "angle": 63.11895751953125,
+          "word": 56,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2353,
+      "image": "great_pyrenees_13",
+      "changed_bins": [
+        14,
+        88
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.014057083986699581,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 135.6558380126953,
+          "y": 64.94703674316406,
+          "angle": 190.00816345214844,
+          "word": 14,
+          "retained": true
+        },
+        {
+          "x": 135.6558380126953,
+          "y": 64.94703674316406,
+          "angle": 347.7933349609375,
+          "word": 88,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 849,
+      "image": "chihuahua_176",
+      "changed_bins": [
+        163,
+        166
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014982884749770164,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 166.38890075683594,
+          "y": 100.35235595703125,
+          "angle": 344.3158874511719,
+          "word": 163,
+          "retained": true
+        },
+        {
+          "x": 166.38890075683594,
+          "y": 100.35235595703125,
+          "angle": 155.16970825195312,
+          "word": 166,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1885,
+      "image": "Abyssinian_197",
+      "changed_bins": [
+        88,
+        195
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.017520414665341377,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 186.52947998046875,
+          "y": 215.42306518554688,
+          "angle": 343.3138427734375,
+          "word": 76,
+          "retained": true
+        },
+        {
+          "x": 186.52947998046875,
+          "y": 215.42306518554688,
+          "angle": 190.15185546875,
+          "word": 88,
+          "retained": true
+        },
+        {
+          "x": 186.52947998046875,
+          "y": 215.42306518554688,
+          "angle": 26.91058349609375,
+          "word": 195,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1825,
+      "image": "beagle_154",
+      "changed_bins": [
+        25,
+        144
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.039816610515117645,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 148.62571716308594,
+          "y": 20.378263473510742,
+          "angle": 271.94775390625,
+          "word": 144,
+          "retained": true
+        },
+        {
+          "x": 148.62571716308594,
+          "y": 20.378263473510742,
+          "angle": 98.85202026367188,
+          "word": 25,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 145,
+      "image": "saint_bernard_16",
+      "changed_bins": [
+        39,
+        93
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.04845529794692993,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 71.55816650390625,
+          "y": 28.187280654907227,
+          "angle": 183.95347595214844,
+          "word": 93,
+          "retained": true
+        },
+        {
+          "x": 71.55816650390625,
+          "y": 28.187280654907227,
+          "angle": 301.6785888671875,
+          "word": 39,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2910,
+      "image": "yorkshire_terrier_109",
+      "changed_bins": [
+        2,
+        109
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01461215689778328,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 161.7206268310547,
+          "y": 14.939781188964844,
+          "angle": 315.82928466796875,
+          "word": 109,
+          "retained": true
+        },
+        {
+          "x": 161.7206268310547,
+          "y": 14.939781188964844,
+          "angle": 71.04541015625,
+          "word": 2,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2142,
+      "image": "wheaten_terrier_107",
+      "changed_bins": [
+        76,
+        131
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.026546858251094818,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 196.21278381347656,
+          "y": 113.67253875732422,
+          "angle": 60.8399658203125,
+          "word": 111,
+          "retained": true
+        },
+        {
+          "x": 196.21278381347656,
+          "y": 113.67253875732422,
+          "angle": 130.78366088867188,
+          "word": 131,
+          "retained": true
+        },
+        {
+          "x": 196.21278381347656,
+          "y": 113.67253875732422,
+          "angle": 199.80307006835938,
+          "word": 76,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 742,
+      "image": "leonberger_173",
+      "changed_bins": [
+        151,
+        191
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.024357352405786514,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 128.07994079589844,
+          "y": 54.0096435546875,
+          "angle": 207.02017211914062,
+          "word": 191,
+          "retained": true
+        },
+        {
+          "x": 128.07994079589844,
+          "y": 54.0096435546875,
+          "angle": 83.95724487304688,
+          "word": 151,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 289,
+      "image": "keeshond_176",
+      "changed_bins": [
+        60,
+        64
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.026052916422486305,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 140.26950073242188,
+          "y": 120.6868667602539,
+          "angle": 329.82623291015625,
+          "word": 64,
+          "retained": true
+        },
+        {
+          "x": 140.26950073242188,
+          "y": 120.6868667602539,
+          "angle": 167.636962890625,
+          "word": 60,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2809,
+      "image": "beagle_110",
+      "changed_bins": [
+        93,
+        105
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019003119319677353,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 57.307159423828125,
+          "y": 204.69082641601562,
+          "angle": 106.72163391113281,
+          "word": 93,
+          "retained": true
+        },
+        {
+          "x": 57.307159423828125,
+          "y": 204.69082641601562,
+          "angle": 180.59915161132812,
+          "word": 105,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1169,
+      "image": "leonberger_10",
+      "changed_bins": [
+        115,
+        180
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.021501554176211357,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 161.9882354736328,
+          "y": 130.75753784179688,
+          "angle": 199.0745391845703,
+          "word": 180,
+          "retained": true
+        },
+        {
+          "x": 161.9882354736328,
+          "y": 130.75753784179688,
+          "angle": 38.432861328125,
+          "word": 115,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1666,
+      "image": "wheaten_terrier_133",
+      "changed_bins": [
+        36,
+        184
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.015384464524686337,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 81.46823120117188,
+          "y": 115.92486572265625,
+          "angle": 120.26901245117188,
+          "word": 184,
+          "retained": true
+        },
+        {
+          "x": 81.46823120117188,
+          "y": 115.92486572265625,
+          "angle": 39.4761962890625,
+          "word": 36,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 964,
+      "image": "havanese_120",
+      "changed_bins": [
+        36,
+        52
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.016722889617085457,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 158.96360778808594,
+          "y": 117.80020904541016,
+          "angle": 221.4120330810547,
+          "word": 36,
+          "retained": true
+        },
+        {
+          "x": 158.96360778808594,
+          "y": 117.80020904541016,
+          "angle": 324.077880859375,
+          "word": 52,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 521,
+      "image": "Maine_Coon_17",
+      "changed_bins": [
+        70,
+        170
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.021773910149931908,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 200.34124755859375,
+          "y": 192.90704345703125,
+          "angle": 310.1903076171875,
+          "word": 70,
+          "retained": true
+        },
+        {
+          "x": 200.34124755859375,
+          "y": 192.90704345703125,
+          "angle": 86.88705444335938,
+          "word": 170,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2754,
+      "image": "scottish_terrier_132",
+      "changed_bins": [
+        79,
+        132
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.04916457086801529,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 78.16766357421875,
+          "y": 39.951690673828125,
+          "angle": 347.9886474609375,
+          "word": 132,
+          "retained": true
+        },
+        {
+          "x": 78.16766357421875,
+          "y": 39.951690673828125,
+          "angle": 284.88519287109375,
+          "word": 79,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 441,
+      "image": "newfoundland_149",
+      "changed_bins": [
+        112,
+        169
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02879454381763935,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 22.67069435119629,
+          "y": 99.45159149169922,
+          "angle": 338.6260986328125,
+          "word": 112,
+          "retained": true
+        },
+        {
+          "x": 22.67069435119629,
+          "y": 99.45159149169922,
+          "angle": 86.59869384765625,
+          "word": 169,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1458,
+      "image": "great_pyrenees_132",
+      "changed_bins": [
+        130,
+        142
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.015616019256412983,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 30.109891891479492,
+          "y": 101.85674285888672,
+          "angle": 2.10491943359375,
+          "word": 130,
+          "retained": true
+        },
+        {
+          "x": 30.109891891479492,
+          "y": 101.85674285888672,
+          "angle": 100.50875854492188,
+          "word": 142,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2307,
+      "image": "leonberger_188",
+      "changed_bins": [
+        75,
+        182
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014897819608449936,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 23.437299728393555,
+          "y": 132.56765747070312,
+          "angle": 61.17120361328125,
+          "word": 182,
+          "retained": true
+        },
+        {
+          "x": 23.437299728393555,
+          "y": 132.56765747070312,
+          "angle": 250.13540649414062,
+          "word": 75,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 674,
+      "image": "basset_hound_140",
+      "changed_bins": [
+        53,
+        69
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01939685083925724,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 185.70059204101562,
+          "y": 179.3433380126953,
+          "angle": 278.2286071777344,
+          "word": 69,
+          "retained": true
+        },
+        {
+          "x": 185.70059204101562,
+          "y": 179.3433380126953,
+          "angle": 111.17733764648438,
+          "word": 53,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1380,
+      "image": "Siamese_116",
+      "changed_bins": [
+        58,
+        178
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02410290203988552,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 158.47946166992188,
+          "y": 25.82996368408203,
+          "angle": 351.1793212890625,
+          "word": 58,
+          "retained": true
+        },
+        {
+          "x": 158.47946166992188,
+          "y": 25.82996368408203,
+          "angle": 299.9642333984375,
+          "word": 178,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 150,
+      "image": "staffordshire_bull_terrier_134",
+      "changed_bins": [
+        108,
+        114
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.020003601908683777,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 116.07538604736328,
+          "y": 136.1388702392578,
+          "angle": 10.1534423828125,
+          "word": 114,
+          "retained": true
+        },
+        {
+          "x": 116.07538604736328,
+          "y": 136.1388702392578,
+          "angle": 133.8180694580078,
+          "word": 108,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1235,
+      "image": "keeshond_184",
+      "changed_bins": [
+        70,
+        107
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.021275199949741364,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 113.38526916503906,
+          "y": 89.8851547241211,
+          "angle": 318.0096740722656,
+          "word": 107,
+          "retained": true
+        },
+        {
+          "x": 113.38526916503906,
+          "y": 89.8851547241211,
+          "angle": 181.1903076171875,
+          "word": 70,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1680,
+      "image": "miniature_pinscher_149",
+      "changed_bins": [
+        43,
+        184
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022864585742354393,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 49.15285110473633,
+          "y": 85.60957336425781,
+          "angle": 302.3309020996094,
+          "word": 43,
+          "retained": true
+        },
+        {
+          "x": 49.15285110473633,
+          "y": 85.60957336425781,
+          "angle": 97.54580688476562,
+          "word": 184,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1516,
+      "image": "staffordshire_bull_terrier_10",
+      "changed_bins": [
+        2,
+        56
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03481431305408478,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 16.34341049194336,
+          "y": 101.57957458496094,
+          "angle": 116.96990966796875,
+          "word": 2,
+          "retained": true
+        },
+        {
+          "x": 16.34341049194336,
+          "y": 101.57957458496094,
+          "angle": 21.95440673828125,
+          "word": 56,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2881,
+      "image": "great_pyrenees_119",
+      "changed_bins": [
+        180,
+        195
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02403070032596588,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 35.689918518066406,
+          "y": 65.48301696777344,
+          "angle": 323.1898193359375,
+          "word": 180,
+          "retained": true
+        },
+        {
+          "x": 35.689918518066406,
+          "y": 65.48301696777344,
+          "angle": 159.14230346679688,
+          "word": 195,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2825,
+      "image": "boxer_152",
+      "changed_bins": [
+        136,
+        164
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02943924441933632,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 76.0540542602539,
+          "y": 181.31137084960938,
+          "angle": 340.2915344238281,
+          "word": 136,
+          "retained": true
+        },
+        {
+          "x": 76.0540542602539,
+          "y": 181.31137084960938,
+          "angle": 296.63916015625,
+          "word": 164,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1283,
+      "image": "leonberger_163",
+      "changed_bins": [
+        25,
+        94
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01805960014462471,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 47.50590515136719,
+          "y": 93.01112365722656,
+          "angle": 40.1790771484375,
+          "word": 94,
+          "retained": true
+        },
+        {
+          "x": 47.50590515136719,
+          "y": 93.01112365722656,
+          "angle": 224.55264282226562,
+          "word": 25,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1813,
+      "image": "staffordshire_bull_terrier_14",
+      "changed_bins": [
+        90,
+        93
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.013748289085924625,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 166.0207061767578,
+          "y": 195.40748596191406,
+          "angle": 325.98040771484375,
+          "word": 93,
+          "retained": true
+        },
+        {
+          "x": 166.0207061767578,
+          "y": 195.40748596191406,
+          "angle": 263.86083984375,
+          "word": 79,
+          "retained": true
+        },
+        {
+          "x": 166.0207061767578,
+          "y": 195.40748596191406,
+          "angle": 67.8980712890625,
+          "word": 90,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2015,
+      "image": "pug_141",
+      "changed_bins": [
+        2,
+        168
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019469553604722023,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 29.70276641845703,
+          "y": 167.61337280273438,
+          "angle": 298.0995788574219,
+          "word": 2,
+          "retained": true
+        },
+        {
+          "x": 29.70276641845703,
+          "y": 167.61337280273438,
+          "angle": 236.04554748535156,
+          "word": 97,
+          "retained": true
+        },
+        {
+          "x": 29.70276641845703,
+          "y": 167.61337280273438,
+          "angle": 98.9332275390625,
+          "word": 168,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1473,
+      "image": "Siamese_144",
+      "changed_bins": [
+        118,
+        140
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.016278674826025963,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 8.329727172851562,
+          "y": 38.164791107177734,
+          "angle": 69.72171020507812,
+          "word": 118,
+          "retained": true
+        },
+        {
+          "x": 8.329727172851562,
+          "y": 38.164791107177734,
+          "angle": 9.452972412109375,
+          "word": 140,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2156,
+      "image": "Birman_127",
+      "changed_bins": [
+        8,
+        129
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02526114694774151,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 30.931081771850586,
+          "y": 207.61927795410156,
+          "angle": 258.5199279785156,
+          "word": 129,
+          "retained": true
+        },
+        {
+          "x": 30.931081771850586,
+          "y": 207.61927795410156,
+          "angle": 84.40853881835938,
+          "word": 8,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1146,
+      "image": "saint_bernard_101",
+      "changed_bins": [
+        116,
+        158
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.028633780777454376,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 175.6634521484375,
+          "y": 42.9151611328125,
+          "angle": 101.95425415039062,
+          "word": 116,
+          "retained": true
+        },
+        {
+          "x": 175.6634521484375,
+          "y": 42.9151611328125,
+          "angle": 233.5064697265625,
+          "word": 158,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2635,
+      "image": "havanese_151",
+      "changed_bins": [
+        57,
+        142
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.015232309699058533,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 162.0875701904297,
+          "y": 112.40835571289062,
+          "angle": 94.28067016601562,
+          "word": 57,
+          "retained": true
+        },
+        {
+          "x": 162.0875701904297,
+          "y": 112.40835571289062,
+          "angle": 184.09915161132812,
+          "word": 142,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 803,
+      "image": "beagle_10",
+      "changed_bins": [
+        120,
+        182
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022136127576231956,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 202.5984344482422,
+          "y": 56.397499084472656,
+          "angle": 77.1015625,
+          "word": 182,
+          "retained": true
+        },
+        {
+          "x": 202.5984344482422,
+          "y": 56.397499084472656,
+          "angle": 16.077545166015625,
+          "word": 120,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2537,
+      "image": "english_cocker_spaniel_161",
+      "changed_bins": [
+        26,
+        43
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.027435828000307083,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 85.49608612060547,
+          "y": 164.92901611328125,
+          "angle": 159.7272491455078,
+          "word": 43,
+          "retained": true
+        },
+        {
+          "x": 85.49608612060547,
+          "y": 164.92901611328125,
+          "angle": 281.313720703125,
+          "word": 26,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 941,
+      "image": "english_cocker_spaniel_116",
+      "changed_bins": [
+        54,
+        81
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.04658066853880882,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 70.58177185058594,
+          "y": 170.7316436767578,
+          "angle": 116.40509033203125,
+          "word": 54,
+          "retained": true
+        },
+        {
+          "x": 70.58177185058594,
+          "y": 170.7316436767578,
+          "angle": 279.4112548828125,
+          "word": 81,
+          "retained": false
+        },
+        {
+          "x": 70.58177185058594,
+          "y": 170.7316436767578,
+          "angle": 155.61148071289062,
+          "word": 51,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 338,
+      "image": "english_setter_129",
+      "changed_bins": [
+        112,
+        120
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.04198231175541878,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 87.85437774658203,
+          "y": 53.141178131103516,
+          "angle": 355.2162170410156,
+          "word": 16,
+          "retained": true
+        },
+        {
+          "x": 87.85437774658203,
+          "y": 53.141178131103516,
+          "angle": 202.00914001464844,
+          "word": 112,
+          "retained": true
+        },
+        {
+          "x": 87.85437774658203,
+          "y": 53.141178131103516,
+          "angle": 301.11480712890625,
+          "word": 120,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1581,
+      "image": "boxer_138",
+      "changed_bins": [
+        36,
+        184
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03288358077406883,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 154.49070739746094,
+          "y": 35.937408447265625,
+          "angle": 30.67340087890625,
+          "word": 184,
+          "retained": true
+        },
+        {
+          "x": 154.49070739746094,
+          "y": 35.937408447265625,
+          "angle": 279.15936279296875,
+          "word": 36,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1233,
+      "image": "german_shorthaired_158",
+      "changed_bins": [
+        27,
+        189
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.04614114761352539,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 24.656661987304688,
+          "y": 133.0182647705078,
+          "angle": 26.588104248046875,
+          "word": 27,
+          "retained": true
+        },
+        {
+          "x": 24.656661987304688,
+          "y": 133.0182647705078,
+          "angle": 183.24583435058594,
+          "word": 189,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1248,
+      "image": "english_cocker_spaniel_151",
+      "changed_bins": [
+        8,
+        129
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.030697328969836235,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 166.9198760986328,
+          "y": 88.33763885498047,
+          "angle": 151.11619567871094,
+          "word": 129,
+          "retained": true
+        },
+        {
+          "x": 166.9198760986328,
+          "y": 88.33763885498047,
+          "angle": 349.7476806640625,
+          "word": 8,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1865,
+      "image": "miniature_pinscher_120",
+      "changed_bins": [
+        88,
+        189
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.025514818727970123,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 11.218364715576172,
+          "y": 77.02760314941406,
+          "angle": 31.803253173828125,
+          "word": 189,
+          "retained": true
+        },
+        {
+          "x": 11.218364715576172,
+          "y": 77.02760314941406,
+          "angle": 234.35452270507812,
+          "word": 88,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1014,
+      "image": "boxer_101",
+      "changed_bins": [
+        40,
+        127
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02201150171458721,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 157.3690185546875,
+          "y": 158.03231811523438,
+          "angle": 138.36058044433594,
+          "word": 40,
+          "retained": true
+        },
+        {
+          "x": 157.3690185546875,
+          "y": 158.03231811523438,
+          "angle": 181.24026489257812,
+          "word": 127,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1128,
+      "image": "english_setter_17",
+      "changed_bins": [
+        89,
+        107
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02212708629667759,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 13.579530715942383,
+          "y": 87.53141021728516,
+          "angle": 313.0015563964844,
+          "word": 89,
+          "retained": true
+        },
+        {
+          "x": 13.579530715942383,
+          "y": 87.53141021728516,
+          "angle": 55.334716796875,
+          "word": 107,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1200,
+      "image": "keeshond_159",
+      "changed_bins": [
+        67,
+        90
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.03205607458949089,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 177.51905822753906,
+          "y": 215.0209503173828,
+          "angle": 44.20135498046875,
+          "word": 90,
+          "retained": true
+        },
+        {
+          "x": 177.51905822753906,
+          "y": 215.0209503173828,
+          "angle": 63.578460693359375,
+          "word": 67,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2006,
+      "image": "pug_134",
+      "changed_bins": [
+        95,
+        151
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.018387535586953163,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 38.635826110839844,
+          "y": 42.617591857910156,
+          "angle": 136.82679748535156,
+          "word": 95,
+          "retained": true
+        },
+        {
+          "x": 38.635826110839844,
+          "y": 42.617591857910156,
+          "angle": 20.961029052734375,
+          "word": 151,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2260,
+      "image": "pug_129",
+      "changed_bins": [
+        42,
+        111
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03173353150486946,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 8.374711990356445,
+          "y": 143.6374053955078,
+          "angle": 89.4443359375,
+          "word": 111,
+          "retained": true
+        },
+        {
+          "x": 8.374711990356445,
+          "y": 143.6374053955078,
+          "angle": 257.84124755859375,
+          "word": 42,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1974,
+      "image": "Abyssinian_154",
+      "changed_bins": [
+        128,
+        192
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01759549230337143,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 182.0708465576172,
+          "y": 72.66134643554688,
+          "angle": 29.215972900390625,
+          "word": 128,
+          "retained": true
+        },
+        {
+          "x": 182.0708465576172,
+          "y": 72.66134643554688,
+          "angle": 242.85987854003906,
+          "word": 192,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2606,
+      "image": "chihuahua_113",
+      "changed_bins": [
+        57,
+        182
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01766522228717804,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 157.36817932128906,
+          "y": 75.05396270751953,
+          "angle": 241.52328491210938,
+          "word": 120,
+          "retained": true
+        },
+        {
+          "x": 157.36817932128906,
+          "y": 75.05396270751953,
+          "angle": 9.423797607421875,
+          "word": 182,
+          "retained": true
+        },
+        {
+          "x": 157.36817932128906,
+          "y": 75.05396270751953,
+          "angle": 212.07049560546875,
+          "word": 57,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2416,
+      "image": "scottish_terrier_181",
+      "changed_bins": [
+        21,
+        23
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.026008887216448784,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 159.69334411621094,
+          "y": 168.93084716796875,
+          "angle": 131.16986083984375,
+          "word": 21,
+          "retained": true
+        },
+        {
+          "x": 159.69334411621094,
+          "y": 168.93084716796875,
+          "angle": 237.31915283203125,
+          "word": 23,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1519,
+      "image": "leonberger_118",
+      "changed_bins": [
+        27,
+        133
+      ],
+      "max_bin_error": 0.005000000819563866,
+      "response_cutoff": 0.019273167476058006,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 99.60923767089844,
+          "y": 99.78202056884766,
+          "angle": 359.15948486328125,
+          "word": 133,
+          "retained": true
+        },
+        {
+          "x": 99.60923767089844,
+          "y": 99.78202056884766,
+          "angle": 206.56118774414062,
+          "word": 27,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 977,
+      "image": "chihuahua_153",
+      "changed_bins": [
+        70,
+        181
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03941863775253296,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 198.32073974609375,
+          "y": 112.94596099853516,
+          "angle": 260.79071044921875,
+          "word": 70,
+          "retained": true
+        },
+        {
+          "x": 198.32073974609375,
+          "y": 112.94596099853516,
+          "angle": 109.24501037597656,
+          "word": 181,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1274,
+      "image": "wheaten_terrier_185",
+      "changed_bins": [
+        160,
+        173
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.017766891047358513,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 28.08766746520996,
+          "y": 72.8770523071289,
+          "angle": 12.01690673828125,
+          "word": 173,
+          "retained": true
+        },
+        {
+          "x": 28.08766746520996,
+          "y": 72.8770523071289,
+          "angle": 303.52325439453125,
+          "word": 160,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2223,
+      "image": "Maine_Coon_151",
+      "changed_bins": [
+        11,
+        51
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022353164851665497,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 93.52574157714844,
+          "y": 109.67448425292969,
+          "angle": 108.76914978027344,
+          "word": 51,
+          "retained": true
+        },
+        {
+          "x": 93.52574157714844,
+          "y": 109.67448425292969,
+          "angle": 82.33450317382812,
+          "word": 11,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1546,
+      "image": "pomeranian_109",
+      "changed_bins": [
+        153,
+        162
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.019776299595832825,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 38.536319732666016,
+          "y": 170.84622192382812,
+          "angle": 196.33499145507812,
+          "word": 162,
+          "retained": true
+        },
+        {
+          "x": 38.536319732666016,
+          "y": 170.84622192382812,
+          "angle": 37.983978271484375,
+          "word": 153,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1158,
+      "image": "Bombay_117",
+      "changed_bins": [
+        40,
+        194
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0234072245657444,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 150.44314575195312,
+          "y": 212.2830352783203,
+          "angle": 304.474853515625,
+          "word": 194,
+          "retained": true
+        },
+        {
+          "x": 150.44314575195312,
+          "y": 212.2830352783203,
+          "angle": 241.53976440429688,
+          "word": 40,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 599,
+      "image": "japanese_chin_116",
+      "changed_bins": [
+        110,
+        178
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022344551980495453,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 142.37872314453125,
+          "y": 218.99522399902344,
+          "angle": 64.29986572265625,
+          "word": 178,
+          "retained": true
+        },
+        {
+          "x": 142.37872314453125,
+          "y": 218.99522399902344,
+          "angle": 81.46954345703125,
+          "word": 110,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1938,
+      "image": "Maine_Coon_13",
+      "changed_bins": [
+        14,
+        115
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.025549693033099174,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 101.48234558105469,
+          "y": 39.99229431152344,
+          "angle": 288.5305480957031,
+          "word": 14,
+          "retained": true
+        },
+        {
+          "x": 101.48234558105469,
+          "y": 39.99229431152344,
+          "angle": 118.43405151367188,
+          "word": 115,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 553,
+      "image": "saint_bernard_108",
+      "changed_bins": [
+        6,
+        131
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.03283129259943962,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 192.01002502441406,
+          "y": 73.6146469116211,
+          "angle": 1.839752197265625,
+          "word": 6,
+          "retained": true
+        },
+        {
+          "x": 192.01002502441406,
+          "y": 73.6146469116211,
+          "angle": 58.2220458984375,
+          "word": 131,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1412,
+      "image": "leonberger_18",
+      "changed_bins": [
+        128,
+        183
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.029031071811914444,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 200.2818603515625,
+          "y": 214.60092163085938,
+          "angle": 270.5348815917969,
+          "word": 183,
+          "retained": true
+        },
+        {
+          "x": 200.2818603515625,
+          "y": 214.60092163085938,
+          "angle": 86.9237060546875,
+          "word": 128,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2210,
+      "image": "boxer_184",
+      "changed_bins": [
+        26,
+        43
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01891949400305748,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 181.02914428710938,
+          "y": 118.87919616699219,
+          "angle": 181.67062377929688,
+          "word": 43,
+          "retained": true
+        },
+        {
+          "x": 181.02914428710938,
+          "y": 118.87919616699219,
+          "angle": 288.24853515625,
+          "word": 26,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1876,
+      "image": "leonberger_128",
+      "changed_bins": [
+        67,
+        84
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.02508643828332424,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 86.1167221069336,
+          "y": 33.33012008666992,
+          "angle": 45.81683349609375,
+          "word": 67,
+          "retained": true
+        },
+        {
+          "x": 86.1167221069336,
+          "y": 33.33012008666992,
+          "angle": 136.3065948486328,
+          "word": 84,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1674,
+      "image": "saint_bernard_107",
+      "changed_bins": [
+        108,
+        188
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.043746545910835266,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 51.13801193237305,
+          "y": 128.39584350585938,
+          "angle": 210.18087768554688,
+          "word": 108,
+          "retained": true
+        },
+        {
+          "x": 51.13801193237305,
+          "y": 128.39584350585938,
+          "angle": 106.65528869628906,
+          "word": 188,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 430,
+      "image": "english_cocker_spaniel_122",
+      "changed_bins": [
+        11,
+        68
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.018095703795552254,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 123.04594421386719,
+          "y": 111.91812133789062,
+          "angle": 137.98873901367188,
+          "word": 11,
+          "retained": true
+        },
+        {
+          "x": 123.04594421386719,
+          "y": 111.91812133789062,
+          "angle": 104.18128967285156,
+          "word": 68,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 731,
+      "image": "newfoundland_111",
+      "changed_bins": [
+        37,
+        152
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01376981008797884,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 91.81439208984375,
+          "y": 185.8470916748047,
+          "angle": 159.43548583984375,
+          "word": 37,
+          "retained": true
+        },
+        {
+          "x": 91.81439208984375,
+          "y": 185.8470916748047,
+          "angle": 26.36865234375,
+          "word": 152,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 162,
+      "image": "basset_hound_138",
+      "changed_bins": [
+        12,
+        147
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.04936141148209572,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 162.87644958496094,
+          "y": 6.270018100738525,
+          "angle": 195.3748321533203,
+          "word": 147,
+          "retained": true
+        },
+        {
+          "x": 162.87644958496094,
+          "y": 6.270018100738525,
+          "angle": 147.2626495361328,
+          "word": 12,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1225,
+      "image": "japanese_chin_110",
+      "changed_bins": [
+        108,
+        140
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01402726024389267,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 37.04966354370117,
+          "y": 197.57054138183594,
+          "angle": 350.7765808105469,
+          "word": 108,
+          "retained": true
+        },
+        {
+          "x": 37.04966354370117,
+          "y": 197.57054138183594,
+          "angle": 277.74273681640625,
+          "word": 140,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2369,
+      "image": "newfoundland_135",
+      "changed_bins": [
+        14,
+        88
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.01942525804042816,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 153.2616424560547,
+          "y": 174.5054473876953,
+          "angle": 168.33909606933594,
+          "word": 88,
+          "retained": true
+        },
+        {
+          "x": 153.2616424560547,
+          "y": 174.5054473876953,
+          "angle": 358.969482421875,
+          "word": 14,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2552,
+      "image": "keeshond_175",
+      "changed_bins": [
+        62,
+        90
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.014019315131008625,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 12.438782691955566,
+          "y": 35.25802230834961,
+          "angle": 69.74725341796875,
+          "word": 62,
+          "retained": true
+        },
+        {
+          "x": 12.438782691955566,
+          "y": 35.25802230834961,
+          "angle": 172.75677490234375,
+          "word": 90,
+          "retained": false
+        },
+        {
+          "x": 12.438782691955566,
+          "y": 35.25802230834961,
+          "angle": 281.93145751953125,
+          "word": 196,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 354,
+      "image": "British_Shorthair_185",
+      "changed_bins": [
+        153,
+        163
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0165084321051836,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 143.68572998046875,
+          "y": 208.96405029296875,
+          "angle": 196.113037109375,
+          "word": 153,
+          "retained": true
+        },
+        {
+          "x": 143.68572998046875,
+          "y": 208.96405029296875,
+          "angle": 23.989501953125,
+          "word": 163,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2943,
+      "image": "chihuahua_171",
+      "changed_bins": [
+        8,
+        129
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.0206576157361269,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 171.24147033691406,
+          "y": 9.875138282775879,
+          "angle": 102.42156982421875,
+          "word": 129,
+          "retained": true
+        },
+        {
+          "x": 171.24147033691406,
+          "y": 9.875138282775879,
+          "angle": 244.71435546875,
+          "word": 138,
+          "retained": true
+        },
+        {
+          "x": 171.24147033691406,
+          "y": 9.875138282775879,
+          "angle": 277.27850341796875,
+          "word": 8,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 1231,
+      "image": "german_shorthaired_107",
+      "changed_bins": [
+        12,
+        131
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.027355726808309555,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 139.4967803955078,
+          "y": 171.64439392089844,
+          "angle": 52.216522216796875,
+          "word": 50,
+          "retained": true
+        },
+        {
+          "x": 139.4967803955078,
+          "y": 171.64439392089844,
+          "angle": 95.03933715820312,
+          "word": 12,
+          "retained": true
+        },
+        {
+          "x": 139.4967803955078,
+          "y": 171.64439392089844,
+          "angle": 11.402435302734375,
+          "word": 131,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 2362,
+      "image": "staffordshire_bull_terrier_179",
+      "changed_bins": [
+        75,
+        117
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.022030724212527275,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 155.70111083984375,
+          "y": 151.6584930419922,
+          "angle": 119.16526794433594,
+          "word": 117,
+          "retained": true
+        },
+        {
+          "x": 155.70111083984375,
+          "y": 151.6584930419922,
+          "angle": 31.49188232421875,
+          "word": 75,
+          "retained": false
+        }
+      ]
+    },
+    {
+      "row": 528,
+      "image": "shiba_inu_178",
+      "changed_bins": [
+        99,
+        146
+      ],
+      "max_bin_error": 0.004999999888241291,
+      "response_cutoff": 0.017121445387601852,
+      "tie_explains_difference": true,
+      "cutoff_keypoints": [
+        {
+          "x": 129.07752990722656,
+          "y": 59.21550750732422,
+          "angle": 159.69219970703125,
+          "word": 99,
+          "retained": true
+        },
+        {
+          "x": 129.07752990722656,
+          "y": 59.21550750732422,
+          "angle": 28.986785888671875,
+          "word": 146,
+          "retained": false
+        }
+      ]
+    }
+  ]
+}

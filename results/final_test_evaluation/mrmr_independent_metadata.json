@@ -1,0 +1,91 @@
+{
+  "package": "mrmr-selection",
+  "package_version": "0.2.8",
+  "function": "mrmr.mrmr_classif",
+  "fit_split": "TRAIN only",
+  "relevance": "f",
+  "relevance_description": "ANOVA F-statistic (sklearn f_classif)",
+  "redundancy": "c",
+  "redundancy_description": "absolute Pearson correlation",
+  "denominator": "mean",
+  "criterion": "quotient: relevance / mean absolute redundancy",
+  "only_same_domain": false,
+  "ranking_prefix_reuse": true,
+  "ranking_prefix_explanation": "The package documents its output as a greedy ranking; the first 20 and 50 entries of the 100-feature ranking are reused.",
+  "schema_version": 1,
+  "official_design": "three independent rankings; no feature-method concatenation",
+  "methods": {
+    "handcrafted": {
+      "display_name": "Handcrafted",
+      "feature_key": "all_handcrafted",
+      "source_dimension": 2208,
+      "source_matrix": "features/X_train_all_handcrafted.npy",
+      "ranking_file": "results/mrmr_handcrafted_selected_features.json",
+      "result_file": "results/mrmr_handcrafted_val.csv",
+      "feature_selection_seconds": 148.04383009999947,
+      "best_selected_features": 100,
+      "best_VAL_accuracy": 0.18342391304347827,
+      "best_VAL_macro_F1": 0.17560205666570716
+    },
+    "vit": {
+      "display_name": "Frozen ViT-B/16",
+      "feature_key": "vit",
+      "source_dimension": 768,
+      "source_matrix": "features/X_train_vit.npy",
+      "ranking_file": "results/mrmr_vit_selected_features.json",
+      "result_file": "results/mrmr_vit_val.csv",
+      "feature_selection_seconds": 43.90114910000011,
+      "best_selected_features": 100,
+      "best_VAL_accuracy": 0.9035326086956522,
+      "best_VAL_macro_F1": 0.9029129462167514
+    },
+    "sift_bovw": {
+      "display_name": "SIFT-BoVW-200",
+      "feature_key": "sift_bovw_200",
+      "source_dimension": 200,
+      "source_matrix": "features/X_train_sift_bovw_200.npy",
+      "ranking_file": "results/mrmr_sift_bovw_selected_features.json",
+      "result_file": "results/mrmr_sift_bovw_val.csv",
+      "feature_selection_seconds": 8.604667899999185,
+      "best_selected_features": 100,
+      "best_VAL_accuracy": 0.09103260869565218,
+      "best_VAL_macro_F1": 0.08277252588520409
+    }
+  },
+  "selection_sizes": [
+    20,
+    50,
+    100
+  ],
+  "mrmr_n_jobs": 1,
+  "knn_implementation": "cse480.knn NumPy KNN",
+  "standardization": "selected TRAIN columns fit mean/std; same TRAIN statistics transform VAL",
+  "tie_break": "closest tied neighbour",
+  "train_labels_used_for_selection": true,
+  "val_labels_used_for_selection": false,
+  "test_arrays_loaded": false,
+  "test_predictions_executed": false,
+  "input_sha256": {
+    "features/feature_dictionary_all_features.json": "9783017f852e17ac7be262f8b33daadf4bdf1c83a9353bb5d5ef4db6ff1e07b5",
+    "features/X_train_all_handcrafted.npy": "42bdda36b6d3d7e1714c21babe839ed07d654c0d8429157ee5e14fec08047f56",
+    "features/y_train_all_handcrafted.npy": "0307ce5af2e39e4cac198988938c20d81d95f5ee73a21e3677b56ab820ca10d1",
+    "features/X_val_all_handcrafted.npy": "893e44d5d7a3d67889155e7e6f28ac10b01558afc91984fbc8fc786bf27d1ec0",
+    "features/y_val_all_handcrafted.npy": "7da7035f905d1fc19efa370c472457ab36071aa50bd746f364ca6bd28e0010cb",
+    "features/X_train_vit.npy": "acf69f9358fca8014da32eac00fb253f1f0ba3dde9d27c80a9a60293ff751158",
+    "features/y_train_vit.npy": "0307ce5af2e39e4cac198988938c20d81d95f5ee73a21e3677b56ab820ca10d1",
+    "features/X_val_vit.npy": "d0734dc3e00c7e6f8a534f079f51272fe454e84f97eb74f3cfb7bf81facfb7e2",
+    "features/y_val_vit.npy": "7da7035f905d1fc19efa370c472457ab36071aa50bd746f364ca6bd28e0010cb",
+    "features/X_train_sift_bovw_200.npy": "4206e0df7d733059bf4e55a0715a6f26c5a4f5f5baa08d69570331567a0c377d",
+    "features/y_train_sift_bovw_200.npy": "0307ce5af2e39e4cac198988938c20d81d95f5ee73a21e3677b56ab820ca10d1",
+    "features/X_val_sift_bovw_200.npy": "97a6eaf32640faece41d6d5d9539aeba177be35c26fea91c36f9353914965a96",
+    "features/y_val_sift_bovw_200.npy": "7da7035f905d1fc19efa370c472457ab36071aa50bd746f364ca6bd28e0010cb"
+  },
+  "input_files_unchanged": true,
+  "software": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1"
+  }
+}

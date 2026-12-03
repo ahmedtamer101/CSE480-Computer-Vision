@@ -1,0 +1,48 @@
+{
+  "hog": {
+    "train": {
+      "images": 2944,
+      "total_extraction_seconds": 35.571934,
+      "mean_seconds_per_image": 0.012083,
+      "minimum_seconds_per_image": 0.008543,
+      "maximum_seconds_per_image": 0.226916
+    },
+    "val": {
+      "images": 736,
+      "total_extraction_seconds": 8.753254,
+      "mean_seconds_per_image": 0.011893,
+      "minimum_seconds_per_image": 0.0086,
+      "maximum_seconds_per_image": 0.043093
+    },
+    "test": {
+      "images": 3669,
+      "total_extraction_seconds": 45.047692,
+      "mean_seconds_per_image": 0.012278,
+      "minimum_seconds_per_image": 0.008536,
+      "maximum_seconds_per_image": 0.053975
+    }
+  },
+  "hog_pooled": {
+    "train": {
+      "images": 2944,
+      "total_extraction_seconds": 32.500377,
+      "mean_seconds_per_image": 0.01104,
+      "minimum_seconds_per_image": 0.007617,
+      "maximum_seconds_per_image": 0.072999
+    },
+    "val": {
+      "images": 736,
+      "total_extraction_seconds": 8.038897,
+      "mean_seconds_per_image": 0.010922,
+      "minimum_seconds_per_image": 0.007819,
+      "maximum_seconds_per_image": 0.037963
+    },
+    "test": {
+      "images": 3669,
+      "total_extraction_seconds": 41.468506,
+      "mean_seconds_per_image": 0.011302,
+      "minimum_seconds_per_image": 0.007784,
+      "maximum_seconds_per_image": 0.04141
+    }
+  }
+}

@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+glcm,euclidean,3,0.072011,0.071023
+glcm,euclidean,5,0.066576,0.064762
+glcm,euclidean,9,0.084239,0.084114
+glcm,euclidean,15,0.084239,0.082062
+glcm,cosine,3,0.07337,0.071125
+glcm,cosine,5,0.069293,0.066818
+glcm,cosine,9,0.065217,0.060106
+glcm,cosine,15,0.078804,0.067372

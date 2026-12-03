@@ -1,0 +1,17 @@
+{
+  "case_id": "all_features__1nn",
+  "feature_key": "all_features",
+  "variant": "1nn",
+  "feature_count": 3184,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.7309782608695652,
+  "VAL_macro_F1": 0.7225410598938028,
+  "VAL_prediction_s": 10.247577499998442,
+  "TEST_accuracy": 0.720087217225402,
+  "TEST_macro_F1": 0.7065908764917236,
+  "scaling_s": 0.08706689999962691,
+  "neighbor_setup_s": 0.019677599993883632,
+  "TEST_prediction_s": 50.99834550000378,
+  "TEST_prediction_s_per_image": 0.013899794358136762
+}

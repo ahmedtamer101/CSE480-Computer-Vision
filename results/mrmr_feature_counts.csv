@@ -1,0 +1,4 @@
+selected_features,color,lbp,glcm,hog,hog_pooled,vit,sift_bovw_200
+20,0,0,0,0,0,20,0
+50,0,0,0,0,0,50,0
+100,0,0,0,0,0,100,0

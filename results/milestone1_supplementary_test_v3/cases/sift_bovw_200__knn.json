@@ -1,0 +1,17 @@
+{
+  "case_id": "sift_bovw_200__knn",
+  "feature_key": "sift_bovw_200",
+  "variant": "knn",
+  "feature_count": 200,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.12228260869565218,
+  "VAL_macro_F1": 0.113520623102,
+  "VAL_prediction_s": 0.12678470000537345,
+  "TEST_accuracy": 0.10084491687108203,
+  "TEST_macro_F1": 0.09117647112951492,
+  "scaling_s": 0.004339600003731903,
+  "neighbor_setup_s": 0.003377199995156843,
+  "TEST_prediction_s": 0.6416311000066344,
+  "TEST_prediction_s_per_image": 0.00017487901335694586
+}

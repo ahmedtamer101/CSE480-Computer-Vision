@@ -1,0 +1,63 @@
+{
+  "package": "mrmr-selection",
+  "package_version": "0.2.8",
+  "function": "mrmr.mrmr_classif",
+  "fit_split": "TRAIN only",
+  "relevance": "f",
+  "relevance_description": "ANOVA F-statistic (sklearn f_classif)",
+  "redundancy": "c",
+  "redundancy_description": "absolute Pearson correlation",
+  "denominator": "mean",
+  "criterion": "quotient: relevance / mean absolute redundancy",
+  "only_same_domain": false,
+  "ranking_prefix_reuse": true,
+  "ranking_prefix_explanation": "The package documents its output as a greedy ranking; the first 20 and 50 entries of the 100-feature ranking are reused.",
+  "selection_sizes": [
+    20,
+    50,
+    100
+  ],
+  "single_ranking_size": 100,
+  "feature_selection_seconds": 51.837708899984136,
+  "mrmr_n_jobs": 1,
+  "knn": {
+    "implementation": "existing NumPy cse480.knn",
+    "K": 15,
+    "distance": "cosine",
+    "voting": "uniform majority",
+    "tie_break": "closest tied neighbour",
+    "standardization": "fit selected TRAIN columns only"
+  },
+  "input_shapes": {
+    "TRAIN": [
+      2944,
+      3176
+    ],
+    "VAL": [
+      736,
+      3176
+    ],
+    "TEST_integrity_only": [
+      3669,
+      3176
+    ]
+  },
+  "source_sha256": {
+    "X_train_all_features.npy": "6ab79916ffcc5f85ec84107a62820005f2c21670f32287b66edc8748b3c0a5e4",
+    "y_train_all_features.npy": "0307ce5af2e39e4cac198988938c20d81d95f5ee73a21e3677b56ab820ca10d1",
+    "X_val_all_features.npy": "63278c95cd89ed22aaa89dda1966ff793474200bd1431e4ff7c2efe8657e0915",
+    "y_val_all_features.npy": "7da7035f905d1fc19efa370c472457ab36071aa50bd746f364ca6bd28e0010cb",
+    "X_test_all_features.npy": "a736a1e87d6a2e503161a57dd47940c07b08917e9107c7f8357f488a6166fac4",
+    "y_test_all_features.npy": "c6d49cec50423e6b0b699740c933ae50563da4c3cafe4daed53dec0c912627db",
+    "feature_dictionary_all_features.json": "9783017f852e17ac7be262f8b33daadf4bdf1c83a9353bb5d5ef4db6ff1e07b5"
+  },
+  "source_files_unchanged": true,
+  "val_labels_used_for_selection": false,
+  "test_features_used_for_selection_or_knn": false,
+  "test_labels_used_for_selection_or_metrics": false,
+  "python_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "scikit_learn_version": "1.9.1"
+}

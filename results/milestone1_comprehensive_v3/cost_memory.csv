@@ -1,0 +1,10 @@
+feature_key,peak_process_resident_bytes,measurement_source
+color,170627072,milestone1_revision_v2 measured on the same verified matrices and classifier
+lbp,177446912,milestone1_revision_v2 measured on the same verified matrices and classifier
+glcm,201228288,measured in comprehensive Stage A
+hog,374448128,milestone1_revision_v2 measured on the same verified matrices and classifier
+hog_pooled,174882816,milestone1_revision_v2 measured on the same verified matrices and classifier
+all_handcrafted,413921280,measured in comprehensive Stage A
+vit,252108800,milestone1_revision_v2 measured on the same verified matrices and classifier
+sift_bovw_200,182693888,milestone1_revision_v2 measured on the same verified matrices and classifier
+all_features,511057920,measured in comprehensive Stage A

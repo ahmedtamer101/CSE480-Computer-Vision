@@ -1,0 +1,26 @@
+{
+  "train": {
+    "images": 2944,
+    "total_extraction_seconds": 33.979075,
+    "mean_seconds_per_image": 0.011542,
+    "minimum_seconds_per_image": 0.005355,
+    "maximum_seconds_per_image": 0.180041,
+    "vocabulary_train_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+  },
+  "val": {
+    "images": 736,
+    "total_extraction_seconds": 8.219578,
+    "mean_seconds_per_image": 0.011168,
+    "minimum_seconds_per_image": 0.005769,
+    "maximum_seconds_per_image": 0.048977,
+    "vocabulary_train_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+  },
+  "test": {
+    "images": 3669,
+    "total_extraction_seconds": 41.350364,
+    "mean_seconds_per_image": 0.01127,
+    "minimum_seconds_per_image": 0.005584,
+    "maximum_seconds_per_image": 0.065339,
+    "vocabulary_train_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+  }
+}

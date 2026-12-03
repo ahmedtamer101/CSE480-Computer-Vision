@@ -1,0 +1,4 @@
+method,feature_key,original_dimension,K,distance,voting,VAL_accuracy,VAL_macro_F1,KNN_prediction_seconds,KNN_seconds_per_VAL_image
+Handcrafted,all_handcrafted,2208,15,cosine,uniform,0.152173913,0.146293837,0.6073603,0.000825218
+Frozen ViT-B/16,vit,768,9,cosine,uniform,0.925271739,0.925101024,0.2753107,0.000374063
+SIFT-BoVW-200,sift_bovw_200,200,15,cosine,uniform,0.122282609,0.113520623,0.1426206,0.000193778

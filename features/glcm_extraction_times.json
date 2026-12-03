@@ -1,0 +1,23 @@
+{
+  "train": {
+    "images": 2944,
+    "wall_seconds": 37.975184,
+    "mean_seconds_per_image": 0.009393,
+    "minimum_seconds_per_image": 0.006264,
+    "maximum_seconds_per_image": 0.106387
+  },
+  "val": {
+    "images": 736,
+    "wall_seconds": 8.722418,
+    "mean_seconds_per_image": 0.008622,
+    "minimum_seconds_per_image": 0.006497,
+    "maximum_seconds_per_image": 0.019278
+  },
+  "test": {
+    "images": 3669,
+    "wall_seconds": 47.044168,
+    "mean_seconds_per_image": 0.009232,
+    "minimum_seconds_per_image": 0.006378,
+    "maximum_seconds_per_image": 0.030909
+  }
+}

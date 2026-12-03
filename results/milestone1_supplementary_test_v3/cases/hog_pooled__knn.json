@@ -1,0 +1,17 @@
+{
+  "case_id": "hog_pooled__knn",
+  "feature_key": "hog_pooled",
+  "variant": "knn",
+  "feature_count": 144,
+  "K": 9,
+  "distance": "cosine",
+  "VAL_accuracy": 0.09510869565217392,
+  "VAL_macro_F1": 0.09263771839456766,
+  "VAL_prediction_s": 0.12365319999662461,
+  "TEST_accuracy": 0.07168165712728264,
+  "TEST_macro_F1": 0.07136042854279086,
+  "scaling_s": 0.003150799995637499,
+  "neighbor_setup_s": 0.002242300004581921,
+  "TEST_prediction_s": 0.6183071999985259,
+  "TEST_prediction_s_per_image": 0.0001685219950936293
+}

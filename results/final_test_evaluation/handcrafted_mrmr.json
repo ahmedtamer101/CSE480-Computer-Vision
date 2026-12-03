@@ -1,0 +1,13 @@
+{
+  "method": "handcrafted_mrmr",
+  "feature_count": 100,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.183423913,
+  "VAL_macro_F1": 0.175602057,
+  "TEST_accuracy": 0.14009266830198963,
+  "TEST_macro_F1": 0.13785815449891908,
+  "prediction_seconds": 0.14854560000094352,
+  "seconds_per_TEST_image": 4.0486672118000414e-05,
+  "standardizer_fit_split": "TRAIN"
+}

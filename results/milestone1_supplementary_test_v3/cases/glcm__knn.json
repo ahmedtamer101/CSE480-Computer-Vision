@@ -1,0 +1,17 @@
+{
+  "case_id": "glcm__knn",
+  "feature_key": "glcm",
+  "variant": "knn",
+  "feature_count": 48,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.08559782608695653,
+  "VAL_macro_F1": 0.07636297977953392,
+  "VAL_prediction_s": 0.11791619999712566,
+  "TEST_accuracy": 0.06050695012264922,
+  "TEST_macro_F1": 0.05650233625146208,
+  "scaling_s": 0.0006381000057444908,
+  "neighbor_setup_s": 0.0008774000016273931,
+  "TEST_prediction_s": 0.5850849000053131,
+  "TEST_prediction_s_per_image": 0.00015946713000962473
+}

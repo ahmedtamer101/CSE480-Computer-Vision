@@ -1,0 +1,17 @@
+{
+  "case_id": "color__knn",
+  "feature_key": "color",
+  "variant": "knn",
+  "feature_count": 90,
+  "K": 3,
+  "distance": "cosine",
+  "VAL_accuracy": 0.13722826086956522,
+  "VAL_macro_F1": 0.13176067002759434,
+  "VAL_prediction_s": 0.15431990000070073,
+  "TEST_accuracy": 0.05478331970564186,
+  "TEST_macro_F1": 0.055674592721915314,
+  "scaling_s": 0.0023636999976588413,
+  "neighbor_setup_s": 0.0014443000036408193,
+  "TEST_prediction_s": 0.6125876000005519,
+  "TEST_prediction_s_per_image": 0.0001669630962116522
+}

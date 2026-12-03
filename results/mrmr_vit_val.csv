@@ -1,0 +1,4 @@
+method,feature_key,original_dimension,selected_features,K,distance,voting,VAL_accuracy,VAL_macro_F1,feature_selection_seconds,KNN_prediction_seconds,KNN_seconds_per_VAL_image
+Frozen ViT-B/16,vit,768,20,9,cosine,uniform,0.815217391,0.811049578,43.901149,0.114732,0.000155886
+Frozen ViT-B/16,vit,768,50,9,cosine,uniform,0.89673913,0.895934277,43.901149,0.10963,0.000148953
+Frozen ViT-B/16,vit,768,100,9,cosine,uniform,0.903532609,0.902912946,43.901149,0.119525,0.000162398

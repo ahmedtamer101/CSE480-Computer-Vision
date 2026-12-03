@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+lbp,euclidean,3,0.131793,0.125295
+lbp,euclidean,5,0.13587,0.129693
+lbp,euclidean,9,0.127717,0.124032
+lbp,euclidean,15,0.127717,0.124323
+lbp,cosine,3,0.111413,0.105898
+lbp,cosine,5,0.11413,0.10892
+lbp,cosine,9,0.103261,0.096293
+lbp,cosine,15,0.101902,0.093359

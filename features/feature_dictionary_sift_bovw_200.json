@@ -1,0 +1,4206 @@
+{
+  "feature_set": "sift_bovw",
+  "number_of_features": 200,
+  "features": [
+    {
+      "index": 0,
+      "name": "SIFT_BoVW_word_0",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 0",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 1,
+      "name": "SIFT_BoVW_word_1",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 1",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 2,
+      "name": "SIFT_BoVW_word_2",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 2",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 3,
+      "name": "SIFT_BoVW_word_3",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 3",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 4,
+      "name": "SIFT_BoVW_word_4",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 4",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 5,
+      "name": "SIFT_BoVW_word_5",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 5",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 6,
+      "name": "SIFT_BoVW_word_6",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 6",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 7,
+      "name": "SIFT_BoVW_word_7",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 7",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 8,
+      "name": "SIFT_BoVW_word_8",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 8",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 9,
+      "name": "SIFT_BoVW_word_9",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 9",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 10,
+      "name": "SIFT_BoVW_word_10",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 10",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 11,
+      "name": "SIFT_BoVW_word_11",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 11",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 12,
+      "name": "SIFT_BoVW_word_12",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 12",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 13,
+      "name": "SIFT_BoVW_word_13",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 13",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 14,
+      "name": "SIFT_BoVW_word_14",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 14",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 15,
+      "name": "SIFT_BoVW_word_15",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 15",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 16,
+      "name": "SIFT_BoVW_word_16",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 16",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 17,
+      "name": "SIFT_BoVW_word_17",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 17",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 18,
+      "name": "SIFT_BoVW_word_18",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 18",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 19,
+      "name": "SIFT_BoVW_word_19",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 19",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 20,
+      "name": "SIFT_BoVW_word_20",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 20",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 21,
+      "name": "SIFT_BoVW_word_21",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 21",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 22,
+      "name": "SIFT_BoVW_word_22",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 22",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 23,
+      "name": "SIFT_BoVW_word_23",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 23",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 24,
+      "name": "SIFT_BoVW_word_24",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 24",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 25,
+      "name": "SIFT_BoVW_word_25",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 25",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 26,
+      "name": "SIFT_BoVW_word_26",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 26",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 27,
+      "name": "SIFT_BoVW_word_27",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 27",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 28,
+      "name": "SIFT_BoVW_word_28",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 28",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 29,
+      "name": "SIFT_BoVW_word_29",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 29",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 30,
+      "name": "SIFT_BoVW_word_30",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 30",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 31,
+      "name": "SIFT_BoVW_word_31",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 31",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 32,
+      "name": "SIFT_BoVW_word_32",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 32",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 33,
+      "name": "SIFT_BoVW_word_33",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 33",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 34,
+      "name": "SIFT_BoVW_word_34",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 34",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 35,
+      "name": "SIFT_BoVW_word_35",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 35",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 36,
+      "name": "SIFT_BoVW_word_36",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 36",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 37,
+      "name": "SIFT_BoVW_word_37",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 37",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 38,
+      "name": "SIFT_BoVW_word_38",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 38",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 39,
+      "name": "SIFT_BoVW_word_39",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 39",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 40,
+      "name": "SIFT_BoVW_word_40",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 40",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 41,
+      "name": "SIFT_BoVW_word_41",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 41",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 42,
+      "name": "SIFT_BoVW_word_42",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 42",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 43,
+      "name": "SIFT_BoVW_word_43",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 43",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 44,
+      "name": "SIFT_BoVW_word_44",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 44",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 45,
+      "name": "SIFT_BoVW_word_45",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 45",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 46,
+      "name": "SIFT_BoVW_word_46",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 46",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 47,
+      "name": "SIFT_BoVW_word_47",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 47",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 48,
+      "name": "SIFT_BoVW_word_48",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 48",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 49,
+      "name": "SIFT_BoVW_word_49",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 49",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 50,
+      "name": "SIFT_BoVW_word_50",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 50",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 51,
+      "name": "SIFT_BoVW_word_51",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 51",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 52,
+      "name": "SIFT_BoVW_word_52",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 52",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 53,
+      "name": "SIFT_BoVW_word_53",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 53",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 54,
+      "name": "SIFT_BoVW_word_54",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 54",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 55,
+      "name": "SIFT_BoVW_word_55",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 55",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 56,
+      "name": "SIFT_BoVW_word_56",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 56",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 57,
+      "name": "SIFT_BoVW_word_57",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 57",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 58,
+      "name": "SIFT_BoVW_word_58",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 58",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 59,
+      "name": "SIFT_BoVW_word_59",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 59",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 60,
+      "name": "SIFT_BoVW_word_60",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 60",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 61,
+      "name": "SIFT_BoVW_word_61",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 61",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 62,
+      "name": "SIFT_BoVW_word_62",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 62",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 63,
+      "name": "SIFT_BoVW_word_63",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 63",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 64,
+      "name": "SIFT_BoVW_word_64",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 64",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 65,
+      "name": "SIFT_BoVW_word_65",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 65",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 66,
+      "name": "SIFT_BoVW_word_66",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 66",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 67,
+      "name": "SIFT_BoVW_word_67",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 67",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 68,
+      "name": "SIFT_BoVW_word_68",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 68",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 69,
+      "name": "SIFT_BoVW_word_69",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 69",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 70,
+      "name": "SIFT_BoVW_word_70",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 70",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 71,
+      "name": "SIFT_BoVW_word_71",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 71",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 72,
+      "name": "SIFT_BoVW_word_72",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 72",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 73,
+      "name": "SIFT_BoVW_word_73",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 73",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 74,
+      "name": "SIFT_BoVW_word_74",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 74",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 75,
+      "name": "SIFT_BoVW_word_75",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 75",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 76,
+      "name": "SIFT_BoVW_word_76",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 76",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 77,
+      "name": "SIFT_BoVW_word_77",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 77",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 78,
+      "name": "SIFT_BoVW_word_78",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 78",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 79,
+      "name": "SIFT_BoVW_word_79",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 79",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 80,
+      "name": "SIFT_BoVW_word_80",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 80",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 81,
+      "name": "SIFT_BoVW_word_81",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 81",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 82,
+      "name": "SIFT_BoVW_word_82",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 82",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 83,
+      "name": "SIFT_BoVW_word_83",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 83",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 84,
+      "name": "SIFT_BoVW_word_84",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 84",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 85,
+      "name": "SIFT_BoVW_word_85",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 85",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 86,
+      "name": "SIFT_BoVW_word_86",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 86",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 87,
+      "name": "SIFT_BoVW_word_87",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 87",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 88,
+      "name": "SIFT_BoVW_word_88",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 88",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 89,
+      "name": "SIFT_BoVW_word_89",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 89",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 90,
+      "name": "SIFT_BoVW_word_90",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 90",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 91,
+      "name": "SIFT_BoVW_word_91",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 91",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 92,
+      "name": "SIFT_BoVW_word_92",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 92",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 93,
+      "name": "SIFT_BoVW_word_93",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 93",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 94,
+      "name": "SIFT_BoVW_word_94",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 94",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 95,
+      "name": "SIFT_BoVW_word_95",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 95",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 96,
+      "name": "SIFT_BoVW_word_96",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 96",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 97,
+      "name": "SIFT_BoVW_word_97",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 97",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 98,
+      "name": "SIFT_BoVW_word_98",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 98",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 99,
+      "name": "SIFT_BoVW_word_99",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 99",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 100,
+      "name": "SIFT_BoVW_word_100",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 100",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 101,
+      "name": "SIFT_BoVW_word_101",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 101",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 102,
+      "name": "SIFT_BoVW_word_102",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 102",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 103,
+      "name": "SIFT_BoVW_word_103",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 103",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 104,
+      "name": "SIFT_BoVW_word_104",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 104",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 105,
+      "name": "SIFT_BoVW_word_105",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 105",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 106,
+      "name": "SIFT_BoVW_word_106",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 106",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 107,
+      "name": "SIFT_BoVW_word_107",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 107",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 108,
+      "name": "SIFT_BoVW_word_108",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 108",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 109,
+      "name": "SIFT_BoVW_word_109",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 109",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 110,
+      "name": "SIFT_BoVW_word_110",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 110",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 111,
+      "name": "SIFT_BoVW_word_111",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 111",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 112,
+      "name": "SIFT_BoVW_word_112",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 112",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 113,
+      "name": "SIFT_BoVW_word_113",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 113",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 114,
+      "name": "SIFT_BoVW_word_114",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 114",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 115,
+      "name": "SIFT_BoVW_word_115",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 115",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 116,
+      "name": "SIFT_BoVW_word_116",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 116",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 117,
+      "name": "SIFT_BoVW_word_117",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 117",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 118,
+      "name": "SIFT_BoVW_word_118",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 118",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 119,
+      "name": "SIFT_BoVW_word_119",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 119",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 120,
+      "name": "SIFT_BoVW_word_120",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 120",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 121,
+      "name": "SIFT_BoVW_word_121",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 121",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 122,
+      "name": "SIFT_BoVW_word_122",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 122",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 123,
+      "name": "SIFT_BoVW_word_123",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 123",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 124,
+      "name": "SIFT_BoVW_word_124",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 124",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 125,
+      "name": "SIFT_BoVW_word_125",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 125",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 126,
+      "name": "SIFT_BoVW_word_126",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 126",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 127,
+      "name": "SIFT_BoVW_word_127",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 127",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 128,
+      "name": "SIFT_BoVW_word_128",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 128",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 129,
+      "name": "SIFT_BoVW_word_129",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 129",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 130,
+      "name": "SIFT_BoVW_word_130",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 130",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 131,
+      "name": "SIFT_BoVW_word_131",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 131",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 132,
+      "name": "SIFT_BoVW_word_132",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 132",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 133,
+      "name": "SIFT_BoVW_word_133",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 133",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 134,
+      "name": "SIFT_BoVW_word_134",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 134",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 135,
+      "name": "SIFT_BoVW_word_135",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 135",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 136,
+      "name": "SIFT_BoVW_word_136",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 136",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 137,
+      "name": "SIFT_BoVW_word_137",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 137",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 138,
+      "name": "SIFT_BoVW_word_138",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 138",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 139,
+      "name": "SIFT_BoVW_word_139",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 139",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 140,
+      "name": "SIFT_BoVW_word_140",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 140",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 141,
+      "name": "SIFT_BoVW_word_141",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 141",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 142,
+      "name": "SIFT_BoVW_word_142",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 142",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 143,
+      "name": "SIFT_BoVW_word_143",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 143",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 144,
+      "name": "SIFT_BoVW_word_144",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 144",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 145,
+      "name": "SIFT_BoVW_word_145",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 145",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 146,
+      "name": "SIFT_BoVW_word_146",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 146",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 147,
+      "name": "SIFT_BoVW_word_147",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 147",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 148,
+      "name": "SIFT_BoVW_word_148",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 148",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 149,
+      "name": "SIFT_BoVW_word_149",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 149",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 150,
+      "name": "SIFT_BoVW_word_150",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 150",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 151,
+      "name": "SIFT_BoVW_word_151",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 151",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 152,
+      "name": "SIFT_BoVW_word_152",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 152",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 153,
+      "name": "SIFT_BoVW_word_153",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 153",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 154,
+      "name": "SIFT_BoVW_word_154",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 154",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 155,
+      "name": "SIFT_BoVW_word_155",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 155",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 156,
+      "name": "SIFT_BoVW_word_156",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 156",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 157,
+      "name": "SIFT_BoVW_word_157",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 157",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 158,
+      "name": "SIFT_BoVW_word_158",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 158",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 159,
+      "name": "SIFT_BoVW_word_159",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 159",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 160,
+      "name": "SIFT_BoVW_word_160",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 160",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 161,
+      "name": "SIFT_BoVW_word_161",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 161",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 162,
+      "name": "SIFT_BoVW_word_162",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 162",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 163,
+      "name": "SIFT_BoVW_word_163",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 163",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 164,
+      "name": "SIFT_BoVW_word_164",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 164",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 165,
+      "name": "SIFT_BoVW_word_165",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 165",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 166,
+      "name": "SIFT_BoVW_word_166",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 166",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 167,
+      "name": "SIFT_BoVW_word_167",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 167",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 168,
+      "name": "SIFT_BoVW_word_168",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 168",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 169,
+      "name": "SIFT_BoVW_word_169",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 169",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 170,
+      "name": "SIFT_BoVW_word_170",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 170",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 171,
+      "name": "SIFT_BoVW_word_171",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 171",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 172,
+      "name": "SIFT_BoVW_word_172",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 172",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 173,
+      "name": "SIFT_BoVW_word_173",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 173",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 174,
+      "name": "SIFT_BoVW_word_174",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 174",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 175,
+      "name": "SIFT_BoVW_word_175",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 175",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 176,
+      "name": "SIFT_BoVW_word_176",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 176",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 177,
+      "name": "SIFT_BoVW_word_177",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 177",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 178,
+      "name": "SIFT_BoVW_word_178",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 178",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 179,
+      "name": "SIFT_BoVW_word_179",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 179",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 180,
+      "name": "SIFT_BoVW_word_180",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 180",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 181,
+      "name": "SIFT_BoVW_word_181",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 181",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 182,
+      "name": "SIFT_BoVW_word_182",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 182",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 183,
+      "name": "SIFT_BoVW_word_183",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 183",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 184,
+      "name": "SIFT_BoVW_word_184",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 184",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 185,
+      "name": "SIFT_BoVW_word_185",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 185",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 186,
+      "name": "SIFT_BoVW_word_186",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 186",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 187,
+      "name": "SIFT_BoVW_word_187",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 187",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 188,
+      "name": "SIFT_BoVW_word_188",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 188",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 189,
+      "name": "SIFT_BoVW_word_189",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 189",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 190,
+      "name": "SIFT_BoVW_word_190",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 190",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 191,
+      "name": "SIFT_BoVW_word_191",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 191",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 192,
+      "name": "SIFT_BoVW_word_192",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 192",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 193,
+      "name": "SIFT_BoVW_word_193",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 193",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 194,
+      "name": "SIFT_BoVW_word_194",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 194",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 195,
+      "name": "SIFT_BoVW_word_195",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 195",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 196,
+      "name": "SIFT_BoVW_word_196",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 196",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 197,
+      "name": "SIFT_BoVW_word_197",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 197",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 198,
+      "name": "SIFT_BoVW_word_198",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 198",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    },
+    {
+      "index": 199,
+      "name": "SIFT_BoVW_word_199",
+      "method": "sift_bag_of_visual_words",
+      "how_computed": "L1-normalized count of image SIFT descriptors assigned to TRAIN-fitted visual word 199",
+      "preprocessing": "RGB converted to uint8 grayscale and resized to 224x224 using OpenCV INTER_AREA; at most 200 OpenCV SIFT descriptors per image",
+      "resolution": [
+        224,
+        224
+      ],
+      "parameters": {
+        "sift_descriptor_size": 128,
+        "maximum_keypoints_per_image": 200,
+        "vocabulary_size": 200,
+        "vocabulary_algorithm": "MiniBatchKMeans",
+        "vocabulary_fit_split": "TRAIN only",
+        "random_state": 42,
+        "maximum_sampled_train_descriptors": 100000,
+        "histogram_normalization": "L1"
+      }
+    }
+  ]
+}

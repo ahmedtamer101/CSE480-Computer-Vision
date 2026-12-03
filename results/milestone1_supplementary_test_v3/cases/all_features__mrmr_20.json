@@ -1,0 +1,17 @@
+{
+  "case_id": "all_features__mrmr_20",
+  "feature_key": "all_features",
+  "variant": "mrmr_20",
+  "feature_count": 20,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.8233695652173914,
+  "VAL_macro_F1": 0.8207448314793836,
+  "VAL_prediction_s": 0.11246569999639178,
+  "TEST_accuracy": 0.8157536113382393,
+  "TEST_macro_F1": 0.8076839248552977,
+  "scaling_s": 0.00040409999928670004,
+  "neighbor_setup_s": 0.0002412999965599738,
+  "TEST_prediction_s": 0.5831604000049992,
+  "TEST_prediction_s_per_image": 0.00015894260016489486
+}

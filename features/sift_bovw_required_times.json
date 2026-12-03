@@ -1,0 +1,64 @@
+{
+  "100": {
+    "train": {
+      "images": 2944,
+      "vocabulary_size": 100,
+      "total_encoding_seconds": 3.191471,
+      "mean_seconds_per_image": 0.001084,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+    },
+    "val": {
+      "images": 736,
+      "vocabulary_size": 100,
+      "total_encoding_seconds": 0.849097,
+      "mean_seconds_per_image": 0.001154,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "3a434df24d6dea73012f3e6f0afbcc472ed7b41d0651faecd977083319a1f986"
+    }
+  },
+  "200": {
+    "train": {
+      "images": 2944,
+      "vocabulary_size": 200,
+      "total_encoding_seconds": 4.141597,
+      "mean_seconds_per_image": 0.001407,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+    },
+    "val": {
+      "images": 736,
+      "vocabulary_size": 200,
+      "total_encoding_seconds": 0.900964,
+      "mean_seconds_per_image": 0.001224,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "3a434df24d6dea73012f3e6f0afbcc472ed7b41d0651faecd977083319a1f986"
+    },
+    "test": {
+      "images": 3669,
+      "vocabulary_size": 200,
+      "total_encoding_seconds": 4.189267,
+      "mean_seconds_per_image": 0.001142,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "83308eaab044b8daa3b71b8ee6b8b49b176827b93451544e7f00803626f7c389"
+    }
+  },
+  "500": {
+    "train": {
+      "images": 2944,
+      "vocabulary_size": 500,
+      "total_encoding_seconds": 4.221089,
+      "mean_seconds_per_image": 0.001434,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347"
+    },
+    "val": {
+      "images": 736,
+      "vocabulary_size": 500,
+      "total_encoding_seconds": 1.252614,
+      "mean_seconds_per_image": 0.001702,
+      "sample_sha256": "82610fec46cbdf3c20f865d6e644604d188aef1176adf590bd075f6ff9cc24c2",
+      "split_index_sha256": "3a434df24d6dea73012f3e6f0afbcc472ed7b41d0651faecd977083319a1f986"
+    }
+  }
+}

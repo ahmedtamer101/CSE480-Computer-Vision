@@ -1,0 +1,7 @@
+method,feature_count,one_time_TRAIN_mrmr_selection_seconds,VAL_KNN_prediction_seconds,VAL_KNN_seconds_per_image,TEST_KNN_prediction_seconds,TEST_KNN_seconds_per_image,VAL_timing_source
+handcrafted_full,2208,,0.6073603,0.000825218,1.1571522999984154,0.0003153862905419502,results/mrmr_full_feature_baselines_val.csv
+handcrafted_mrmr,100,148.04383009999947,0.114323,0.000155331,0.14854560000094352,4.0486672118000414e-05,results/mrmr_handcrafted_val.csv
+vit_full,768,,0.2753107,0.000374063,0.38038980000055744,0.00010367669664773984,results/mrmr_full_feature_baselines_val.csv
+vit_mrmr,100,43.90114910000011,0.119525,0.000162398,0.16902110000228276,4.60673480518623e-05,results/mrmr_vit_val.csv
+sift_bovw_full,200,,0.1426206,0.000193778,0.2068189000019629,5.636928318396372e-05,results/mrmr_full_feature_baselines_val.csv
+sift_bovw_mrmr,100,8.604667899999185,0.11758,0.000159756,0.19900439999764785,5.423941128308745e-05,results/mrmr_sift_bovw_val.csv

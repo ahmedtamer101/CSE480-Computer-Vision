@@ -1,0 +1,17 @@
+{
+  "case_id": "all_handcrafted__1nn",
+  "feature_key": "all_handcrafted",
+  "variant": "1nn",
+  "feature_count": 2216,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.11548913043478261,
+  "VAL_macro_F1": 0.1110199773274537,
+  "VAL_prediction_s": 6.9262576999972225,
+  "TEST_accuracy": 0.08285636413191605,
+  "TEST_macro_F1": 0.08132939737977944,
+  "scaling_s": 0.05397780000203056,
+  "neighbor_setup_s": 0.010209599997324403,
+  "TEST_prediction_s": 34.538015999998606,
+  "TEST_prediction_s_per_image": 0.009413468520032327
+}

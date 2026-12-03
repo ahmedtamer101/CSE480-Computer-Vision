@@ -1,0 +1,54 @@
+{
+  "scope": "TRAIN/VAL pixel-stage diagnostics; no classifier or TEST inputs",
+  "counts": {
+    "train": {
+      "images": 2944,
+      "opencv_rgb_matches_pillow_rgb": 2944,
+      "legacy_rows_exact": 2763,
+      "opencv_decode_pixels_match_baseline": 2944,
+      "opencv_decode_rows_match_archive": 2763,
+      "opencv_decode_fixes_a_legacy_mismatch": 0,
+      "pillow_luminance_pixels_match_baseline": 2764,
+      "pillow_luminance_rows_match_archive": 2679,
+      "pillow_luminance_fixes_a_legacy_mismatch": 0,
+      "opencv_unoptimized_pixels_match_baseline": 2944,
+      "opencv_unoptimized_rows_match_archive": 2763,
+      "opencv_unoptimized_fixes_a_legacy_mismatch": 0,
+      "stable_sampler_rows_match_archive": 2
+    },
+    "val": {
+      "images": 736,
+      "opencv_rgb_matches_pillow_rgb": 736,
+      "legacy_rows_exact": 692,
+      "opencv_decode_pixels_match_baseline": 736,
+      "opencv_decode_rows_match_archive": 692,
+      "opencv_decode_fixes_a_legacy_mismatch": 0,
+      "pillow_luminance_pixels_match_baseline": 675,
+      "pillow_luminance_rows_match_archive": 666,
+      "pillow_luminance_fixes_a_legacy_mismatch": 0,
+      "opencv_unoptimized_pixels_match_baseline": 736,
+      "opencv_unoptimized_rows_match_archive": 692,
+      "opencv_unoptimized_fixes_a_legacy_mismatch": 0,
+      "stable_sampler_rows_match_archive": 0
+    }
+  },
+  "legacy_maximum_absolute_difference": {
+    "train": 0.0020161420106887817,
+    "val": 0.0020161308348178864
+  },
+  "images_sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "annotations_sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+  "archived_features_sha256": {
+    "train": "84ae3a8800d10205825852980dd57b1601751fb15162e5e7e78f1f67bbc00379",
+    "val": "c5bb96e63ce0cf0e494604910305a4fd53f34d0b852a2b6ce5fe609858e43e9e"
+  },
+  "scripts_sha256": {
+    "src/cse480/lbp.py": "fe2e1519d371408047d73e11e751126d3adf295e38476c75d69d7e651321f8e2",
+    "src/cse480/lbp_v2.py": "52c7c72160e4dd651677b67138ee66bdd192efd0660f9b967a294fd718c4c641",
+    "scripts/diagnose_milestone1_lbp.py": "22b6727d3bf7de26bde31b9a3044c99b1a10204fd041901aa4a088c704f8d85b"
+  },
+  "opencv": "5.1.0",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

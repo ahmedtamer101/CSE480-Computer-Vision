@@ -1,0 +1,3750 @@
+{
+  "feature_set": "hog_pooled",
+  "number_of_features": 144,
+  "features": [
+    {
+      "index": 0,
+      "name": "HOG_pooled_r0_c0_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 1,
+      "name": "HOG_pooled_r0_c0_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 2,
+      "name": "HOG_pooled_r0_c0_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 3,
+      "name": "HOG_pooled_r0_c0_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 4,
+      "name": "HOG_pooled_r0_c0_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 5,
+      "name": "HOG_pooled_r0_c0_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 6,
+      "name": "HOG_pooled_r0_c0_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 7,
+      "name": "HOG_pooled_r0_c0_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 8,
+      "name": "HOG_pooled_r0_c0_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 9,
+      "name": "HOG_pooled_r0_c1_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 10,
+      "name": "HOG_pooled_r0_c1_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 11,
+      "name": "HOG_pooled_r0_c1_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 12,
+      "name": "HOG_pooled_r0_c1_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 13,
+      "name": "HOG_pooled_r0_c1_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 14,
+      "name": "HOG_pooled_r0_c1_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 15,
+      "name": "HOG_pooled_r0_c1_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 16,
+      "name": "HOG_pooled_r0_c1_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 17,
+      "name": "HOG_pooled_r0_c1_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 18,
+      "name": "HOG_pooled_r0_c2_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 19,
+      "name": "HOG_pooled_r0_c2_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 20,
+      "name": "HOG_pooled_r0_c2_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 21,
+      "name": "HOG_pooled_r0_c2_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 22,
+      "name": "HOG_pooled_r0_c2_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 23,
+      "name": "HOG_pooled_r0_c2_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 24,
+      "name": "HOG_pooled_r0_c2_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 25,
+      "name": "HOG_pooled_r0_c2_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 26,
+      "name": "HOG_pooled_r0_c2_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 27,
+      "name": "HOG_pooled_r0_c3_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 28,
+      "name": "HOG_pooled_r0_c3_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 29,
+      "name": "HOG_pooled_r0_c3_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 30,
+      "name": "HOG_pooled_r0_c3_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 31,
+      "name": "HOG_pooled_r0_c3_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 32,
+      "name": "HOG_pooled_r0_c3_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 33,
+      "name": "HOG_pooled_r0_c3_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 34,
+      "name": "HOG_pooled_r0_c3_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 35,
+      "name": "HOG_pooled_r0_c3_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 0,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 36,
+      "name": "HOG_pooled_r1_c0_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 37,
+      "name": "HOG_pooled_r1_c0_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 38,
+      "name": "HOG_pooled_r1_c0_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 39,
+      "name": "HOG_pooled_r1_c0_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 40,
+      "name": "HOG_pooled_r1_c0_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 41,
+      "name": "HOG_pooled_r1_c0_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 42,
+      "name": "HOG_pooled_r1_c0_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 43,
+      "name": "HOG_pooled_r1_c0_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 44,
+      "name": "HOG_pooled_r1_c0_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 45,
+      "name": "HOG_pooled_r1_c1_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 46,
+      "name": "HOG_pooled_r1_c1_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 47,
+      "name": "HOG_pooled_r1_c1_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 48,
+      "name": "HOG_pooled_r1_c1_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 49,
+      "name": "HOG_pooled_r1_c1_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 50,
+      "name": "HOG_pooled_r1_c1_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 51,
+      "name": "HOG_pooled_r1_c1_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 52,
+      "name": "HOG_pooled_r1_c1_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 53,
+      "name": "HOG_pooled_r1_c1_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 54,
+      "name": "HOG_pooled_r1_c2_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 55,
+      "name": "HOG_pooled_r1_c2_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 56,
+      "name": "HOG_pooled_r1_c2_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 57,
+      "name": "HOG_pooled_r1_c2_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 58,
+      "name": "HOG_pooled_r1_c2_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 59,
+      "name": "HOG_pooled_r1_c2_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 60,
+      "name": "HOG_pooled_r1_c2_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 61,
+      "name": "HOG_pooled_r1_c2_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 62,
+      "name": "HOG_pooled_r1_c2_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 63,
+      "name": "HOG_pooled_r1_c3_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 64,
+      "name": "HOG_pooled_r1_c3_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 65,
+      "name": "HOG_pooled_r1_c3_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 66,
+      "name": "HOG_pooled_r1_c3_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 67,
+      "name": "HOG_pooled_r1_c3_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 68,
+      "name": "HOG_pooled_r1_c3_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 69,
+      "name": "HOG_pooled_r1_c3_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 70,
+      "name": "HOG_pooled_r1_c3_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 71,
+      "name": "HOG_pooled_r1_c3_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 1,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 72,
+      "name": "HOG_pooled_r2_c0_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 73,
+      "name": "HOG_pooled_r2_c0_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 74,
+      "name": "HOG_pooled_r2_c0_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 75,
+      "name": "HOG_pooled_r2_c0_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 76,
+      "name": "HOG_pooled_r2_c0_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 77,
+      "name": "HOG_pooled_r2_c0_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 78,
+      "name": "HOG_pooled_r2_c0_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 79,
+      "name": "HOG_pooled_r2_c0_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 80,
+      "name": "HOG_pooled_r2_c0_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 81,
+      "name": "HOG_pooled_r2_c1_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 82,
+      "name": "HOG_pooled_r2_c1_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 83,
+      "name": "HOG_pooled_r2_c1_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 84,
+      "name": "HOG_pooled_r2_c1_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 85,
+      "name": "HOG_pooled_r2_c1_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 86,
+      "name": "HOG_pooled_r2_c1_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 87,
+      "name": "HOG_pooled_r2_c1_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 88,
+      "name": "HOG_pooled_r2_c1_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 89,
+      "name": "HOG_pooled_r2_c1_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 90,
+      "name": "HOG_pooled_r2_c2_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 91,
+      "name": "HOG_pooled_r2_c2_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 92,
+      "name": "HOG_pooled_r2_c2_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 93,
+      "name": "HOG_pooled_r2_c2_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 94,
+      "name": "HOG_pooled_r2_c2_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 95,
+      "name": "HOG_pooled_r2_c2_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 96,
+      "name": "HOG_pooled_r2_c2_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 97,
+      "name": "HOG_pooled_r2_c2_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 98,
+      "name": "HOG_pooled_r2_c2_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 99,
+      "name": "HOG_pooled_r2_c3_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 100,
+      "name": "HOG_pooled_r2_c3_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 101,
+      "name": "HOG_pooled_r2_c3_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 102,
+      "name": "HOG_pooled_r2_c3_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 103,
+      "name": "HOG_pooled_r2_c3_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 104,
+      "name": "HOG_pooled_r2_c3_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 105,
+      "name": "HOG_pooled_r2_c3_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 106,
+      "name": "HOG_pooled_r2_c3_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 107,
+      "name": "HOG_pooled_r2_c3_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 2,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 108,
+      "name": "HOG_pooled_r3_c0_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 109,
+      "name": "HOG_pooled_r3_c0_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 110,
+      "name": "HOG_pooled_r3_c0_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 111,
+      "name": "HOG_pooled_r3_c0_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 112,
+      "name": "HOG_pooled_r3_c0_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 113,
+      "name": "HOG_pooled_r3_c0_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 114,
+      "name": "HOG_pooled_r3_c0_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 115,
+      "name": "HOG_pooled_r3_c0_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 116,
+      "name": "HOG_pooled_r3_c0_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 0,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 117,
+      "name": "HOG_pooled_r3_c1_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 118,
+      "name": "HOG_pooled_r3_c1_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 119,
+      "name": "HOG_pooled_r3_c1_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 120,
+      "name": "HOG_pooled_r3_c1_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 121,
+      "name": "HOG_pooled_r3_c1_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 122,
+      "name": "HOG_pooled_r3_c1_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 123,
+      "name": "HOG_pooled_r3_c1_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 124,
+      "name": "HOG_pooled_r3_c1_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 125,
+      "name": "HOG_pooled_r3_c1_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 1,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 126,
+      "name": "HOG_pooled_r3_c2_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 127,
+      "name": "HOG_pooled_r3_c2_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 128,
+      "name": "HOG_pooled_r3_c2_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 129,
+      "name": "HOG_pooled_r3_c2_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 130,
+      "name": "HOG_pooled_r3_c2_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 131,
+      "name": "HOG_pooled_r3_c2_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 132,
+      "name": "HOG_pooled_r3_c2_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 133,
+      "name": "HOG_pooled_r3_c2_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 134,
+      "name": "HOG_pooled_r3_c2_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 2,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    },
+    {
+      "index": 135,
+      "name": "HOG_pooled_r3_c3_bin_0",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 0 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 0
+      }
+    },
+    {
+      "index": 136,
+      "name": "HOG_pooled_r3_c3_bin_1",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 20 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 20
+      }
+    },
+    {
+      "index": 137,
+      "name": "HOG_pooled_r3_c3_bin_2",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 40 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 40
+      }
+    },
+    {
+      "index": 138,
+      "name": "HOG_pooled_r3_c3_bin_3",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 60 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 60
+      }
+    },
+    {
+      "index": 139,
+      "name": "HOG_pooled_r3_c3_bin_4",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 80 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 80
+      }
+    },
+    {
+      "index": 140,
+      "name": "HOG_pooled_r3_c3_bin_5",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 100 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 100
+      }
+    },
+    {
+      "index": 141,
+      "name": "HOG_pooled_r3_c3_bin_6",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 120 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 120
+      }
+    },
+    {
+      "index": 142,
+      "name": "HOG_pooled_r3_c3_bin_7",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 140 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 140
+      }
+    },
+    {
+      "index": 143,
+      "name": "HOG_pooled_r3_c3_bin_8",
+      "method": "pooled_hog_l2",
+      "how_computed": "Sum of a non-overlapping 2x2 group of cell histograms, safely L2-normalized; orientation vote centered at 160 degrees; linearly shared between adjacent centers modulo 180",
+      "preprocessing": "RGB converted to grayscale and resized to 128x128 using OpenCV INTER_AREA; NumPy gradients use unsigned 0-180 degree orientations",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "orientation_bins": 9,
+        "cell_size_pixels": [
+          16,
+          16
+        ],
+        "pooled_size_cells": [
+          2,
+          2
+        ],
+        "pooled_row": 3,
+        "pooled_column": 3,
+        "normalization": "L2",
+        "orientation_center_degrees": 160
+      }
+    }
+  ]
+}

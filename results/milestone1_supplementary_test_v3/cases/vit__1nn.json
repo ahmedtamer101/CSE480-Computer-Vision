@@ -1,0 +1,17 @@
+{
+  "case_id": "vit__1nn",
+  "feature_key": "vit",
+  "variant": "1nn",
+  "feature_count": 768,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.9116847826086957,
+  "VAL_macro_F1": 0.9125573392831644,
+  "VAL_prediction_s": 2.3384020000012242,
+  "TEST_accuracy": 0.8969746524938675,
+  "TEST_macro_F1": 0.8958907072388905,
+  "scaling_s": 0.016691500000888482,
+  "neighbor_setup_s": 0.002968900000269059,
+  "TEST_prediction_s": 10.29780309999478,
+  "TEST_prediction_s_per_image": 0.0028067056691182283
+}

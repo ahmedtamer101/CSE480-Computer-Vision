@@ -1,0 +1,29 @@
+{
+  "train": {
+    "images": 2944,
+    "total_extraction_seconds": 31.767704,
+    "mean_seconds_per_image": 0.010791,
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "batch_size": 16,
+    "model_signature_sha256": "15d92f205640ad5636a6705f3bfe5d1a888e17923f2ff5d6cd5c1f1874f4e898"
+  },
+  "val": {
+    "images": 736,
+    "total_extraction_seconds": 8.548004,
+    "mean_seconds_per_image": 0.011614,
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "batch_size": 16,
+    "model_signature_sha256": "15d92f205640ad5636a6705f3bfe5d1a888e17923f2ff5d6cd5c1f1874f4e898"
+  },
+  "test": {
+    "images": 3669,
+    "total_extraction_seconds": 43.22355,
+    "mean_seconds_per_image": 0.011781,
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "batch_size": 16,
+    "model_signature_sha256": "15d92f205640ad5636a6705f3bfe5d1a888e17923f2ff5d6cd5c1f1874f4e898"
+  }
+}

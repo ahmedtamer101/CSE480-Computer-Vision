@@ -1,0 +1,78 @@
+{
+  "locked_config_sha256": "94c5ae325dde22f46d8eb320c049f4acec3b593e1c05fe4714ebf4bf08cb53a8",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "knn_batch_size": 128,
+  "split_rows": {
+    "train": 2944,
+    "test": 3669,
+    "val": 736
+  },
+  "standardization": "fit TRAIN only; transform TRAIN and TEST with the same statistics",
+  "voting": "uniform majority with closest tied neighbour",
+  "ranking_sha256": {
+    "results/mrmr_handcrafted_selected_features.json": "f9beee40883740d174a3f12eed5a613353a01142271e93c8468d01b7b4c8132b",
+    "results/mrmr_vit_selected_features.json": "bebf795d8d01d92757b87f74439c2f3e818c0ab595f2f7099094a68742926f15",
+    "results/mrmr_sift_bovw_selected_features.json": "e882bb573a143399ae6c00c9db336749455151a1178c37bfae9bc2cd03b83e61"
+  },
+  "split_index_sha256": {
+    "train": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347",
+    "val": "3a434df24d6dea73012f3e6f0afbcc472ed7b41d0651faecd977083319a1f986",
+    "test": "83308eaab044b8daa3b71b8ee6b8b49b176827b93451544e7f00803626f7c389"
+  },
+  "knn_validation_source_sha256": {
+    "results/knn_grid_all_handcrafted_val.csv": "523a9e3b4dea8abc596857c8ba0a621c8a7f4bd159f4139900900543dee6b949",
+    "results/knn_grid_vit_val.csv": "dedfcddb379817a576778d1ac53d9c1cb75fd8d8db5798acce3cb8a06bd52214",
+    "results/knn_grid_sift_bovw_required_val.csv": "0ce002d264c63f7497430a0b43b3714ae10cbb9b753c92555752e93ad80d6e55"
+  },
+  "timing_notes": {
+    "extraction_timing": "Historical component measurements from the original extraction runs.",
+    "color": "No Color timing export was available for an end-to-end handcrafted estimate.",
+    "sift_bovw_200": "Historical histogram encoding from cached descriptors. Full descriptor extraction timing unavailable.",
+    "prediction": "Distance calculation and voting on pre-standardized features. Excludes extraction and scaling."
+  },
+  "test_used_for_tuning": false,
+  "mrmr_refit": false,
+  "official_all_3176_included": false,
+  "class_label_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ]
+}

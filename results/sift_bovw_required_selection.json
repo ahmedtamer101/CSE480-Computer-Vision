@@ -1,0 +1,11 @@
+{
+  "selection_split": "VAL only",
+  "primary_criterion": "VAL accuracy",
+  "tie_breaker": "VAL macro-F1",
+  "vocabulary_size": 200,
+  "distance": "cosine",
+  "K": 15,
+  "VAL_accuracy": 0.122283,
+  "VAL_macro_F1": 0.113521,
+  "test_metrics_calculated": false
+}

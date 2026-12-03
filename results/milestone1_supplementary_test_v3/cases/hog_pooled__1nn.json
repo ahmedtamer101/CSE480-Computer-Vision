@@ -1,0 +1,17 @@
+{
+  "case_id": "hog_pooled__1nn",
+  "feature_key": "hog_pooled",
+  "variant": "1nn",
+  "feature_count": 144,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.08831521739130435,
+  "VAL_macro_F1": 0.08844790669691763,
+  "VAL_prediction_s": 0.30347920000349404,
+  "TEST_accuracy": 0.05696375034069229,
+  "TEST_macro_F1": 0.05747195315868365,
+  "scaling_s": 0.003485499997623265,
+  "neighbor_setup_s": 0.0005774999954155646,
+  "TEST_prediction_s": 1.5317278000002261,
+  "TEST_prediction_s_per_image": 0.00041747827745985993
+}

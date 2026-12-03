@@ -1,0 +1,22 @@
+component,stage,split,images,recorded_total_seconds,recorded_mean_seconds_per_image,device,source,status
+Color,descriptor extraction,TRAIN,,,,,,unavailable
+Color,descriptor extraction,VAL,,,,,,unavailable
+Color,descriptor extraction,TEST,,,,,,unavailable
+LBP,descriptor extraction,TRAIN,2944,47.301898,0.012731,,features/lbp_extraction_times.json,recorded
+LBP,descriptor extraction,VAL,736,12.220302,0.01329,,features/lbp_extraction_times.json,recorded
+LBP,descriptor extraction,TEST,3669,59.281557,0.012734,,features/lbp_extraction_times.json,recorded
+GLCM,descriptor extraction,TRAIN,2944,37.975184,0.009393,,features/glcm_extraction_times.json,recorded
+GLCM,descriptor extraction,VAL,736,8.722418,0.008622,,features/glcm_extraction_times.json,recorded
+GLCM,descriptor extraction,TEST,3669,47.044168,0.009232,,features/glcm_extraction_times.json,recorded
+Standard HOG,descriptor extraction,TRAIN,2944,35.571934,0.012083,,features/hog_extraction_times.json,recorded
+Standard HOG,descriptor extraction,VAL,736,8.753254,0.011893,,features/hog_extraction_times.json,recorded
+Standard HOG,descriptor extraction,TEST,3669,45.047692,0.012278,,features/hog_extraction_times.json,recorded
+Pooled HOG,descriptor extraction,TRAIN,2944,32.500377,0.01104,,features/hog_extraction_times.json,recorded
+Pooled HOG,descriptor extraction,VAL,736,8.038897,0.010922,,features/hog_extraction_times.json,recorded
+Pooled HOG,descriptor extraction,TEST,3669,41.468506,0.011302,,features/hog_extraction_times.json,recorded
+Frozen ViT-B/16,descriptor extraction,TRAIN,2944,31.767704,0.010791,Tesla T4,features/vit_extraction_times.json,recorded
+Frozen ViT-B/16,descriptor extraction,VAL,736,8.548004,0.011614,Tesla T4,features/vit_extraction_times.json,recorded
+Frozen ViT-B/16,descriptor extraction,TEST,3669,43.22355,0.011781,Tesla T4,features/vit_extraction_times.json,recorded
+SIFT-BoVW-200,histogram encoding,TRAIN,2944,4.141597,0.001407,,features/sift_bovw_required_times.json,recorded
+SIFT-BoVW-200,histogram encoding,VAL,736,0.900964,0.001224,,features/sift_bovw_required_times.json,recorded
+SIFT-BoVW-200,histogram encoding,TEST,3669,4.189267,0.001142,,features/sift_bovw_required_times.json,recorded

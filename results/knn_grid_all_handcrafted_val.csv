@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+all_handcrafted,euclidean,3,0.111413,0.104819
+all_handcrafted,euclidean,5,0.111413,0.10339
+all_handcrafted,euclidean,9,0.101902,0.099355
+all_handcrafted,euclidean,15,0.103261,0.098093
+all_handcrafted,cosine,3,0.14538,0.138317
+all_handcrafted,cosine,5,0.141304,0.134288
+all_handcrafted,cosine,9,0.142663,0.138552
+all_handcrafted,cosine,15,0.152174,0.146294

@@ -1,0 +1,17 @@
+{
+  "case_id": "all_handcrafted__knn",
+  "feature_key": "all_handcrafted",
+  "variant": "knn",
+  "feature_count": 2216,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.15896739130434784,
+  "VAL_macro_F1": 0.1505370753413847,
+  "VAL_prediction_s": 0.2916944999960833,
+  "TEST_accuracy": 0.11256473153447806,
+  "TEST_macro_F1": 0.1111349594214602,
+  "scaling_s": 0.05406240000593243,
+  "neighbor_setup_s": 0.04083810000156518,
+  "TEST_prediction_s": 1.4903498999992735,
+  "TEST_prediction_s_per_image": 0.0004062005723628437
+}

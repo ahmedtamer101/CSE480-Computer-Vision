@@ -1,0 +1,29 @@
+{
+  "authorized_lock_sha256": "3e504421dedeb1a4571f105ac2f1620d737ff9985391525df9656fd82f687689",
+  "historical_files_verified": 186,
+  "reproducibility_files_verified": 125,
+  "reproducibility_sha256": "91941bf0beddc44ff2b8855ed50af8957d04dc871dbbe919979a14cc7b976ea1",
+  "case_counts": {
+    "1nn": 9,
+    "knn": 9,
+    "mrmr": 12
+  },
+  "numeric_confusion_matrices_verified": 30,
+  "confusion_pngs_verified": 30,
+  "confusion_shape": [
+    37,
+    37
+  ],
+  "test_images_per_case": 3669,
+  "scope": "Read-only verification using saved confusions. No new predictions or hyperparameter changes.",
+  "verifier_sha256": "d323af8141e1f92424500a98f627313984b8d97d2dd666530a3ad9dbacfe8009",
+  "evidence_sha256": {
+    "evidence_summary.md": "e59e5ed239da55085e2db8057e98f8330016666aaf0852beb92fe373485a3d5d",
+    "supplementary_test_accuracy_vs_cost.png": "4c2e3e599d59a6561204ffe99fb2319544ae4f7c1a820c9454cb8c8a920e629b",
+    "table_1_1_preprocessing.csv": "b4b6c7ecd3c3382f6c678dffb96aa980424ccf6c3bed6c36b2fc8a212e7b9320",
+    "table_1_2_feature_sets.csv": "05a80472af3009a84b95ca01c94aab6438f367b317a40d08cdca1795b254709d",
+    "table_1_3_knn_grid.csv": "13b27e4109db08cfdfb6e28a0a9cc9b58c7d458c4825f0adea7b4ac9fc00527d",
+    "table_1_4_mrmr.csv": "6576830307d5630ba37d6071f65cd7f0be54b6397f6e0fc38d090f9a7a334d90",
+    "table_1_5_cost.csv": "153deb4c6cac32fb74c5cab74ef0a4be5ae792cd00943dc0305458328cdf76ed"
+  }
+}

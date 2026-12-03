@@ -1,0 +1,10 @@
+feature_key,peak_process_resident_bytes,scope
+color,170627072,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+lbp,177446912,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+glcm,167571456,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+hog,374448128,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+hog_pooled,174882816,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+all_handcrafted,430309376,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+vit,252108800,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+sift_bovw_200,182693888,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"
+all_features,549584896,"one isolated worker, imports, memory-mapped inputs, all classifier settings and any ablation/mRMR"

@@ -1,0 +1,17 @@
+{
+  "case_id": "vit__knn",
+  "feature_key": "vit",
+  "variant": "knn",
+  "feature_count": 768,
+  "K": 9,
+  "distance": "cosine",
+  "VAL_accuracy": 0.9252717391304348,
+  "VAL_macro_F1": 0.9251010235443834,
+  "VAL_prediction_s": 0.17055519999848912,
+  "TEST_accuracy": 0.9051512673753066,
+  "TEST_macro_F1": 0.9037428908288461,
+  "scaling_s": 0.01811730000190437,
+  "neighbor_setup_s": 0.014905800002452452,
+  "TEST_prediction_s": 0.8634018000011565,
+  "TEST_prediction_s_per_image": 0.00023532346688502495
+}

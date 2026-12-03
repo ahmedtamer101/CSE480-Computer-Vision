@@ -1,0 +1,17 @@
+{
+  "case_id": "glcm__1nn",
+  "feature_key": "glcm",
+  "variant": "1nn",
+  "feature_count": 48,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.06657608695652174,
+  "VAL_macro_F1": 0.06739352896068754,
+  "VAL_prediction_s": 0.17441859999962617,
+  "TEST_accuracy": 0.05996184246388662,
+  "TEST_macro_F1": 0.059947108423279834,
+  "scaling_s": 0.000742500000342261,
+  "neighbor_setup_s": 0.00019590000010794029,
+  "TEST_prediction_s": 0.880395000000135,
+  "TEST_prediction_s_per_image": 0.0002399550286181889
+}

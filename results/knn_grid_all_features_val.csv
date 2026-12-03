@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+all_features,euclidean,3,0.755435,0.746378
+all_features,euclidean,5,0.763587,0.754362
+all_features,euclidean,9,0.77038,0.75759
+all_features,euclidean,15,0.77038,0.757011
+all_features,cosine,3,0.779891,0.778502
+all_features,cosine,5,0.790761,0.78918
+all_features,cosine,9,0.819293,0.818548
+all_features,cosine,15,0.842391,0.840658

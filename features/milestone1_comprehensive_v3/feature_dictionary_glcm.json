@@ -1,0 +1,886 @@
+{
+  "feature_set": "glcm",
+  "number_of_features": 48,
+  "features": [
+    {
+      "index": 0,
+      "name": "GLCM_d1_a0_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=1, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 1,
+      "name": "GLCM_d1_a0_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=1, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 2,
+      "name": "GLCM_d1_a0_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=1, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 3,
+      "name": "GLCM_d1_a0_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=1, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 4,
+      "name": "GLCM_d1_a0_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=1, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 5,
+      "name": "GLCM_d1_a0_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "name": "GLCM_d1_a45_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=1, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 7,
+      "name": "GLCM_d1_a45_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=1, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 8,
+      "name": "GLCM_d1_a45_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=1, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 9,
+      "name": "GLCM_d1_a45_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=1, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 10,
+      "name": "GLCM_d1_a45_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=1, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 11,
+      "name": "GLCM_d1_a45_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 12,
+      "name": "GLCM_d1_a90_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=1, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 13,
+      "name": "GLCM_d1_a90_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=1, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 14,
+      "name": "GLCM_d1_a90_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=1, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 15,
+      "name": "GLCM_d1_a90_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=1, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 16,
+      "name": "GLCM_d1_a90_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=1, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 17,
+      "name": "GLCM_d1_a90_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 18,
+      "name": "GLCM_d1_a135_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=1, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 19,
+      "name": "GLCM_d1_a135_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=1, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 20,
+      "name": "GLCM_d1_a135_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=1, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 21,
+      "name": "GLCM_d1_a135_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=1, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 22,
+      "name": "GLCM_d1_a135_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=1, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 23,
+      "name": "GLCM_d1_a135_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 1,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 24,
+      "name": "GLCM_d2_a0_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=2, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 25,
+      "name": "GLCM_d2_a0_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=2, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 26,
+      "name": "GLCM_d2_a0_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=2, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 27,
+      "name": "GLCM_d2_a0_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=2, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 28,
+      "name": "GLCM_d2_a0_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=2, angle=0 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 29,
+      "name": "GLCM_d2_a0_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 0,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 30,
+      "name": "GLCM_d2_a45_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=2, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 31,
+      "name": "GLCM_d2_a45_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=2, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 32,
+      "name": "GLCM_d2_a45_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=2, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 33,
+      "name": "GLCM_d2_a45_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=2, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 34,
+      "name": "GLCM_d2_a45_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=2, angle=45 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 35,
+      "name": "GLCM_d2_a45_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 45,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 36,
+      "name": "GLCM_d2_a90_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=2, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 37,
+      "name": "GLCM_d2_a90_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=2, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 38,
+      "name": "GLCM_d2_a90_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=2, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 39,
+      "name": "GLCM_d2_a90_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=2, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 40,
+      "name": "GLCM_d2_a90_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=2, angle=90 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 41,
+      "name": "GLCM_d2_a90_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 90,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    },
+    {
+      "index": 42,
+      "name": "GLCM_d2_a135_contrast",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the squared gray-level difference; distance=2, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 43,
+      "name": "GLCM_d2_a135_dissimilarity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) times the absolute gray-level difference; distance=2, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 44,
+      "name": "GLCM_d2_a135_homogeneity",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Sum of P(i,j) divided by one plus squared difference; distance=2, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 45,
+      "name": "GLCM_d2_a135_energy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Square root of the sum of squared GLCM probabilities; distance=2, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 46,
+      "name": "GLCM_d2_a135_correlation",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Normalized linear relationship between neighboring levels; distance=2, angle=135 degrees",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true
+      }
+    },
+    {
+      "index": 47,
+      "name": "GLCM_d2_a135_entropy",
+      "method": "handcrafted_symmetric_normalized_glcm_v3",
+      "how_computed": "Shannon entropy in bits, -sum(p * log2(p)) over strictly positive GLCM probabilities",
+      "preprocessing": "RGB converted to grayscale, resized to 128x128 using OpenCV INTER_AREA, then quantized to 16 gray levels",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "gray_levels": 16,
+        "distance": 2,
+        "angle_degrees": 135,
+        "symmetric": true,
+        "normalized": true,
+        "log_base": 2,
+        "zero_probability_contribution": 0.0
+      }
+    }
+  ]
+}

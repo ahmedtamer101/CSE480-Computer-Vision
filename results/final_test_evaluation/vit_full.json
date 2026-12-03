@@ -1,0 +1,13 @@
+{
+  "method": "vit_full",
+  "feature_count": 768,
+  "K": 9,
+  "distance": "cosine",
+  "VAL_accuracy": 0.925271739,
+  "VAL_macro_F1": 0.925101024,
+  "TEST_accuracy": 0.9051512673753066,
+  "TEST_macro_F1": 0.9037428908288461,
+  "prediction_seconds": 0.38038980000055744,
+  "seconds_per_TEST_image": 0.00010367669664773984,
+  "standardizer_fit_split": "TRAIN"
+}

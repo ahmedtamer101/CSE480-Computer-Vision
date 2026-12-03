@@ -1,0 +1,51 @@
+{
+  "image_archive_md5": "5c4f3ee8e5d25df40f4fd59a7f44e54c",
+  "image_archive_sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+  "annotation_archive_md5": "95a8c909bbe2e81eed6a22bccdf3f68f",
+  "annotation_archive_sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+  "archive_verification": "Oxford published archive MD5",
+  "ordered_split_file_sha256": {
+    "test": "f745792ffd2896bb588345d6261ff62f0a7c7ac2721533ba61d691e59d5a162a"
+  },
+  "archived_lbp_rows_reproduced": {
+    "test": 0
+  },
+  "v2_rows_differ_from_archived": {
+    "test": 0
+  },
+  "legacy_baseline_row_checks_run": false,
+  "preprocessing_selected_on_VAL": "histogram_equalization",
+  "preprocessing_VAL_rule": "accuracy, then macro-F1, stable ablation order for exact ties",
+  "preprocessing_VAL_scores": null,
+  "illustration_TRAIN_image_id": null,
+  "phase": "TEST cache only, no predictions",
+  "timing": {
+    "test": {
+      "histogram_equalization": {
+        "preprocessing_total_s": 7.096176599705359,
+        "lbp_extraction_total_s": 3.9136345999795594,
+        "images": 3669
+      }
+    }
+  },
+  "timing_scope": "per-image processing excluding JPEG decode and file I/O; historical stages separate",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "source_sha256": {
+    "src/cse480/lbp_v2.py": "52c7c72160e4dd651677b67138ee66bdd192efd0660f9b967a294fd718c4c641",
+    "src/cse480/lbp.py": "fe2e1519d371408047d73e11e751126d3adf295e38476c75d69d7e651321f8e2",
+    "src/cse480/preprocessing.py": "87d74c978feb218634d3dc9bca35ffcf0c7d1afc0e699a4f90e0f91d14fe8f57",
+    "src/cse480/preprocessing_ablation.py": "ef4c6bce3c7dbb30bc8cbb18257ec24ca838fa2f802b9f77ea36fe7b14ac4e7b",
+    "scripts/build_milestone1_lbp_v2.py": "578090915018d75ea2ca236cf8358deb53aa484002fdb9eebb372fd3e036f512"
+  },
+  "files_sha256": {
+    "test_row_manifest.csv": "1ed2edba3497386265627f9b44f0df6f4eee3191749ff519221ad527c22cf482",
+    "X_test_all_features.npy": "f3c30a96ea7bb66ec1b62aa513b497c0a58adaff65ffde355af25360cf8e6ffe",
+    "X_test_all_handcrafted.npy": "bb2f87d5ae5ef7adf982f27b912f1cdbbbdd492ae65eda90a4d6347b6d7183ef",
+    "X_test_lbp.npy": "ba18e9341ec1dceaf4f643442de563020513fa241fbbebdf064c5f4488976352",
+    "y_test.npy": "c6d49cec50423e6b0b699740c933ae50563da4c3cafe4daed53dec0c912627db"
+  }
+}

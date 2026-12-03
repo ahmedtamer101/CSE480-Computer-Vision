@@ -1,0 +1,10 @@
+configuration_key,configuration,processing_order,feature_count,classifier,VAL_accuracy,VAL_macro_F1,average_extraction_seconds_per_image,experiment_signature
+baseline_128,Baseline 128x128,RGB → grayscale → resize 128x128 → LBP,170,1-NN Euclidean,0.125,0.118632,0.017976634,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+mean_3x3,Mean filter 3x3,RGB → grayscale → resize 128x128 → mean filter 3x3 → LBP,170,1-NN Euclidean,0.137228,0.133756,0.0173541,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+gaussian_5x5,Gaussian filter 5x5,"RGB → grayscale → resize 128x128 → Gaussian filter 5x5, sigma=1 → LBP",170,1-NN Euclidean,0.126359,0.12352,0.017440046,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+median_3x3,Median filter 3x3,RGB → grayscale → resize 128x128 → median filter 3x3 → LBP,170,1-NN Euclidean,0.10462,0.101552,0.020228993,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+histogram_equalization,Histogram equalization,RGB → grayscale → resize 128x128 → histogram equalization → LBP,170,1-NN Euclidean,0.13587,0.130556,0.017645367,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+contrast_stretching,Contrast stretching,RGB → grayscale → resize 128x128 → contrast stretching → LBP,170,1-NN Euclidean,0.123641,0.117456,0.017579957,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+intensity_normalization,Intensity normalization,RGB → grayscale → resize 128x128 → per-image z-score normalization → LBP,170,1-NN Euclidean,0.133152,0.126241,0.017543512,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+resize_96,Resize 96x96,RGB → grayscale → resize original image to 96x96 → LBP,170,1-NN Euclidean,0.123641,0.121779,0.012570937,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84
+resize_64,Resize 64x64,RGB → grayscale → resize original image to 64x64 → LBP,170,1-NN Euclidean,0.085598,0.084749,0.009370295,d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84

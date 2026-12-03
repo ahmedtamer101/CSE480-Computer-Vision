@@ -1,0 +1,11 @@
+{
+  "locked_config_sha256": "94c5ae325dde22f46d8eb320c049f4acec3b593e1c05fe4714ebf4bf08cb53a8",
+  "methods": [
+    "handcrafted_full",
+    "handcrafted_mrmr",
+    "vit_full",
+    "vit_mrmr",
+    "sift_bovw_full",
+    "sift_bovw_mrmr"
+  ]
+}

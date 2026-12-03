@@ -1,0 +1,20 @@
+{
+  "stage": "A_PREFLIGHT",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "code": "locked_config",
+      "message": "Corrected validation-only configuration is internally valid"
+    }
+  ],
+  "summary": {
+    "official_methods": 6,
+    "full_methods": 3,
+    "independent_mrmr_methods": 3,
+    "legacy_all_3176_official": false,
+    "test_predictions_executed": false,
+    "test_metrics_calculated": false
+  }
+}

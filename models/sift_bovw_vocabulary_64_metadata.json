@@ -1,0 +1,20 @@
+{
+  "vocabulary_size": 64,
+  "random_state": 42,
+  "maximum_sampled_train_descriptors": 100000,
+  "maximum_keypoints_per_image": 128,
+  "sift_descriptor_size": 128,
+  "fit_split": "TRAIN only",
+  "vocabulary_algorithm": "MiniBatchKMeans",
+  "input_resolution": [
+    128,
+    128
+  ],
+  "preprocessing": "RGB to uint8 grayscale; OpenCV INTER_AREA resize to 128x128",
+  "train_index_sha256": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347",
+  "train_images": 2944,
+  "sampled_train_descriptors": 100000,
+  "training_seconds": 42.894271,
+  "opencv_version": "5.0.0",
+  "scikit_learn_version": "1.6.1"
+}

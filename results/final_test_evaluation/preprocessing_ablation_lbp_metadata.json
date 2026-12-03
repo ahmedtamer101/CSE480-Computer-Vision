@@ -1,0 +1,111 @@
+{
+  "descriptor": "unchanged rotation-invariant uniform LBP",
+  "feature_count": 170,
+  "classifier": "1-NN Euclidean",
+  "standardization": "fit on TRAIN only",
+  "independent_configurations": true,
+  "configurations": [
+    {
+      "key": "baseline_128",
+      "display_name": "Baseline 128x128",
+      "size": 128,
+      "operation": "none",
+      "processing_order": "RGB → grayscale → resize 128x128 → LBP"
+    },
+    {
+      "key": "mean_3x3",
+      "display_name": "Mean filter 3x3",
+      "size": 128,
+      "operation": "mean_3x3",
+      "processing_order": "RGB → grayscale → resize 128x128 → mean filter 3x3 → LBP"
+    },
+    {
+      "key": "gaussian_5x5",
+      "display_name": "Gaussian filter 5x5",
+      "size": 128,
+      "operation": "gaussian_5x5_sigma_1",
+      "processing_order": "RGB → grayscale → resize 128x128 → Gaussian filter 5x5, sigma=1 → LBP"
+    },
+    {
+      "key": "median_3x3",
+      "display_name": "Median filter 3x3",
+      "size": 128,
+      "operation": "median_3x3",
+      "processing_order": "RGB → grayscale → resize 128x128 → median filter 3x3 → LBP"
+    },
+    {
+      "key": "histogram_equalization",
+      "display_name": "Histogram equalization",
+      "size": 128,
+      "operation": "histogram_equalization",
+      "processing_order": "RGB → grayscale → resize 128x128 → histogram equalization → LBP"
+    },
+    {
+      "key": "contrast_stretching",
+      "display_name": "Contrast stretching",
+      "size": 128,
+      "operation": "contrast_stretching",
+      "processing_order": "RGB → grayscale → resize 128x128 → contrast stretching → LBP"
+    },
+    {
+      "key": "intensity_normalization",
+      "display_name": "Intensity normalization",
+      "size": 128,
+      "operation": "per_image_zscore",
+      "processing_order": "RGB → grayscale → resize 128x128 → per-image z-score normalization → LBP"
+    },
+    {
+      "key": "resize_96",
+      "display_name": "Resize 96x96",
+      "size": 96,
+      "operation": "none",
+      "processing_order": "RGB → grayscale → resize original image to 96x96 → LBP"
+    },
+    {
+      "key": "resize_64",
+      "display_name": "Resize 64x64",
+      "size": 64,
+      "operation": "none",
+      "processing_order": "RGB → grayscale → resize original image to 64x64 → LBP"
+    }
+  ],
+  "split_sha256": {
+    "train": "b00d574a21730a74d4752d81a2ca4680f28b1c213a97c7586969223463003347",
+    "val": "3a434df24d6dea73012f3e6f0afbcc472ed7b41d0651faecd977083319a1f986"
+  },
+  "module_sha256": {
+    "preprocessing.py": "87d74c978feb218634d3dc9bca35ffcf0c7d1afc0e699a4f90e0f91d14fe8f57",
+    "lbp.py": "fe2e1519d371408047d73e11e751126d3adf295e38476c75d69d7e651321f8e2",
+    "knn.py": "2acaa058907898116c2c7645780538bfc2cfe47066d92af7ae97fd9c9fac32aa",
+    "preprocessing_ablation.py": "ef4c6bce3c7dbb30bc8cbb18257ec24ca838fa2f802b9f77ea36fe7b14ac4e7b"
+  },
+  "opencv_version": "5.0.0",
+  "numpy_version": "2.4.6",
+  "scikit_learn_version": "1.6.1",
+  "experiment_signature": "d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84",
+  "baseline_matrix_checks": {
+    "train": {
+      "exact_matrix_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "val": {
+      "exact_matrix_match": true,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "previous_baseline_accuracy": 0.125,
+  "new_baseline_accuracy": 0.125,
+  "best_configuration": {
+    "configuration_key": "mean_3x3",
+    "configuration": "Mean filter 3x3",
+    "processing_order": "RGB → grayscale → resize 128x128 → mean filter 3x3 → LBP",
+    "feature_count": 170,
+    "classifier": "1-NN Euclidean",
+    "VAL_accuracy": 0.137228,
+    "VAL_macro_F1": 0.133756,
+    "average_extraction_seconds_per_image": 0.0173541,
+    "experiment_signature": "d90f30737993b924a5041f443d991a3dc114797bf09625bebaf40ffcdb837a84"
+  },
+  "selection_rule": "highest VAL accuracy, then VAL macro-F1",
+  "test_loaded_or_evaluated": false
+}

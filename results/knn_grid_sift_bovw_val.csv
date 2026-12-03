@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+sift_bovw,euclidean,3,0.052989,0.054874
+sift_bovw,euclidean,5,0.047554,0.049802
+sift_bovw,euclidean,9,0.052989,0.054613
+sift_bovw,euclidean,15,0.072011,0.069968
+sift_bovw,cosine,3,0.0625,0.061546
+sift_bovw,cosine,5,0.070652,0.06941
+sift_bovw,cosine,9,0.074728,0.071645
+sift_bovw,cosine,15,0.081522,0.078188

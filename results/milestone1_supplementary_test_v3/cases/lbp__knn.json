@@ -1,0 +1,17 @@
+{
+  "case_id": "lbp__knn",
+  "feature_key": "lbp",
+  "variant": "knn",
+  "feature_count": 170,
+  "K": 5,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.14402173913043478,
+  "VAL_macro_F1": 0.13842229858216862,
+  "VAL_prediction_s": 0.41026830000191694,
+  "TEST_accuracy": 0.0765876260561461,
+  "TEST_macro_F1": 0.0770003554784409,
+  "scaling_s": 0.003848400003334973,
+  "neighbor_setup_s": 0.0007421000045724213,
+  "TEST_prediction_s": 1.7459140999999363,
+  "TEST_prediction_s_per_image": 0.0004758555737257935
+}

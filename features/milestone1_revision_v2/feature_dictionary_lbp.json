@@ -1,0 +1,4256 @@
+{
+  "feature_set": "lbp_riu2_stable_v2",
+  "number_of_features": 170,
+  "features": [
+    {
+      "index": 0,
+      "name": "LBP_global_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 1,
+      "name": "LBP_global_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 2,
+      "name": "LBP_global_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 3,
+      "name": "LBP_global_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 4,
+      "name": "LBP_global_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 5,
+      "name": "LBP_global_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 6,
+      "name": "LBP_global_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 7,
+      "name": "LBP_global_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 8,
+      "name": "LBP_global_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the full image",
+      "region": "full image",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 9,
+      "name": "LBP_global_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the full image",
+      "region": "full image",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 10,
+      "name": "LBP_grid_r0_c0_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 11,
+      "name": "LBP_grid_r0_c0_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 12,
+      "name": "LBP_grid_r0_c0_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 13,
+      "name": "LBP_grid_r0_c0_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 14,
+      "name": "LBP_grid_r0_c0_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 15,
+      "name": "LBP_grid_r0_c0_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 16,
+      "name": "LBP_grid_r0_c0_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 17,
+      "name": "LBP_grid_r0_c0_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 18,
+      "name": "LBP_grid_r0_c0_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 19,
+      "name": "LBP_grid_r0_c0_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 0, column 0",
+      "region": "grid cell row 0, column 0",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 20,
+      "name": "LBP_grid_r0_c1_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 21,
+      "name": "LBP_grid_r0_c1_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 22,
+      "name": "LBP_grid_r0_c1_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 23,
+      "name": "LBP_grid_r0_c1_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 24,
+      "name": "LBP_grid_r0_c1_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 25,
+      "name": "LBP_grid_r0_c1_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 26,
+      "name": "LBP_grid_r0_c1_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 27,
+      "name": "LBP_grid_r0_c1_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 28,
+      "name": "LBP_grid_r0_c1_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 29,
+      "name": "LBP_grid_r0_c1_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 0, column 1",
+      "region": "grid cell row 0, column 1",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 30,
+      "name": "LBP_grid_r0_c2_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 31,
+      "name": "LBP_grid_r0_c2_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 32,
+      "name": "LBP_grid_r0_c2_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 33,
+      "name": "LBP_grid_r0_c2_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 34,
+      "name": "LBP_grid_r0_c2_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 35,
+      "name": "LBP_grid_r0_c2_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 36,
+      "name": "LBP_grid_r0_c2_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 37,
+      "name": "LBP_grid_r0_c2_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 38,
+      "name": "LBP_grid_r0_c2_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 39,
+      "name": "LBP_grid_r0_c2_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 0, column 2",
+      "region": "grid cell row 0, column 2",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 40,
+      "name": "LBP_grid_r0_c3_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 41,
+      "name": "LBP_grid_r0_c3_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 42,
+      "name": "LBP_grid_r0_c3_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 43,
+      "name": "LBP_grid_r0_c3_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 44,
+      "name": "LBP_grid_r0_c3_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 45,
+      "name": "LBP_grid_r0_c3_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 46,
+      "name": "LBP_grid_r0_c3_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 47,
+      "name": "LBP_grid_r0_c3_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 48,
+      "name": "LBP_grid_r0_c3_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 49,
+      "name": "LBP_grid_r0_c3_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 0, column 3",
+      "region": "grid cell row 0, column 3",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 50,
+      "name": "LBP_grid_r1_c0_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 51,
+      "name": "LBP_grid_r1_c0_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 52,
+      "name": "LBP_grid_r1_c0_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 53,
+      "name": "LBP_grid_r1_c0_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 54,
+      "name": "LBP_grid_r1_c0_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 55,
+      "name": "LBP_grid_r1_c0_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 56,
+      "name": "LBP_grid_r1_c0_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 57,
+      "name": "LBP_grid_r1_c0_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 58,
+      "name": "LBP_grid_r1_c0_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 59,
+      "name": "LBP_grid_r1_c0_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 1, column 0",
+      "region": "grid cell row 1, column 0",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 60,
+      "name": "LBP_grid_r1_c1_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 61,
+      "name": "LBP_grid_r1_c1_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 62,
+      "name": "LBP_grid_r1_c1_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 63,
+      "name": "LBP_grid_r1_c1_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 64,
+      "name": "LBP_grid_r1_c1_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 65,
+      "name": "LBP_grid_r1_c1_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 66,
+      "name": "LBP_grid_r1_c1_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 67,
+      "name": "LBP_grid_r1_c1_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 68,
+      "name": "LBP_grid_r1_c1_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 69,
+      "name": "LBP_grid_r1_c1_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 1, column 1",
+      "region": "grid cell row 1, column 1",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 70,
+      "name": "LBP_grid_r1_c2_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 71,
+      "name": "LBP_grid_r1_c2_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 72,
+      "name": "LBP_grid_r1_c2_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 73,
+      "name": "LBP_grid_r1_c2_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 74,
+      "name": "LBP_grid_r1_c2_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 75,
+      "name": "LBP_grid_r1_c2_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 76,
+      "name": "LBP_grid_r1_c2_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 77,
+      "name": "LBP_grid_r1_c2_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 78,
+      "name": "LBP_grid_r1_c2_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 79,
+      "name": "LBP_grid_r1_c2_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 1, column 2",
+      "region": "grid cell row 1, column 2",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 80,
+      "name": "LBP_grid_r1_c3_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 81,
+      "name": "LBP_grid_r1_c3_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 82,
+      "name": "LBP_grid_r1_c3_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 83,
+      "name": "LBP_grid_r1_c3_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 84,
+      "name": "LBP_grid_r1_c3_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 85,
+      "name": "LBP_grid_r1_c3_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 86,
+      "name": "LBP_grid_r1_c3_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 87,
+      "name": "LBP_grid_r1_c3_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 88,
+      "name": "LBP_grid_r1_c3_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 89,
+      "name": "LBP_grid_r1_c3_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 1, column 3",
+      "region": "grid cell row 1, column 3",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 90,
+      "name": "LBP_grid_r2_c0_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 91,
+      "name": "LBP_grid_r2_c0_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 92,
+      "name": "LBP_grid_r2_c0_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 93,
+      "name": "LBP_grid_r2_c0_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 94,
+      "name": "LBP_grid_r2_c0_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 95,
+      "name": "LBP_grid_r2_c0_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 96,
+      "name": "LBP_grid_r2_c0_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 97,
+      "name": "LBP_grid_r2_c0_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 98,
+      "name": "LBP_grid_r2_c0_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 99,
+      "name": "LBP_grid_r2_c0_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 2, column 0",
+      "region": "grid cell row 2, column 0",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 100,
+      "name": "LBP_grid_r2_c1_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 101,
+      "name": "LBP_grid_r2_c1_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 102,
+      "name": "LBP_grid_r2_c1_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 103,
+      "name": "LBP_grid_r2_c1_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 104,
+      "name": "LBP_grid_r2_c1_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 105,
+      "name": "LBP_grid_r2_c1_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 106,
+      "name": "LBP_grid_r2_c1_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 107,
+      "name": "LBP_grid_r2_c1_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 108,
+      "name": "LBP_grid_r2_c1_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 109,
+      "name": "LBP_grid_r2_c1_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 2, column 1",
+      "region": "grid cell row 2, column 1",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 110,
+      "name": "LBP_grid_r2_c2_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 111,
+      "name": "LBP_grid_r2_c2_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 112,
+      "name": "LBP_grid_r2_c2_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 113,
+      "name": "LBP_grid_r2_c2_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 114,
+      "name": "LBP_grid_r2_c2_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 115,
+      "name": "LBP_grid_r2_c2_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 116,
+      "name": "LBP_grid_r2_c2_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 117,
+      "name": "LBP_grid_r2_c2_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 118,
+      "name": "LBP_grid_r2_c2_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 119,
+      "name": "LBP_grid_r2_c2_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 2, column 2",
+      "region": "grid cell row 2, column 2",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 120,
+      "name": "LBP_grid_r2_c3_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 121,
+      "name": "LBP_grid_r2_c3_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 122,
+      "name": "LBP_grid_r2_c3_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 123,
+      "name": "LBP_grid_r2_c3_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 124,
+      "name": "LBP_grid_r2_c3_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 125,
+      "name": "LBP_grid_r2_c3_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 126,
+      "name": "LBP_grid_r2_c3_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 127,
+      "name": "LBP_grid_r2_c3_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 128,
+      "name": "LBP_grid_r2_c3_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 129,
+      "name": "LBP_grid_r2_c3_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 2, column 3",
+      "region": "grid cell row 2, column 3",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 130,
+      "name": "LBP_grid_r3_c0_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 131,
+      "name": "LBP_grid_r3_c0_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 132,
+      "name": "LBP_grid_r3_c0_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 133,
+      "name": "LBP_grid_r3_c0_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 134,
+      "name": "LBP_grid_r3_c0_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 135,
+      "name": "LBP_grid_r3_c0_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 136,
+      "name": "LBP_grid_r3_c0_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 137,
+      "name": "LBP_grid_r3_c0_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 138,
+      "name": "LBP_grid_r3_c0_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 139,
+      "name": "LBP_grid_r3_c0_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 3, column 0",
+      "region": "grid cell row 3, column 0",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 140,
+      "name": "LBP_grid_r3_c1_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 141,
+      "name": "LBP_grid_r3_c1_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 142,
+      "name": "LBP_grid_r3_c1_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 143,
+      "name": "LBP_grid_r3_c1_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 144,
+      "name": "LBP_grid_r3_c1_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 145,
+      "name": "LBP_grid_r3_c1_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 146,
+      "name": "LBP_grid_r3_c1_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 147,
+      "name": "LBP_grid_r3_c1_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 148,
+      "name": "LBP_grid_r3_c1_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 149,
+      "name": "LBP_grid_r3_c1_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 3, column 1",
+      "region": "grid cell row 3, column 1",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 150,
+      "name": "LBP_grid_r3_c2_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 151,
+      "name": "LBP_grid_r3_c2_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 152,
+      "name": "LBP_grid_r3_c2_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 153,
+      "name": "LBP_grid_r3_c2_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 154,
+      "name": "LBP_grid_r3_c2_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 155,
+      "name": "LBP_grid_r3_c2_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 156,
+      "name": "LBP_grid_r3_c2_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 157,
+      "name": "LBP_grid_r3_c2_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 158,
+      "name": "LBP_grid_r3_c2_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 159,
+      "name": "LBP_grid_r3_c2_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 3, column 2",
+      "region": "grid cell row 3, column 2",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 160,
+      "name": "LBP_grid_r3_c3_bin_0",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 0 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 0,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 161,
+      "name": "LBP_grid_r3_c3_bin_1",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 1 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 1,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 162,
+      "name": "LBP_grid_r3_c3_bin_2",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 2 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 2,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 163,
+      "name": "LBP_grid_r3_c3_bin_3",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 3 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 3,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 164,
+      "name": "LBP_grid_r3_c3_bin_4",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 4 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 4,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 165,
+      "name": "LBP_grid_r3_c3_bin_5",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 5 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 5,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 166,
+      "name": "LBP_grid_r3_c3_bin_6",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 6 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 6,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 167,
+      "name": "LBP_grid_r3_c3_bin_7",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 7 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 7,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 168,
+      "name": "LBP_grid_r3_c3_bin_8",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of uniform pattern with 8 one-bits in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 8,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    },
+    {
+      "index": 169,
+      "name": "LBP_grid_r3_c3_bin_9",
+      "method": "rotation_invariant_uniform_lbp_v2",
+      "how_computed": "Normalized frequency of non-uniform pattern with more than two circular transitions in the grid cell row 3, column 3",
+      "region": "grid cell row 3, column 3",
+      "histogram_bin": 9,
+      "preprocessing": "RGB → grayscale → resize 128x128 → histogram equalization → LBP",
+      "resolution": [
+        128,
+        128
+      ],
+      "parameters": {
+        "neighbours": 8,
+        "radius": 1,
+        "mapping": "rotation-invariant uniform (RIU2)",
+        "number_of_bins": 10,
+        "grid": [
+          4,
+          4
+        ],
+        "comparison": "float64 center-subtracted bilinear interpolation; exact and roundoff-level ties set the bit",
+        "preprocessing_key": "histogram_equalization"
+      }
+    }
+  ]
+}

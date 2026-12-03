@@ -1,0 +1,996 @@
+{
+  "feature_set": "color",
+  "number_of_features": 90,
+  "features": [
+    {
+      "index": 0,
+      "name": "R_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, R channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 1,
+      "name": "R_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, R channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 2,
+      "name": "R_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, R channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 3,
+      "name": "R_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, R channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 4,
+      "name": "G_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, G channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 5,
+      "name": "G_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, G channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 6,
+      "name": "G_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, G channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 7,
+      "name": "G_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, G channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 8,
+      "name": "B_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, B channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 9,
+      "name": "B_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, B channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 10,
+      "name": "B_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, B channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 11,
+      "name": "B_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, B channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 12,
+      "name": "H_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, H channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 13,
+      "name": "H_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, H channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 14,
+      "name": "H_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, H channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 15,
+      "name": "H_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, H channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 16,
+      "name": "S_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, S channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 17,
+      "name": "S_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, S channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 18,
+      "name": "S_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, S channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 19,
+      "name": "S_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, S channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 20,
+      "name": "V_mean",
+      "method": "handcrafted_color",
+      "how_computed": "Population mean of normalised intensities, V channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 21,
+      "name": "V_std",
+      "method": "handcrafted_color",
+      "how_computed": "Population standard deviation of normalised intensities, V channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 22,
+      "name": "V_skewness",
+      "method": "handcrafted_color",
+      "how_computed": "Third standardised central moment, V channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 23,
+      "name": "V_kurtosis",
+      "method": "handcrafted_color",
+      "how_computed": "Fourth standardised central moment minus 3, V channel",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 24,
+      "name": "R_hist_bin_0",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 0-15",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 25,
+      "name": "R_hist_bin_1",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 16-31",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 26,
+      "name": "R_hist_bin_2",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 32-47",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 27,
+      "name": "R_hist_bin_3",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 48-63",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 28,
+      "name": "R_hist_bin_4",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 64-79",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 29,
+      "name": "R_hist_bin_5",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 80-95",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 30,
+      "name": "R_hist_bin_6",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 96-111",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 31,
+      "name": "R_hist_bin_7",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 112-127",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 32,
+      "name": "R_hist_bin_8",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 128-143",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 33,
+      "name": "R_hist_bin_9",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 144-159",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 34,
+      "name": "R_hist_bin_10",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 160-175",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 35,
+      "name": "R_hist_bin_11",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 176-191",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 36,
+      "name": "R_hist_bin_12",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 192-207",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 37,
+      "name": "R_hist_bin_13",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 208-223",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 38,
+      "name": "R_hist_bin_14",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 224-239",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 39,
+      "name": "R_hist_bin_15",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in R range 240-255",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 40,
+      "name": "G_hist_bin_0",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 0-15",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 41,
+      "name": "G_hist_bin_1",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 16-31",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 42,
+      "name": "G_hist_bin_2",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 32-47",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 43,
+      "name": "G_hist_bin_3",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 48-63",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 44,
+      "name": "G_hist_bin_4",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 64-79",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 45,
+      "name": "G_hist_bin_5",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 80-95",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 46,
+      "name": "G_hist_bin_6",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 96-111",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 47,
+      "name": "G_hist_bin_7",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 112-127",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 48,
+      "name": "G_hist_bin_8",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 128-143",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 49,
+      "name": "G_hist_bin_9",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 144-159",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 50,
+      "name": "G_hist_bin_10",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 160-175",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 51,
+      "name": "G_hist_bin_11",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 176-191",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 52,
+      "name": "G_hist_bin_12",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 192-207",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 53,
+      "name": "G_hist_bin_13",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 208-223",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 54,
+      "name": "G_hist_bin_14",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 224-239",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 55,
+      "name": "G_hist_bin_15",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in G range 240-255",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 56,
+      "name": "B_hist_bin_0",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 0-15",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 57,
+      "name": "B_hist_bin_1",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 16-31",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 58,
+      "name": "B_hist_bin_2",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 32-47",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 59,
+      "name": "B_hist_bin_3",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 48-63",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 60,
+      "name": "B_hist_bin_4",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 64-79",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 61,
+      "name": "B_hist_bin_5",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 80-95",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 62,
+      "name": "B_hist_bin_6",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 96-111",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 63,
+      "name": "B_hist_bin_7",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 112-127",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 64,
+      "name": "B_hist_bin_8",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 128-143",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 65,
+      "name": "B_hist_bin_9",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 144-159",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 66,
+      "name": "B_hist_bin_10",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 160-175",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 67,
+      "name": "B_hist_bin_11",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 176-191",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 68,
+      "name": "B_hist_bin_12",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 192-207",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 69,
+      "name": "B_hist_bin_13",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 208-223",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 70,
+      "name": "B_hist_bin_14",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 224-239",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 71,
+      "name": "B_hist_bin_15",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised histogram count in B range 240-255",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 72,
+      "name": "Hue_hist_bin_0",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 0-9",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 73,
+      "name": "Hue_hist_bin_1",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 10-19",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 74,
+      "name": "Hue_hist_bin_2",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 20-29",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 75,
+      "name": "Hue_hist_bin_3",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 30-39",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 76,
+      "name": "Hue_hist_bin_4",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 40-49",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 77,
+      "name": "Hue_hist_bin_5",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 50-59",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 78,
+      "name": "Hue_hist_bin_6",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 60-69",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 79,
+      "name": "Hue_hist_bin_7",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 70-79",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 80,
+      "name": "Hue_hist_bin_8",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 80-89",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 81,
+      "name": "Hue_hist_bin_9",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 90-99",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 82,
+      "name": "Hue_hist_bin_10",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 100-109",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 83,
+      "name": "Hue_hist_bin_11",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 110-119",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 84,
+      "name": "Hue_hist_bin_12",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 120-129",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 85,
+      "name": "Hue_hist_bin_13",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 130-139",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 86,
+      "name": "Hue_hist_bin_14",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 140-149",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 87,
+      "name": "Hue_hist_bin_15",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 150-159",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 88,
+      "name": "Hue_hist_bin_16",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 160-169",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    },
+    {
+      "index": 89,
+      "name": "Hue_hist_bin_17",
+      "method": "handcrafted_color",
+      "how_computed": "Normalised HSV Hue count for values 170-179",
+      "preprocessing": "RGB resized to 128x128; RGB/HSV channel normalisation for statistics",
+      "resolution": [
+        128,
+        128
+      ]
+    }
+  ]
+}

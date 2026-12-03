@@ -1,0 +1,21 @@
+{
+  "train_image_count": 32,
+  "warmup_train_row": 0,
+  "measured_train_rows": [
+    1,
+    32
+  ],
+  "scope": "Decoded official TRAIN RGB inputs. Excludes JPEG reads, fitting, SIFT vocabulary encoding and classification. Color is included in handcrafted time.",
+  "lbp_preprocessing": "histogram_equalization",
+  "feature_manifest_sha256": "e73135233b81110046c61e01c555b4a7cdd82262aa444e3cdbf74f98f498d3b5",
+  "peak_process_resident_bytes": 207982592,
+  "peak_scope": "Whole process, including imports and the 32 decoded RGB images held in memory",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "opencv": "5.1.0",
+  "blas_threads": 1,
+  "opencv_threads": 1,
+  "script_sha256": "f741e8a1975454f43d6d1410cf1022427b266d43dd02591e8c9f6343d3f875de"
+}

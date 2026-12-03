@@ -1,0 +1,1100 @@
+﻿{
+  "versions": {
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "counts": {
+    "train": {
+      "decode_exact": 2944,
+      "corrected_lbp_exact": 2944,
+      "different_rows": 37,
+      "resolved_without_optimization": 0,
+      "resolved_with_opencv_decoder": 0
+    },
+    "val": {
+      "decode_exact": 736,
+      "corrected_lbp_exact": 736,
+      "different_rows": 12,
+      "resolved_without_optimization": 0,
+      "resolved_with_opencv_decoder": 0
+    },
+    "test": {
+      "decode_exact": 3669,
+      "corrected_lbp_exact": 3669,
+      "different_rows": 52,
+      "resolved_without_optimization": 0,
+      "resolved_with_opencv_decoder": 0
+    }
+  },
+  "color_different_cells": {
+    "train": [
+      {
+        "index": 2703,
+        "image": "havanese_149",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": 0.5280478596687317,
+        "extracted": 0.5280479192733765,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 1.1287735322473102e-07
+      },
+      {
+        "index": 1850,
+        "image": "samoyed_126",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.3698599338531494,
+        "extracted": -0.3698599636554718,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 8.057732038509513e-08
+      },
+      {
+        "index": 316,
+        "image": "Russian_Blue_100",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.218622624874115,
+        "extracted": 0.21862265467643738,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 1.3631856448917754e-07
+      },
+      {
+        "index": 1567,
+        "image": "staffordshire_bull_terrier_15",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 1.6543705463409424,
+        "extracted": 1.6543704271316528,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 7.205718804317609e-08
+      },
+      {
+        "index": 170,
+        "image": "chihuahua_114",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": -0.7799668312072754,
+        "extracted": -0.7799668908119202,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.6419460918782e-08
+      },
+      {
+        "index": 988,
+        "image": "scottish_terrier_160",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": 0.6153146624565125,
+        "extracted": 0.6153146028518677,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 9.686855914895934e-08
+      },
+      {
+        "index": 1260,
+        "image": "Egyptian_Mau_194",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.241053968667984,
+        "extracted": 0.24105393886566162,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 1.2363340272876227e-07
+      },
+      {
+        "index": 636,
+        "image": "scottish_terrier_140",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.11689431965351105,
+        "extracted": 0.11689432710409164,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 6.373774721481979e-08
+      },
+      {
+        "index": 1134,
+        "image": "newfoundland_184",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.10039016604423523,
+        "extracted": -0.10039018094539642,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 1.4843247880755285e-07
+      },
+      {
+        "index": 598,
+        "image": "Abyssinian_17",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.10907725244760513,
+        "extracted": -0.10907725989818573,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 6.830553969538872e-08
+      },
+      {
+        "index": 1138,
+        "image": "german_shorthaired_139",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.3718756437301636,
+        "extracted": 0.3718756139278412,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 8.014056013122536e-08
+      },
+      {
+        "index": 797,
+        "image": "Sphynx_157",
+        "column": 11,
+        "name": "B_kurtosis",
+        "cached": 1.9369454383850098,
+        "extracted": 1.9369449615478516,
+        "absolute_error": 4.76837158203125e-07,
+        "relative_error": 2.461799639543297e-07
+      },
+      {
+        "index": 2521,
+        "image": "Bengal_134",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.061507657170295715,
+        "extracted": -0.06150767207145691,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 2.422651402993767e-07
+      },
+      {
+        "index": 1442,
+        "image": "american_pit_bull_terrier_165",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.33034512400627136,
+        "extracted": 0.330345094203949,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 9.021571750860636e-08
+      },
+      {
+        "index": 44,
+        "image": "german_shorthaired_149",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 1.9011269807815552,
+        "extracted": 1.9011270999908447,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 6.270453828485154e-08
+      },
+      {
+        "index": 1825,
+        "image": "beagle_154",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.9498038291931152,
+        "extracted": 0.9498037695884705,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 6.275468990899566e-08
+      },
+      {
+        "index": 2208,
+        "image": "Bombay_152",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": 2.3641810417175293,
+        "extracted": 2.36418080329895,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 1.0084615978831988e-07
+      },
+      {
+        "index": 2467,
+        "image": "Bengal_151",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.04065490514039993,
+        "extracted": 0.04065492004156113,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 3.665280030143263e-07
+      },
+      {
+        "index": 1181,
+        "image": "saint_bernard_10",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": -0.10212422907352448,
+        "extracted": -0.10212421417236328,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 1.4591210459096387e-07
+      },
+      {
+        "index": 1242,
+        "image": "scottish_terrier_113",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.6478785276412964,
+        "extracted": -0.6478784084320068,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.839994450576737e-07
+      },
+      {
+        "index": 2792,
+        "image": "Birman_138",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.12779848277568817,
+        "extracted": -0.12779849767684937,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 1.1659888967541317e-07
+      },
+      {
+        "index": 745,
+        "image": "Bombay_156",
+        "column": 7,
+        "name": "G_kurtosis",
+        "cached": -1.7240209579467773,
+        "extracted": -1.724021077156067,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 6.914607911307154e-08
+      },
+      {
+        "index": 951,
+        "image": "havanese_170",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.8186325430870056,
+        "extracted": -0.8186324834823608,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.281001137656427e-08
+      },
+      {
+        "index": 1784,
+        "image": "Ragdoll_163",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": -0.7156582474708557,
+        "extracted": -0.7156581878662109,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 8.328646387578724e-08
+      },
+      {
+        "index": 1097,
+        "image": "shiba_inu_11",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": 0.8746383786201477,
+        "extracted": 0.8746384382247925,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 6.814775824201136e-08
+      },
+      {
+        "index": 1226,
+        "image": "leonberger_151",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": -1.0861985683441162,
+        "extracted": -1.0861986875534058,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.0974907629689935e-07
+      },
+      {
+        "index": 186,
+        "image": "Ragdoll_110",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.01879221200942993,
+        "extracted": 0.018792152404785156,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 3.171773751034791e-06
+      },
+      {
+        "index": 1576,
+        "image": "Ragdoll_137",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.8066897392272949,
+        "extracted": 0.8066897988319397,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.388794213805695e-08
+      },
+      {
+        "index": 1318,
+        "image": "american_bulldog_103",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": -1.1890043020248413,
+        "extracted": -1.1890044212341309,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.0025976302000855e-07
+      },
+      {
+        "index": 2002,
+        "image": "Siamese_185",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 1.0469224452972412,
+        "extracted": 1.0469223260879517,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.1386639964236841e-07
+      },
+      {
+        "index": 941,
+        "image": "english_cocker_spaniel_116",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 1.1003566980361938,
+        "extracted": 1.1003565788269043,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.0833695088468495e-07
+      },
+      {
+        "index": 724,
+        "image": "Birman_121",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.24224135279655457,
+        "extracted": 0.24224136769771576,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 6.151369707038557e-08
+      },
+      {
+        "index": 2234,
+        "image": "Ragdoll_148",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.7710926532745361,
+        "extracted": -0.7710927128791809,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.729894004601451e-08
+      },
+      {
+        "index": 597,
+        "image": "scottish_terrier_185",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": -0.05535244196653366,
+        "extracted": -0.05535246431827545,
+        "absolute_error": 2.2351741790771484e-08,
+        "relative_error": 4.0380769116357054e-07
+      },
+      {
+        "index": 741,
+        "image": "Maine_Coon_159",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.1627362072467804,
+        "extracted": 0.162736177444458,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 1.8313270839907034e-07
+      },
+      {
+        "index": 688,
+        "image": "pomeranian_168",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.09967857599258423,
+        "extracted": 0.09967858344316483,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 7.47460577434225e-08
+      },
+      {
+        "index": 887,
+        "image": "pomeranian_188",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.2260509878396988,
+        "extracted": 0.22605100274085999,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 6.591946948010962e-08
+      }
+    ],
+    "val": [
+      {
+        "index": 472,
+        "image": "leonberger_123",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.264017790555954,
+        "extracted": 0.2640177607536316,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 1.128799779929195e-07
+      },
+      {
+        "index": 254,
+        "image": "basset_hound_127",
+        "column": 3,
+        "name": "R_kurtosis",
+        "cached": 0.4874889850616455,
+        "extracted": 0.4874887466430664,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 4.890748025238216e-07
+      },
+      {
+        "index": 216,
+        "image": "shiba_inu_134",
+        "column": 11,
+        "name": "B_kurtosis",
+        "cached": -0.6948151588439941,
+        "extracted": -0.6948153972625732,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 3.4313957614026996e-07
+      },
+      {
+        "index": 591,
+        "image": "american_pit_bull_terrier_182",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": -0.5428390502929688,
+        "extracted": -0.5428392887115479,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 4.3920675745948754e-07
+      },
+      {
+        "index": 715,
+        "image": "boxer_139",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": 0.6909503936767578,
+        "extracted": 0.6909501552581787,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 3.4505889465213925e-07
+      },
+      {
+        "index": 578,
+        "image": "keeshond_12",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.44472911953926086,
+        "extracted": -0.4447290897369385,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 6.701230272164436e-08
+      },
+      {
+        "index": 249,
+        "image": "yorkshire_terrier_185",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": -1.2628129720687866,
+        "extracted": -1.262812852859497,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 9.439979805995199e-08
+      },
+      {
+        "index": 134,
+        "image": "japanese_chin_135",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.12988585233688354,
+        "extracted": -0.12988586723804474,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 1.1472505223431628e-07
+      },
+      {
+        "index": 637,
+        "image": "samoyed_163",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": -1.4340132474899292,
+        "extracted": -1.4340133666992188,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 8.312983841637658e-08
+      },
+      {
+        "index": 11,
+        "image": "Sphynx_134",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": 1.3027558326721191,
+        "extracted": 1.302755355834961,
+        "absolute_error": 4.76837158203125e-07,
+        "relative_error": 3.6602189469769705e-07
+      },
+      {
+        "index": 529,
+        "image": "Persian_125",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.01870567351579666,
+        "extracted": 0.01870568096637726,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 3.9830592523877447e-07
+      },
+      {
+        "index": 545,
+        "image": "saint_bernard_121",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.02161566913127899,
+        "extracted": 0.021615665405988693,
+        "absolute_error": 3.725290298461914e-09,
+        "relative_error": 1.72342122551794e-07
+      }
+    ],
+    "test": [
+      {
+        "index": 1130,
+        "image": "Egyptian_Mau_48",
+        "column": 3,
+        "name": "R_kurtosis",
+        "cached": -0.32030630111694336,
+        "extracted": -0.32030653953552246,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 7.443455788105655e-07
+      },
+      {
+        "index": 801,
+        "image": "boxer_23",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": 6.780145645141602,
+        "extracted": 6.780144691467285,
+        "absolute_error": 9.5367431640625e-07,
+        "relative_error": 1.406569071402791e-07
+      },
+      {
+        "index": 3153,
+        "image": "shiba_inu_76",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": 2.5976734161376953,
+        "extracted": 2.597672939300537,
+        "absolute_error": 4.76837158203125e-07,
+        "relative_error": 1.835631666555305e-07
+      },
+      {
+        "index": 1558,
+        "image": "great_pyrenees_79",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": 10.605849266052246,
+        "extracted": 10.60584831237793,
+        "absolute_error": 9.5367431640625e-07,
+        "relative_error": 8.991965588826727e-08
+      },
+      {
+        "index": 2048,
+        "image": "Maine_Coon_66",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.45286568999290466,
+        "extracted": -0.45286571979522705,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 6.580830265185743e-08
+      },
+      {
+        "index": 3435,
+        "image": "staffordshire_bull_terrier_6",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 1.5355675220489502,
+        "extracted": 1.5355674028396606,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 7.763207272820996e-08
+      },
+      {
+        "index": 3065,
+        "image": "scottish_terrier_87",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.5223346948623657,
+        "extracted": -0.522334635257721,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 1.141119771703014e-07
+      },
+      {
+        "index": 938,
+        "image": "British_Shorthair_51",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": -0.10033281147480011,
+        "extracted": -0.10033280402421951,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 7.425866461237497e-08
+      },
+      {
+        "index": 2746,
+        "image": "Russian_Blue_67",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.466255784034729,
+        "extracted": 0.46625572443008423,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 1.2783679434409115e-07
+      },
+      {
+        "index": 1827,
+        "image": "keeshond_50",
+        "column": 3,
+        "name": "R_kurtosis",
+        "cached": 0.2663407325744629,
+        "extracted": 0.2663404941558838,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 8.95163788118312e-07
+      },
+      {
+        "index": 343,
+        "image": "basset_hound_50",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.06560175120830536,
+        "extracted": -0.06560174375772476,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 1.1357289187701692e-07
+      },
+      {
+        "index": 2323,
+        "image": "Persian_41",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.21746639907360077,
+        "extracted": -0.21746641397476196,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 6.852167165744262e-08
+      },
+      {
+        "index": 993,
+        "image": "chihuahua_199",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.4503672122955322,
+        "extracted": 0.45036715269088745,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 1.3234676758901775e-07
+      },
+      {
+        "index": 999,
+        "image": "chihuahua_22",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": -0.303117036819458,
+        "extracted": -0.3031172752380371,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 7.865561817416714e-07
+      },
+      {
+        "index": 2869,
+        "image": "saint_bernard_8",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 0.8234742879867554,
+        "extracted": 0.8234742283821106,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.238191361276516e-08
+      },
+      {
+        "index": 2686,
+        "image": "Russian_Blue_206",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -1.577248215675354,
+        "extracted": -1.5772480964660645,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 7.558055121954132e-08
+      },
+      {
+        "index": 1215,
+        "image": "english_cocker_spaniel_3",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": -1.1731075048446655,
+        "extracted": -1.173107624053955,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.0161838455424944e-07
+      },
+      {
+        "index": 3064,
+        "image": "scottish_terrier_86",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.17006933689117432,
+        "extracted": 0.1700693517923355,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 8.761815307942761e-08
+      },
+      {
+        "index": 268,
+        "image": "american_pit_bull_terrier_71",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.18445812165737152,
+        "extracted": -0.18445813655853271,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 8.078343777958643e-08
+      },
+      {
+        "index": 2247,
+        "image": "newfoundland_6",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": -1.0695013999938965,
+        "extracted": -1.069501519203186,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.1146249041979895e-07
+      },
+      {
+        "index": 2962,
+        "image": "samoyed_83",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": 2.1005749702453613,
+        "extracted": 2.100574493408203,
+        "absolute_error": 4.76837158203125e-07,
+        "relative_error": 2.270031610190172e-07
+      },
+      {
+        "index": 1526,
+        "image": "great_pyrenees_4",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.6150137186050415,
+        "extracted": -0.6150136590003967,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 9.691595971319854e-08
+      },
+      {
+        "index": 2220,
+        "image": "newfoundland_45",
+        "column": 11,
+        "name": "B_kurtosis",
+        "cached": -1.1688436269760132,
+        "extracted": -1.1688437461853027,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.0198908288458987e-07
+      },
+      {
+        "index": 2796,
+        "image": "saint_bernard_23",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 1.0592862367630005,
+        "extracted": 1.059286117553711,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.125373722546086e-07
+      },
+      {
+        "index": 1008,
+        "image": "chihuahua_30",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.13355086743831635,
+        "extracted": 0.13355083763599396,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 2.2315334193887004e-07
+      },
+      {
+        "index": 1796,
+        "image": "keeshond_22",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.0016933269798755646,
+        "extracted": 0.001693330705165863,
+        "absolute_error": 3.725290298461914e-09,
+        "relative_error": 2.199982840133847e-06
+      },
+      {
+        "index": 1796,
+        "image": "keeshond_22",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.07127753645181656,
+        "extracted": -0.07127752155065536,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 2.0905830834825225e-07
+      },
+      {
+        "index": 933,
+        "image": "British_Shorthair_46",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.3297697603702545,
+        "extracted": -0.32976973056793213,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 9.037312079262288e-08
+      },
+      {
+        "index": 3342,
+        "image": "Sphynx_55",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": 0.08220221102237701,
+        "extracted": 0.08220220357179642,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 9.063722866159449e-08
+      },
+      {
+        "index": 1014,
+        "image": "chihuahua_36",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": 0.004321744665503502,
+        "extracted": 0.004321740940213203,
+        "absolute_error": 3.725290298461914e-09,
+        "relative_error": 8.619875968604688e-07
+      },
+      {
+        "index": 690,
+        "image": "Birman_93",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": -0.18685007095336914,
+        "extracted": -0.18685030937194824,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 1.2759886998440742e-06
+      },
+      {
+        "index": 973,
+        "image": "British_Shorthair_8",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 2.1752700805664062,
+        "extracted": 2.175269842147827,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 1.0960412742838905e-07
+      },
+      {
+        "index": 2367,
+        "image": "Persian_85",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.6584540605545044,
+        "extracted": -0.6584540009498596,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 9.052210069931944e-08
+      },
+      {
+        "index": 1924,
+        "image": "leonberger_49",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.3711404800415039,
+        "extracted": -0.3711405098438263,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 8.029930441530543e-08
+      },
+      {
+        "index": 7,
+        "image": "Abyssinian_210",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.06656938791275024,
+        "extracted": -0.06656938046216965,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 1.119220234785544e-07
+      },
+      {
+        "index": 316,
+        "image": "basset_hound_26",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.8911380171775818,
+        "extracted": -0.8911380767822266,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 6.688598581415127e-08
+      },
+      {
+        "index": 2615,
+        "image": "Ragdoll_32",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.03163096308708191,
+        "extracted": -0.0316309779882431,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 4.710941349722384e-07
+      },
+      {
+        "index": 3564,
+        "image": "wheaten_terrier_96",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": 0.433480829000473,
+        "extracted": 0.4334808588027954,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 6.875118896587418e-08
+      },
+      {
+        "index": 3122,
+        "image": "shiba_inu_48",
+        "column": 10,
+        "name": "B_skewness",
+        "cached": 0.07882355898618698,
+        "extracted": 0.07882355153560638,
+        "absolute_error": 7.450580596923828e-09,
+        "relative_error": 9.452225569045246e-08
+      },
+      {
+        "index": 3223,
+        "image": "Siamese_43",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.22444145381450653,
+        "extracted": -0.22444143891334534,
+        "absolute_error": 1.4901161193847656e-08,
+        "relative_error": 6.639219689854163e-08
+      },
+      {
+        "index": 1766,
+        "image": "japanese_chin_86",
+        "column": 6,
+        "name": "G_skewness",
+        "cached": -0.7878540754318237,
+        "extracted": -0.7878541350364685,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 7.565442209932245e-08
+      },
+      {
+        "index": 2965,
+        "image": "samoyed_86",
+        "column": 22,
+        "name": "V_skewness",
+        "cached": -0.3385690748691559,
+        "extracted": -0.33856910467147827,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 8.802434894330731e-08
+      },
+      {
+        "index": 3550,
+        "image": "wheaten_terrier_83",
+        "column": 23,
+        "name": "V_kurtosis",
+        "cached": 0.10693717002868652,
+        "extracted": 0.10693693161010742,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 2.2295201849609944e-06
+      },
+      {
+        "index": 1862,
+        "image": "keeshond_83",
+        "column": 15,
+        "name": "H_kurtosis",
+        "cached": -0.9662749767303467,
+        "extracted": -0.9662752151489258,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 2.4673988755076365e-07
+      },
+      {
+        "index": 1765,
+        "image": "japanese_chin_85",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": 0.13157036900520325,
+        "extracted": 0.13157033920288086,
+        "absolute_error": 2.9802322387695312e-08,
+        "relative_error": 2.2651241775050972e-07
+      },
+      {
+        "index": 663,
+        "image": "Birman_69",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": 1.0275135040283203,
+        "extracted": 1.0275133848190308,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 1.1601724851637143e-07
+      },
+      {
+        "index": 1583,
+        "image": "havanese_192",
+        "column": 19,
+        "name": "S_kurtosis",
+        "cached": 2.3743462562561035,
+        "extracted": 2.3743457794189453,
+        "absolute_error": 4.76837158203125e-07,
+        "relative_error": 2.008288205423784e-07
+      },
+      {
+        "index": 1916,
+        "image": "leonberger_41",
+        "column": 11,
+        "name": "B_kurtosis",
+        "cached": -0.27987122535705566,
+        "extracted": -0.27987146377563477,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 8.518867161044925e-07
+      },
+      {
+        "index": 796,
+        "image": "boxer_1",
+        "column": 2,
+        "name": "R_skewness",
+        "cached": -0.3551228642463684,
+        "extracted": -0.3551229238510132,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 1.6784231818438922e-07
+      },
+      {
+        "index": 1915,
+        "image": "leonberger_40",
+        "column": 18,
+        "name": "S_skewness",
+        "cached": 0.6438947319984436,
+        "extracted": 0.6438946723937988,
+        "absolute_error": 5.960464477539063e-08,
+        "relative_error": 9.256892751769664e-08
+      },
+      {
+        "index": 1442,
+        "image": "german_shorthaired_64",
+        "column": 23,
+        "name": "V_kurtosis",
+        "cached": -1.242770791053772,
+        "extracted": -1.2427709102630615,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 9.592218485413641e-08
+      },
+      {
+        "index": 3571,
+        "image": "yorkshire_terrier_193",
+        "column": 14,
+        "name": "H_skewness",
+        "cached": 1.5595784187316895,
+        "extracted": 1.5595782995224,
+        "absolute_error": 1.1920928955078125e-07,
+        "relative_error": 7.64368678862118e-08
+      },
+      {
+        "index": 269,
+        "image": "american_pit_bull_terrier_72",
+        "column": 23,
+        "name": "V_kurtosis",
+        "cached": -0.7690250873565674,
+        "extracted": -0.7690253257751465,
+        "absolute_error": 2.384185791015625e-07,
+        "relative_error": 3.100270498601003e-07
+      }
+    ]
+  },
+  "color_val_decision_changes": {
+    "color": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0
+    },
+    "all_handcrafted": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0,
+      "mrmr_20:cosine:15": 0,
+      "mrmr_50:cosine:15": 0,
+      "mrmr_100:cosine:15": 0
+    },
+    "all_features": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0,
+      "mrmr_20:cosine:15": 0,
+      "mrmr_50:cosine:15": 0,
+      "mrmr_100:cosine:15": 0
+    }
+  },
+  "row_manifests": "features\\milestone1_comprehensive_v3"
+}

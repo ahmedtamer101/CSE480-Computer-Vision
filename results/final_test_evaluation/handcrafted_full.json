@@ -1,0 +1,13 @@
+{
+  "method": "handcrafted_full",
+  "feature_count": 2208,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.152173913,
+  "VAL_macro_F1": 0.146293837,
+  "TEST_accuracy": 0.11011174707004634,
+  "TEST_macro_F1": 0.10877723955166048,
+  "prediction_seconds": 1.1571522999984154,
+  "seconds_per_TEST_image": 0.0003153862905419502,
+  "standardizer_fit_split": "TRAIN"
+}

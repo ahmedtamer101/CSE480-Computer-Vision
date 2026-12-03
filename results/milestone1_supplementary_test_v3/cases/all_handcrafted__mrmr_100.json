@@ -1,0 +1,17 @@
+{
+  "case_id": "all_handcrafted__mrmr_100",
+  "feature_key": "all_handcrafted",
+  "variant": "mrmr_100",
+  "feature_count": 100,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.17527173913043478,
+  "VAL_macro_F1": 0.16343923189006362,
+  "VAL_prediction_s": 0.11836829999811016,
+  "TEST_accuracy": 0.1349141455437449,
+  "TEST_macro_F1": 0.13232705679247986,
+  "scaling_s": 0.0030549000002793036,
+  "neighbor_setup_s": 0.0019439999960013665,
+  "TEST_prediction_s": 0.6136001999984728,
+  "TEST_prediction_s_per_image": 0.00016723908421871703
+}

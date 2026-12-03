@@ -1,0 +1,13 @@
+{
+  "method": "sift_bovw_mrmr",
+  "feature_count": 100,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.091032609,
+  "VAL_macro_F1": 0.082772526,
+  "TEST_accuracy": 0.0874897792313982,
+  "TEST_macro_F1": 0.07920376876952413,
+  "prediction_seconds": 0.19900439999764785,
+  "seconds_per_TEST_image": 5.423941128308745e-05,
+  "standardizer_fit_split": "TRAIN"
+}

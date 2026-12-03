@@ -1,0 +1,17 @@
+{
+  "case_id": "color__1nn",
+  "feature_key": "color",
+  "variant": "1nn",
+  "feature_count": 90,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.12771739130434784,
+  "VAL_macro_F1": 0.12103927158205466,
+  "VAL_prediction_s": 0.24118610000004992,
+  "TEST_accuracy": 0.05205778141182884,
+  "TEST_macro_F1": 0.05254117592398207,
+  "scaling_s": 0.0022869000022183172,
+  "neighbor_setup_s": 0.0003555000002961606,
+  "TEST_prediction_s": 1.1786932000031811,
+  "TEST_prediction_s_per_image": 0.00032125734532656886
+}

@@ -1,0 +1,20 @@
+{
+  "lock_sha256": "3e504421dedeb1a4571f105ac2f1620d737ff9985391525df9656fd82f687689",
+  "test_predictions_executed": false,
+  "producer_sha256": "f83beedbedbe99f431c54678325feae1d75afb1110bdacfa87bd9072de69699c",
+  "peak_process_resident_bytes": 305340416,
+  "files_sha256": {
+    "handcrafted_2216_sample.csv": "08693bb8a05e069d1eb0de6bca554b7582dc405df49dcfa994733f8932b936a5",
+    "knn_val_accuracy_all_feature_sets.png": "19bd29b06f4f9c3ddc3829b6dc82367911bc8ef815a5956cc94fa8a4266fe4aa",
+    "knn_val_accuracy_vs_cost.png": "ed736001b0e1fa7b609f78c7464ecc88f9ae29eea58456e15ea8dd33eea4733d",
+    "knn_val_macro_f1_all_feature_sets.png": "4a1425b48368c5c6672494d6a9843faabb9aff93237d86c206010c036db85a4d",
+    "mrmr_val_accuracy_four_representations.png": "46651a4ad7b05edefd69b863455eb5d17aa976944ddca831289cef265dd74578",
+    "table_1_1_preprocessing.csv": "b4b6c7ecd3c3382f6c678dffb96aa980424ccf6c3bed6c36b2fc8a212e7b9320",
+    "table_1_2_feature_sets.csv": "630a896bbcfd094537825839720446b054ebe7989b0672cae837a2afd3d4f81f",
+    "table_1_3_knn_grid.csv": "a708601793c130aa77d6f04efce2b702476afa2dd8c0d828ee8d73f95c1b1a7d",
+    "table_1_4_mrmr.csv": "ca92be149c436e242860b93264723bca7119756129ddcb415d2da8a3d0a4259d",
+    "table_1_5_cost.csv": "02e646e5e046b79aaf2ccbb93cedb4845132080e635994d8e2f2cbbf5d8f8a81",
+    "train_glcm_entropy_and_descriptor_examples.png": "eb26cdf4cfa3f42cd9d0f0084fd57992a3d76afa314774ceb30435de3044d293"
+  },
+  "figure_update_source_sha256": "cf3d3834470a33cdc039f528090b8945ca0d45837f5bb2fb6791e3fbab0e8139"
+}

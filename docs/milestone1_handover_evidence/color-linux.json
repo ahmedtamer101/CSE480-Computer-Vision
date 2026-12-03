@@ -1,0 +1,65 @@
+﻿{
+  "versions": {
+    "opencv": "5.0.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0"
+  },
+  "counts": {
+    "train": {
+      "decode_exact": 2944
+    },
+    "val": {
+      "decode_exact": 736
+    },
+    "test": {
+      "decode_exact": 3669
+    }
+  },
+  "color_different_cells": {
+    "train": [],
+    "val": [],
+    "test": []
+  },
+  "color_val_decision_changes": {
+    "color": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0
+    },
+    "all_handcrafted": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0,
+      "mrmr_20:cosine:15": 0,
+      "mrmr_50:cosine:15": 0,
+      "mrmr_100:cosine:15": 0
+    },
+    "all_features": {
+      "full:euclidean:1": 0,
+      "full:euclidean:3": 0,
+      "full:euclidean:5": 0,
+      "full:euclidean:9": 0,
+      "full:euclidean:15": 0,
+      "full:cosine:3": 0,
+      "full:cosine:5": 0,
+      "full:cosine:9": 0,
+      "full:cosine:15": 0,
+      "mrmr_20:cosine:15": 0,
+      "mrmr_50:cosine:15": 0,
+      "mrmr_100:cosine:15": 0
+    }
+  },
+  "row_manifests": "features/milestone1_comprehensive_v3"
+}

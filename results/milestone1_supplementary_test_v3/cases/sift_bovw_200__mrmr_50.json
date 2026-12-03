@@ -1,0 +1,17 @@
+{
+  "case_id": "sift_bovw_200__mrmr_50",
+  "feature_key": "sift_bovw_200",
+  "variant": "mrmr_50",
+  "feature_count": 50,
+  "K": 15,
+  "distance": "cosine",
+  "VAL_accuracy": 0.08831521739130435,
+  "VAL_macro_F1": 0.07909964344702408,
+  "VAL_prediction_s": 0.11444150000170339,
+  "TEST_accuracy": 0.07958571817934042,
+  "TEST_macro_F1": 0.06998668371355125,
+  "scaling_s": 0.0007772000026307069,
+  "neighbor_setup_s": 0.0008908000017981976,
+  "TEST_prediction_s": 0.5797175999978208,
+  "TEST_prediction_s_per_image": 0.0001580042518391444
+}

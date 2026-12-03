@@ -1,0 +1,17 @@
+{
+  "case_id": "hog__1nn",
+  "feature_key": "hog",
+  "variant": "1nn",
+  "feature_count": 1764,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.06385869565217392,
+  "VAL_macro_F1": 0.06469934448980066,
+  "VAL_prediction_s": 5.561609100004716,
+  "TEST_accuracy": 0.061597165440174434,
+  "TEST_macro_F1": 0.05971130585208324,
+  "scaling_s": 0.04368600000452716,
+  "neighbor_setup_s": 0.008295799998450093,
+  "TEST_prediction_s": 27.09700149999844,
+  "TEST_prediction_s_per_image": 0.007385391523575481
+}

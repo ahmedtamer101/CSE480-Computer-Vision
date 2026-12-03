@@ -1,0 +1,26 @@
+{
+  "handcrafted": {
+    "ranking_sha256": "f9beee40883740d174a3f12eed5a613353a01142271e93c8468d01b7b4c8132b",
+    "ranking_source": "results/mrmr_handcrafted_selected_features.json",
+    "indices_verified": 100,
+    "VAL_winning_k": 100,
+    "split": "TRAIN only",
+    "ranking_library": "mrmr-selection 0.2.8"
+  },
+  "vit": {
+    "ranking_sha256": "bebf795d8d01d92757b87f74439c2f3e818c0ab595f2f7099094a68742926f15",
+    "ranking_source": "results/mrmr_vit_selected_features.json",
+    "indices_verified": 100,
+    "VAL_winning_k": 100,
+    "split": "TRAIN only",
+    "ranking_library": "mrmr-selection 0.2.8"
+  },
+  "sift_bovw": {
+    "ranking_sha256": "e882bb573a143399ae6c00c9db336749455151a1178c37bfae9bc2cd03b83e61",
+    "ranking_source": "results/mrmr_sift_bovw_selected_features.json",
+    "indices_verified": 100,
+    "VAL_winning_k": 100,
+    "split": "TRAIN only",
+    "ranking_library": "mrmr-selection 0.2.8"
+  }
+}

@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+hog_pooled,euclidean,3,0.089674,0.089923
+hog_pooled,euclidean,5,0.084239,0.08312
+hog_pooled,euclidean,9,0.080163,0.076535
+hog_pooled,euclidean,15,0.065217,0.057728
+hog_pooled,cosine,3,0.092391,0.088823
+hog_pooled,cosine,5,0.092391,0.089615
+hog_pooled,cosine,9,0.095109,0.092638
+hog_pooled,cosine,15,0.095109,0.089612

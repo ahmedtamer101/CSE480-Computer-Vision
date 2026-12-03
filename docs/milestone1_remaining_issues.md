@@ -1,0 +1,33 @@
+# Milestone 1 remaining work
+
+Historical v2 snapshot. The owner has since resolved the entropy, ALL mRMR and TEST coverage choices. See the [current comprehensive status](milestone1_comprehensive_stage_a.md) for the authorization and submission steps still pending.
+
+**Decision on December 2, 2026: NO-GO for final report writing.** The scientific correction and the available TRAIN/VAL work are complete. Ask the TA to resolve the remaining grading scope and select the evidence track before writing. The deadline is Thursday, December 3, 2026. The [75-row compliance matrix](milestone1_compliance_matrix.csv) records detailed evidence, page references, proposed corrections and impact.
+
+## A. MUST FIX before submission
+
+| Requirement | Current and missing evidence | Smallest safe correction | New VAL / TEST | Impact on archived benchmark |
+|---|---|---|---|---|
+| pp. 2–3 §§5, 7–8, Tables 1.2–1.4 | All nine archived full-set VAL baselines and grids, nine independent mRMR VAL rows, three legacy ALL VAL rows and six locked TEST outcomes are saved. There are nine missing full-set 1-NN TEST cases, six missing full-set tuned KNN TEST cases and scope-dependent mRMR cells. Revised features and their VAL lock are complete. | Get the TA's exact required TEST rows and accepted reporting track. If still required, check for existing authentic evidence, then seek separate authorization for the exact missing rows. [Coverage matrix](milestone1_classifier_coverage.csv), [supplementary plan](milestone1_supplementary_test_plan.md). | VAL complete for both current tracks. TEST only if required and separately approved. | Any supplement has separate files and discloses that the holdout has already been used. |
+| p. 3 Table 1.5 and p. 5 accuracy versus cost | Archived six-case inference and revised VAL per-K/per-prefix timing, process peaks, 32-image extraction samples and figures exist. Several historical stage times, isolated GPU peaks and full raw-image end-to-end costs are unavailable. | Use the [cost summary](milestone1_cost_summary.md) and state scope and missing values. Recover authentic historical logs or fitted SIFT-200 centers if available. | No new VAL/TEST to report current evidence. | Cost disclosure only. |
+| p. 5 Submission repository and milestone tag | Required source, results and notebook folders are available. This is an extracted copy with no `.git`, and the report is pending. Branch, cleanliness and `m1-final` are unverifiable here. | Open the team checkout and give Codex its path. Inspect `git rev-parse --show-toplevel`, `git status --short --branch` and `git tag --list m1-final`. Confirm the milestone tag and artifact access after review. | No. | Packaging only. |
+| p. 5 report, individual contributions and oral assessment | Figures, locks and demo are available. The report, roster, contribution facts and presentation-kernel rehearsal remain open. | Get the five names and factual contributions. Rehearse notebook 10 in the intended kernel. After scope approval, complete `report/` with the eight required sections. [Submission checklist](milestone1_submission_checklist.md). | No for drafting or cached demonstration. | Presentation only. |
+
+## B. Needs TA clarification
+
+| Requirement | Evidence and question | Conditional correction and effect |
+|---|---|---|
+| p. 2 §2 Family B | The PDF says “such as” before its GLCM list. The tested 40-D GLCM omits entropy. Is entropy specifically graded? | If required, re-extract versioned GLCM/composite features, refit affected TRAIN scaling and rankings, and rerun affected VAL classifiers. TEST needs separate authorization if required. Historical results retain their 40-D meaning. |
+| p. 3 §6 and Table 1.4 | The PDF says ALL. The user-supplied clarification calls for three independent rankings. Does the clarified scope replace ALL, and may the original ALL-3176 sweep appear as a labeled supplement? | Use the preserved original ALL sweep and independent experiment families. Additional versioned ALL VAL work is needed only if the TA specifically asks for revised ALL mRMR. Existing ranks stay archived. |
+| p. 3 §7 and Table 1.4 | Does the independent submission score only the VAL-selected k, or every k=20/50/100? Does “every feature set” extend 1-NN and new grids to selected subsets? | Table 1.4 directly specifies the chosen full-set KNN settings. Extra VAL grids or TEST rows are conditional on the TA's scope and separate held-out authorization. |
+| pp. 2–3 Tables 1.2–1.3 | Are individual descriptor and full ALL TEST, 1-NN TEST and their confusion artifacts required in addition to the six already saved? Should corrected VAL results accompany the archived benchmark, or is a separately labeled revised TEST supplement required? | Follow the exact archived/revised inputs in the [supplementary plan](milestone1_supplementary_test_plan.md). Keep the historical six and revised VAL evidence separate. |
+| p. 2 §§1, 3 | The revised method deploys the LBP ablation winner. Are a fixed-LBP ablation and hand-built kernels applied by generic OpenCV convolution accepted? Does the pretrained ViT 256 resize and 224 center crop meet the input requirement? | Document the accepted interpretation. Only a change in feature definition needs revised VAL work and a held-out decision if required. |
+| p. 3 Table 1.5 and p. 5 demo | Cost scopes and unavailable values are explicit. The cached notebook reconstructs Table 1.1 and a Table 1.3 panel. Does the TA need a particular memory measurement or live VAL reproduction? | Rehearse the verified notebook. If live scoring is needed, use VAL only. Historical cost gaps should stay disclosed. |
+
+## C. Documentation or optional improvements
+
+| Requirement | Evidence and smallest remaining improvement | New VAL / TEST | Archived impact |
+|---|---|---|---|
+| pp. 1–2 feature and split provenance | Original class names match all 37 official annotation IDs and all ordered labels. Revision row manifests are saved. Recover extraction-time row IDs for unchanged original blocks and the original fitted 200-word SIFT vocabulary, if available. | No. | Provenance only. |
+| p. 3 §§6–8 and p. 5 Methods/Results | Distance comparisons and selected descriptor groups are documented in the [revision log](milestone1_experiment_revision_log.md). Carry them into the report alongside the dictionary JSON schema. | No. | Interpretation only. |
+| pp. 1–2 and p. 5 report sections | Add the frozen ViT diagram, verify parameter counts, explain each table and include exact split counts, hardware and timing scope when the report is approved. | No for writing. | Documentation only. |

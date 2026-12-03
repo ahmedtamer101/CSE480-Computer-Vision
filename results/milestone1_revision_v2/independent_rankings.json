@@ -1,0 +1,1843 @@
+{
+  "all_handcrafted": {
+    "indices": [
+      154,
+      2089,
+      33,
+      1264,
+      1360,
+      412,
+      206,
+      86,
+      1659,
+      200,
+      636,
+      16,
+      196,
+      986,
+      287,
+      194,
+      153,
+      25,
+      392,
+      161,
+      192,
+      2084,
+      280,
+      72,
+      892,
+      203,
+      2189,
+      84,
+      202,
+      622,
+      2076,
+      164,
+      73,
+      151,
+      156,
+      910,
+      21,
+      2120,
+      193,
+      2148,
+      208,
+      2075,
+      286,
+      150,
+      87,
+      2088,
+      204,
+      92,
+      1471,
+      26,
+      500,
+      163,
+      295,
+      191,
+      1919,
+      1261,
+      808,
+      599,
+      1130,
+      17,
+      75,
+      162,
+      159,
+      281,
+      2147,
+      169,
+      739,
+      1458,
+      166,
+      190,
+      236,
+      1742,
+      600,
+      299,
+      82,
+      2110,
+      160,
+      2080,
+      24,
+      199,
+      285,
+      152,
+      752,
+      969,
+      88,
+      201,
+      157,
+      1379,
+      450,
+      874,
+      36,
+      1999,
+      209,
+      296,
+      473,
+      1946,
+      626,
+      1256,
+      1674,
+      277
+    ],
+    "features": [
+      {
+        "local_index": 154,
+        "name": "lbp__LBP_grid_r1_c1_bin_4",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2089,
+        "name": "hog_pooled__HOG_pooled_r0_c2_bin_7",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 33,
+        "name": "color__R_hist_bin_9",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 1264,
+        "name": "hog__HOG_block_r3_c5_cell_r1_c1_bin_1",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1360,
+        "name": "hog__HOG_block_r4_c1_cell_r0_c1_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 412,
+        "name": "hog__HOG_block_r0_c3_cell_r0_c0_bin_4",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 206,
+        "name": "lbp__LBP_grid_r2_c2_bin_6",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 86,
+        "name": "color__Hue_hist_bin_14",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 1659,
+        "name": "hog__HOG_block_r5_c2_cell_r1_c1_bin_0",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 200,
+        "name": "lbp__LBP_grid_r2_c2_bin_0",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 636,
+        "name": "hog__HOG_block_r1_c2_cell_r0_c1_bin_3",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 16,
+        "name": "color__S_mean",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 196,
+        "name": "lbp__LBP_grid_r2_c1_bin_6",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 986,
+        "name": "hog__HOG_block_r2_c5_cell_r0_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 287,
+        "name": "glcm__GLCM_d2_a45_homogeneity",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 194,
+        "name": "lbp__LBP_grid_r2_c1_bin_4",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 153,
+        "name": "lbp__LBP_grid_r1_c1_bin_3",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 25,
+        "name": "color__R_hist_bin_1",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 392,
+        "name": "hog__HOG_block_r0_c2_cell_r1_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 161,
+        "name": "lbp__LBP_grid_r1_c2_bin_1",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 192,
+        "name": "lbp__LBP_grid_r2_c1_bin_2",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2084,
+        "name": "hog_pooled__HOG_pooled_r0_c2_bin_2",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 280,
+        "name": "glcm__GLCM_d2_a0_contrast",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 72,
+        "name": "color__Hue_hist_bin_0",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 892,
+        "name": "hog__HOG_block_r2_c2_cell_r0_c1_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 203,
+        "name": "lbp__LBP_grid_r2_c2_bin_3",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2189,
+        "name": "hog_pooled__HOG_pooled_r3_c1_bin_8",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 84,
+        "name": "color__Hue_hist_bin_12",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 202,
+        "name": "lbp__LBP_grid_r2_c2_bin_2",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 622,
+        "name": "hog__HOG_block_r1_c1_cell_r1_c1_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 2076,
+        "name": "hog_pooled__HOG_pooled_r0_c1_bin_3",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 164,
+        "name": "lbp__LBP_grid_r1_c2_bin_4",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 73,
+        "name": "color__Hue_hist_bin_1",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 151,
+        "name": "lbp__LBP_grid_r1_c1_bin_1",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 156,
+        "name": "lbp__LBP_grid_r1_c1_bin_6",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 910,
+        "name": "hog__HOG_block_r2_c2_cell_r1_c1_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 21,
+        "name": "color__V_std",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 2120,
+        "name": "hog_pooled__HOG_pooled_r1_c2_bin_2",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 193,
+        "name": "lbp__LBP_grid_r2_c1_bin_3",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2148,
+        "name": "hog_pooled__HOG_pooled_r2_c1_bin_3",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 208,
+        "name": "lbp__LBP_grid_r2_c2_bin_8",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2075,
+        "name": "hog_pooled__HOG_pooled_r0_c1_bin_2",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 286,
+        "name": "glcm__GLCM_d2_a45_dissimilarity",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 150,
+        "name": "lbp__LBP_grid_r1_c1_bin_0",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 87,
+        "name": "color__Hue_hist_bin_15",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 2088,
+        "name": "hog_pooled__HOG_pooled_r0_c2_bin_6",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 204,
+        "name": "lbp__LBP_grid_r2_c2_bin_4",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 92,
+        "name": "lbp__LBP_global_bin_2",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 1471,
+        "name": "hog__HOG_block_r4_c4_cell_r1_c0_bin_1",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 26,
+        "name": "color__R_hist_bin_2",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 500,
+        "name": "hog__HOG_block_r0_c5_cell_r1_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 163,
+        "name": "lbp__LBP_grid_r1_c2_bin_3",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 295,
+        "name": "glcm__GLCM_d2_a135_contrast",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 191,
+        "name": "lbp__LBP_grid_r2_c1_bin_1",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 1919,
+        "name": "hog__HOG_block_r6_c2_cell_r1_c1_bin_8",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1261,
+        "name": "hog__HOG_block_r3_c5_cell_r1_c0_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 808,
+        "name": "hog__HOG_block_r2_c0_cell_r0_c0_bin_4",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 599,
+        "name": "hog__HOG_block_r1_c1_cell_r0_c1_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1130,
+        "name": "hog__HOG_block_r3_c2_cell_r0_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 17,
+        "name": "color__S_std",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 75,
+        "name": "color__Hue_hist_bin_3",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 162,
+        "name": "lbp__LBP_grid_r1_c2_bin_2",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 159,
+        "name": "lbp__LBP_grid_r1_c1_bin_9",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 281,
+        "name": "glcm__GLCM_d2_a0_dissimilarity",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 2147,
+        "name": "hog_pooled__HOG_pooled_r2_c1_bin_2",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 169,
+        "name": "lbp__LBP_grid_r1_c2_bin_9",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 739,
+        "name": "hog__HOG_block_r1_c5_cell_r0_c0_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1458,
+        "name": "hog__HOG_block_r4_c4_cell_r0_c0_bin_6",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 166,
+        "name": "lbp__LBP_grid_r1_c2_bin_6",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 190,
+        "name": "lbp__LBP_grid_r2_c1_bin_0",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 236,
+        "name": "lbp__LBP_grid_r3_c1_bin_6",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 1742,
+        "name": "hog__HOG_block_r5_c5_cell_r0_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 600,
+        "name": "hog__HOG_block_r1_c1_cell_r0_c1_bin_3",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 299,
+        "name": "glcm__GLCM_d2_a135_correlation",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 82,
+        "name": "color__Hue_hist_bin_10",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 2110,
+        "name": "hog_pooled__HOG_pooled_r1_c1_bin_1",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 160,
+        "name": "lbp__LBP_grid_r1_c2_bin_0",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 2080,
+        "name": "hog_pooled__HOG_pooled_r0_c1_bin_7",
+        "source_descriptor": "hog_pooled"
+      },
+      {
+        "local_index": 24,
+        "name": "color__R_hist_bin_0",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 199,
+        "name": "lbp__LBP_grid_r2_c1_bin_9",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 285,
+        "name": "glcm__GLCM_d2_a45_contrast",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 152,
+        "name": "lbp__LBP_grid_r1_c1_bin_2",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 752,
+        "name": "hog__HOG_block_r1_c5_cell_r1_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 969,
+        "name": "hog__HOG_block_r2_c4_cell_r1_c0_bin_3",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 88,
+        "name": "color__Hue_hist_bin_16",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 201,
+        "name": "lbp__LBP_grid_r2_c2_bin_1",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 157,
+        "name": "lbp__LBP_grid_r1_c1_bin_7",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 1379,
+        "name": "hog__HOG_block_r4_c1_cell_r1_c1_bin_8",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 450,
+        "name": "hog__HOG_block_r0_c4_cell_r0_c0_bin_6",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 874,
+        "name": "hog__HOG_block_r2_c1_cell_r1_c1_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 36,
+        "name": "color__R_hist_bin_12",
+        "source_descriptor": "color"
+      },
+      {
+        "local_index": 1999,
+        "name": "hog__HOG_block_r6_c5_cell_r0_c0_bin_7",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 209,
+        "name": "lbp__LBP_grid_r2_c2_bin_9",
+        "source_descriptor": "lbp"
+      },
+      {
+        "local_index": 296,
+        "name": "glcm__GLCM_d2_a135_dissimilarity",
+        "source_descriptor": "glcm"
+      },
+      {
+        "local_index": 473,
+        "name": "hog__HOG_block_r0_c4_cell_r1_c1_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1946,
+        "name": "hog__HOG_block_r6_c3_cell_r1_c0_bin_8",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 626,
+        "name": "hog__HOG_block_r1_c2_cell_r0_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1256,
+        "name": "hog__HOG_block_r3_c5_cell_r1_c0_bin_2",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 1674,
+        "name": "hog__HOG_block_r5_c3_cell_r0_c0_bin_6",
+        "source_descriptor": "hog"
+      },
+      {
+        "local_index": 277,
+        "name": "glcm__GLCM_d1_a135_homogeneity",
+        "source_descriptor": "glcm"
+      }
+    ],
+    "selected_k": 100,
+    "new_selection": true,
+    "parameters": {
+      "package": "mrmr-selection",
+      "package_version": "0.2.8",
+      "function": "mrmr.mrmr_classif",
+      "fit_split": "TRAIN only",
+      "relevance": "f",
+      "relevance_description": "ANOVA F-statistic (sklearn f_classif)",
+      "redundancy": "c",
+      "redundancy_description": "absolute Pearson correlation",
+      "denominator": "mean",
+      "criterion": "quotient: relevance / mean absolute redundancy",
+      "only_same_domain": false,
+      "ranking_prefix_reuse": true,
+      "ranking_prefix_explanation": "The package documents its output as a greedy ranking; the first 20 and 50 entries of the 100-feature ranking are reused."
+    }
+  },
+  "vit": {
+    "indices": [
+      256,
+      7,
+      184,
+      688,
+      51,
+      313,
+      607,
+      84,
+      196,
+      506,
+      24,
+      396,
+      519,
+      582,
+      387,
+      177,
+      99,
+      611,
+      543,
+      596,
+      403,
+      367,
+      680,
+      332,
+      663,
+      91,
+      576,
+      698,
+      683,
+      581,
+      525,
+      406,
+      266,
+      169,
+      555,
+      547,
+      6,
+      108,
+      409,
+      232,
+      233,
+      566,
+      447,
+      306,
+      759,
+      171,
+      764,
+      696,
+      483,
+      694,
+      708,
+      583,
+      713,
+      752,
+      201,
+      675,
+      264,
+      640,
+      408,
+      365,
+      413,
+      203,
+      459,
+      137,
+      115,
+      311,
+      676,
+      612,
+      17,
+      411,
+      182,
+      414,
+      211,
+      498,
+      338,
+      548,
+      501,
+      104,
+      48,
+      490,
+      457,
+      455,
+      453,
+      252,
+      132,
+      481,
+      693,
+      433,
+      528,
+      682,
+      269,
+      159,
+      143,
+      335,
+      14,
+      670,
+      460,
+      500,
+      120,
+      80
+    ],
+    "features": [
+      {
+        "local_index": 256,
+        "name": "ViT_CLS_dimension_256",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 7,
+        "name": "ViT_CLS_dimension_7",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 184,
+        "name": "ViT_CLS_dimension_184",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 688,
+        "name": "ViT_CLS_dimension_688",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 51,
+        "name": "ViT_CLS_dimension_51",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 313,
+        "name": "ViT_CLS_dimension_313",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 607,
+        "name": "ViT_CLS_dimension_607",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 84,
+        "name": "ViT_CLS_dimension_84",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 196,
+        "name": "ViT_CLS_dimension_196",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 506,
+        "name": "ViT_CLS_dimension_506",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 24,
+        "name": "ViT_CLS_dimension_24",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 396,
+        "name": "ViT_CLS_dimension_396",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 519,
+        "name": "ViT_CLS_dimension_519",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 582,
+        "name": "ViT_CLS_dimension_582",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 387,
+        "name": "ViT_CLS_dimension_387",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 177,
+        "name": "ViT_CLS_dimension_177",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 99,
+        "name": "ViT_CLS_dimension_99",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 611,
+        "name": "ViT_CLS_dimension_611",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 543,
+        "name": "ViT_CLS_dimension_543",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 596,
+        "name": "ViT_CLS_dimension_596",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 403,
+        "name": "ViT_CLS_dimension_403",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 367,
+        "name": "ViT_CLS_dimension_367",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 680,
+        "name": "ViT_CLS_dimension_680",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 332,
+        "name": "ViT_CLS_dimension_332",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 663,
+        "name": "ViT_CLS_dimension_663",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 91,
+        "name": "ViT_CLS_dimension_91",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 576,
+        "name": "ViT_CLS_dimension_576",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 698,
+        "name": "ViT_CLS_dimension_698",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 683,
+        "name": "ViT_CLS_dimension_683",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 581,
+        "name": "ViT_CLS_dimension_581",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 525,
+        "name": "ViT_CLS_dimension_525",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 406,
+        "name": "ViT_CLS_dimension_406",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 266,
+        "name": "ViT_CLS_dimension_266",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 169,
+        "name": "ViT_CLS_dimension_169",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 555,
+        "name": "ViT_CLS_dimension_555",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 547,
+        "name": "ViT_CLS_dimension_547",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 6,
+        "name": "ViT_CLS_dimension_6",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 108,
+        "name": "ViT_CLS_dimension_108",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 409,
+        "name": "ViT_CLS_dimension_409",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 232,
+        "name": "ViT_CLS_dimension_232",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 233,
+        "name": "ViT_CLS_dimension_233",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 566,
+        "name": "ViT_CLS_dimension_566",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 447,
+        "name": "ViT_CLS_dimension_447",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 306,
+        "name": "ViT_CLS_dimension_306",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 759,
+        "name": "ViT_CLS_dimension_759",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 171,
+        "name": "ViT_CLS_dimension_171",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 764,
+        "name": "ViT_CLS_dimension_764",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 696,
+        "name": "ViT_CLS_dimension_696",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 483,
+        "name": "ViT_CLS_dimension_483",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 694,
+        "name": "ViT_CLS_dimension_694",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 708,
+        "name": "ViT_CLS_dimension_708",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 583,
+        "name": "ViT_CLS_dimension_583",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 713,
+        "name": "ViT_CLS_dimension_713",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 752,
+        "name": "ViT_CLS_dimension_752",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 201,
+        "name": "ViT_CLS_dimension_201",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 675,
+        "name": "ViT_CLS_dimension_675",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 264,
+        "name": "ViT_CLS_dimension_264",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 640,
+        "name": "ViT_CLS_dimension_640",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 408,
+        "name": "ViT_CLS_dimension_408",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 365,
+        "name": "ViT_CLS_dimension_365",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 413,
+        "name": "ViT_CLS_dimension_413",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 203,
+        "name": "ViT_CLS_dimension_203",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 459,
+        "name": "ViT_CLS_dimension_459",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 137,
+        "name": "ViT_CLS_dimension_137",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 115,
+        "name": "ViT_CLS_dimension_115",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 311,
+        "name": "ViT_CLS_dimension_311",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 676,
+        "name": "ViT_CLS_dimension_676",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 612,
+        "name": "ViT_CLS_dimension_612",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 17,
+        "name": "ViT_CLS_dimension_17",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 411,
+        "name": "ViT_CLS_dimension_411",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 182,
+        "name": "ViT_CLS_dimension_182",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 414,
+        "name": "ViT_CLS_dimension_414",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 211,
+        "name": "ViT_CLS_dimension_211",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 498,
+        "name": "ViT_CLS_dimension_498",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 338,
+        "name": "ViT_CLS_dimension_338",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 548,
+        "name": "ViT_CLS_dimension_548",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 501,
+        "name": "ViT_CLS_dimension_501",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 104,
+        "name": "ViT_CLS_dimension_104",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 48,
+        "name": "ViT_CLS_dimension_48",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 490,
+        "name": "ViT_CLS_dimension_490",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 457,
+        "name": "ViT_CLS_dimension_457",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 455,
+        "name": "ViT_CLS_dimension_455",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 453,
+        "name": "ViT_CLS_dimension_453",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 252,
+        "name": "ViT_CLS_dimension_252",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 132,
+        "name": "ViT_CLS_dimension_132",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 481,
+        "name": "ViT_CLS_dimension_481",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 693,
+        "name": "ViT_CLS_dimension_693",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 433,
+        "name": "ViT_CLS_dimension_433",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 528,
+        "name": "ViT_CLS_dimension_528",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 682,
+        "name": "ViT_CLS_dimension_682",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 269,
+        "name": "ViT_CLS_dimension_269",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 159,
+        "name": "ViT_CLS_dimension_159",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 143,
+        "name": "ViT_CLS_dimension_143",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 335,
+        "name": "ViT_CLS_dimension_335",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 14,
+        "name": "ViT_CLS_dimension_14",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 670,
+        "name": "ViT_CLS_dimension_670",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 460,
+        "name": "ViT_CLS_dimension_460",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 500,
+        "name": "ViT_CLS_dimension_500",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 120,
+        "name": "ViT_CLS_dimension_120",
+        "source_descriptor": "vit"
+      },
+      {
+        "local_index": 80,
+        "name": "ViT_CLS_dimension_80",
+        "source_descriptor": "vit"
+      }
+    ],
+    "selected_k": 100,
+    "new_selection": false,
+    "archived_ranking_sha256": "bebf795d8d01d92757b87f74439c2f3e818c0ab595f2f7099094a68742926f15"
+  },
+  "sift_bovw_200": {
+    "indices": [
+      182,
+      64,
+      157,
+      36,
+      187,
+      83,
+      58,
+      140,
+      15,
+      63,
+      147,
+      122,
+      108,
+      80,
+      173,
+      4,
+      116,
+      17,
+      65,
+      168,
+      96,
+      33,
+      106,
+      100,
+      71,
+      121,
+      28,
+      193,
+      11,
+      141,
+      30,
+      61,
+      114,
+      186,
+      66,
+      138,
+      162,
+      137,
+      49,
+      69,
+      159,
+      161,
+      154,
+      148,
+      167,
+      47,
+      118,
+      197,
+      109,
+      113,
+      51,
+      139,
+      31,
+      152,
+      41,
+      146,
+      176,
+      172,
+      92,
+      151,
+      24,
+      91,
+      62,
+      130,
+      94,
+      3,
+      178,
+      56,
+      160,
+      40,
+      16,
+      44,
+      189,
+      129,
+      153,
+      6,
+      35,
+      1,
+      165,
+      55,
+      99,
+      158,
+      37,
+      181,
+      77,
+      13,
+      18,
+      43,
+      111,
+      32,
+      191,
+      194,
+      98,
+      68,
+      25,
+      21,
+      89,
+      74,
+      145,
+      85
+    ],
+    "features": [
+      {
+        "local_index": 182,
+        "name": "SIFT_BoVW_word_182",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 64,
+        "name": "SIFT_BoVW_word_64",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 157,
+        "name": "SIFT_BoVW_word_157",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 36,
+        "name": "SIFT_BoVW_word_36",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 187,
+        "name": "SIFT_BoVW_word_187",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 83,
+        "name": "SIFT_BoVW_word_83",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 58,
+        "name": "SIFT_BoVW_word_58",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 140,
+        "name": "SIFT_BoVW_word_140",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 15,
+        "name": "SIFT_BoVW_word_15",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 63,
+        "name": "SIFT_BoVW_word_63",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 147,
+        "name": "SIFT_BoVW_word_147",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 122,
+        "name": "SIFT_BoVW_word_122",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 108,
+        "name": "SIFT_BoVW_word_108",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 80,
+        "name": "SIFT_BoVW_word_80",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 173,
+        "name": "SIFT_BoVW_word_173",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 4,
+        "name": "SIFT_BoVW_word_4",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 116,
+        "name": "SIFT_BoVW_word_116",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 17,
+        "name": "SIFT_BoVW_word_17",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 65,
+        "name": "SIFT_BoVW_word_65",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 168,
+        "name": "SIFT_BoVW_word_168",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 96,
+        "name": "SIFT_BoVW_word_96",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 33,
+        "name": "SIFT_BoVW_word_33",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 106,
+        "name": "SIFT_BoVW_word_106",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 100,
+        "name": "SIFT_BoVW_word_100",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 71,
+        "name": "SIFT_BoVW_word_71",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 121,
+        "name": "SIFT_BoVW_word_121",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 28,
+        "name": "SIFT_BoVW_word_28",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 193,
+        "name": "SIFT_BoVW_word_193",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 11,
+        "name": "SIFT_BoVW_word_11",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 141,
+        "name": "SIFT_BoVW_word_141",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 30,
+        "name": "SIFT_BoVW_word_30",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 61,
+        "name": "SIFT_BoVW_word_61",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 114,
+        "name": "SIFT_BoVW_word_114",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 186,
+        "name": "SIFT_BoVW_word_186",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 66,
+        "name": "SIFT_BoVW_word_66",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 138,
+        "name": "SIFT_BoVW_word_138",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 162,
+        "name": "SIFT_BoVW_word_162",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 137,
+        "name": "SIFT_BoVW_word_137",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 49,
+        "name": "SIFT_BoVW_word_49",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 69,
+        "name": "SIFT_BoVW_word_69",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 159,
+        "name": "SIFT_BoVW_word_159",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 161,
+        "name": "SIFT_BoVW_word_161",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 154,
+        "name": "SIFT_BoVW_word_154",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 148,
+        "name": "SIFT_BoVW_word_148",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 167,
+        "name": "SIFT_BoVW_word_167",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 47,
+        "name": "SIFT_BoVW_word_47",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 118,
+        "name": "SIFT_BoVW_word_118",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 197,
+        "name": "SIFT_BoVW_word_197",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 109,
+        "name": "SIFT_BoVW_word_109",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 113,
+        "name": "SIFT_BoVW_word_113",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 51,
+        "name": "SIFT_BoVW_word_51",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 139,
+        "name": "SIFT_BoVW_word_139",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 31,
+        "name": "SIFT_BoVW_word_31",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 152,
+        "name": "SIFT_BoVW_word_152",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 41,
+        "name": "SIFT_BoVW_word_41",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 146,
+        "name": "SIFT_BoVW_word_146",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 176,
+        "name": "SIFT_BoVW_word_176",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 172,
+        "name": "SIFT_BoVW_word_172",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 92,
+        "name": "SIFT_BoVW_word_92",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 151,
+        "name": "SIFT_BoVW_word_151",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 24,
+        "name": "SIFT_BoVW_word_24",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 91,
+        "name": "SIFT_BoVW_word_91",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 62,
+        "name": "SIFT_BoVW_word_62",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 130,
+        "name": "SIFT_BoVW_word_130",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 94,
+        "name": "SIFT_BoVW_word_94",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 3,
+        "name": "SIFT_BoVW_word_3",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 178,
+        "name": "SIFT_BoVW_word_178",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 56,
+        "name": "SIFT_BoVW_word_56",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 160,
+        "name": "SIFT_BoVW_word_160",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 40,
+        "name": "SIFT_BoVW_word_40",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 16,
+        "name": "SIFT_BoVW_word_16",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 44,
+        "name": "SIFT_BoVW_word_44",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 189,
+        "name": "SIFT_BoVW_word_189",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 129,
+        "name": "SIFT_BoVW_word_129",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 153,
+        "name": "SIFT_BoVW_word_153",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 6,
+        "name": "SIFT_BoVW_word_6",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 35,
+        "name": "SIFT_BoVW_word_35",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 1,
+        "name": "SIFT_BoVW_word_1",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 165,
+        "name": "SIFT_BoVW_word_165",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 55,
+        "name": "SIFT_BoVW_word_55",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 99,
+        "name": "SIFT_BoVW_word_99",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 158,
+        "name": "SIFT_BoVW_word_158",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 37,
+        "name": "SIFT_BoVW_word_37",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 181,
+        "name": "SIFT_BoVW_word_181",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 77,
+        "name": "SIFT_BoVW_word_77",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 13,
+        "name": "SIFT_BoVW_word_13",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 18,
+        "name": "SIFT_BoVW_word_18",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 43,
+        "name": "SIFT_BoVW_word_43",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 111,
+        "name": "SIFT_BoVW_word_111",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 32,
+        "name": "SIFT_BoVW_word_32",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 191,
+        "name": "SIFT_BoVW_word_191",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 194,
+        "name": "SIFT_BoVW_word_194",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 98,
+        "name": "SIFT_BoVW_word_98",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 68,
+        "name": "SIFT_BoVW_word_68",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 25,
+        "name": "SIFT_BoVW_word_25",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 21,
+        "name": "SIFT_BoVW_word_21",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 89,
+        "name": "SIFT_BoVW_word_89",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 74,
+        "name": "SIFT_BoVW_word_74",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 145,
+        "name": "SIFT_BoVW_word_145",
+        "source_descriptor": "sift_bovw_200"
+      },
+      {
+        "local_index": 85,
+        "name": "SIFT_BoVW_word_85",
+        "source_descriptor": "sift_bovw_200"
+      }
+    ],
+    "selected_k": 100,
+    "new_selection": false,
+    "archived_ranking_sha256": "e882bb573a143399ae6c00c9db336749455151a1178c37bfae9bc2cd03b83e61"
+  }
+}

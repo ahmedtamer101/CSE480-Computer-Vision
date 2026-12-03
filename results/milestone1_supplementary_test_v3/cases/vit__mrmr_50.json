@@ -1,0 +1,17 @@
+{
+  "case_id": "vit__mrmr_50",
+  "feature_key": "vit",
+  "variant": "mrmr_50",
+  "feature_count": 50,
+  "K": 9,
+  "distance": "cosine",
+  "VAL_accuracy": 0.8967391304347826,
+  "VAL_macro_F1": 0.8959342768751073,
+  "VAL_prediction_s": 0.1157463000054122,
+  "TEST_accuracy": 0.8819841918778959,
+  "TEST_macro_F1": 0.8794969807196169,
+  "scaling_s": 0.0008443999977316707,
+  "neighbor_setup_s": 0.000843899993924424,
+  "TEST_prediction_s": 0.5739718000040739,
+  "TEST_prediction_s_per_image": 0.0001564382120479896
+}

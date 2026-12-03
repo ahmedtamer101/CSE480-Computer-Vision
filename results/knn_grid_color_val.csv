@@ -1,0 +1,9 @@
+feature_set,distance,K,VAL_accuracy,VAL_macro_F1
+color,euclidean,3,0.123641,0.118665
+color,euclidean,5,0.127717,0.121742
+color,euclidean,9,0.13587,0.126079
+color,euclidean,15,0.101902,0.093267
+color,cosine,3,0.137228,0.131761
+color,cosine,5,0.125,0.119731
+color,cosine,9,0.120924,0.114823
+color,cosine,15,0.099185,0.092858

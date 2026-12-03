@@ -1,0 +1,17 @@
+{
+  "case_id": "sift_bovw_200__1nn",
+  "feature_key": "sift_bovw_200",
+  "variant": "1nn",
+  "feature_count": 200,
+  "K": 1,
+  "distance": "euclidean",
+  "VAL_accuracy": 0.07201086956521739,
+  "VAL_macro_F1": 0.06970152110641366,
+  "VAL_prediction_s": 0.3774847000022419,
+  "TEST_accuracy": 0.0583265194875988,
+  "TEST_macro_F1": 0.058915894241564556,
+  "scaling_s": 0.005194600002141669,
+  "neighbor_setup_s": 0.0009715999985928647,
+  "TEST_prediction_s": 1.9456108000013046,
+  "TEST_prediction_s_per_image": 0.0005302836740259756
+}

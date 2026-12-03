@@ -1,0 +1,4 @@
+feature_set,selected_features,K,distance,voting,VAL_accuracy,VAL_macro_F1,feature_selection_seconds,KNN_prediction_seconds,KNN_seconds_per_VAL_image
+all_features_mrmr,20,15,cosine,uniform,0.82337,0.820745,51.837709,0.147876,0.000200919
+all_features_mrmr,50,15,cosine,uniform,0.891304,0.890815,51.837709,0.038657,5.2523e-05
+all_features_mrmr,100,15,cosine,uniform,0.89538,0.894731,51.837709,0.033956,4.6136e-05
