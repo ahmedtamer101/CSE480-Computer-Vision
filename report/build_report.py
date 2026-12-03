@@ -422,7 +422,7 @@ def build(e):
     c.setAuthor("CSE480 Milestone 1 project team")
     c.setSubject("Oxford-IIIT Pet classification and reproducibility")
     contributors=obj(HERE/"contributors.json")
-    assert len(contributors)==5
+    assert len(contributors)==3
     cover(c,contributors); c.showPage()
     manuscript=(HERE/"manuscript.md").read_text(encoding="utf-8")
     sections=re.split(r"^@page (.+)$",manuscript,flags=re.MULTILINE)
@@ -453,8 +453,8 @@ def build(e):
                 flow.append(Paragraph(inline(part[4:]),style("eq",fontName="Sans",fontSize=9.75,leading=14,
                                       leftIndent=14,spaceAfter=9,textColor=TEAL)))
             elif part=="@contributions":
-                for slot,person in enumerate(contributors,1):
-                    entry=f'**Member {slot} — {person["name_and_id"]}.** {person["contribution"]}'
+                for person in contributors:
+                    entry=f'**{person["name_and_id"]}.** {person["contribution"]}'
                     flow.append(Paragraph(inline(entry),style("contribution")))
             else:
                 flow.append(Paragraph(inline(part.replace("\n"," ")),style("body")))

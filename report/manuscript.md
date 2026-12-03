@@ -298,9 +298,13 @@ For this fixed benchmark, frozen ViT-B/16 with cosine KNN at K=9 gives the stron
 
 @page 12. Individual contributions
 
-Add each member's verified responsibilities, artifacts or commit references, and review or demonstration work before submission.
+The team proposes the following individual attributions for confirmation by all members.
 
 @contributions
+
+## Shared responsibilities
+
+The team shares responsibility for dataset preparation and split verification, end-to-end system integration, testing and debugging, experimental review and result validation, and technical documentation and final report preparation.
 
 @page References
 

@@ -23,6 +23,6 @@ Deadline Thursday, December 3, 2026. The [comprehensive Stage A record](mileston
 
 ## Packaging after experimental work
 
-- [ ] Locate the actual team Git checkout and verify its branch, cleanliness, tracked cached artifacts and final `m1-final` tag. This copy has no `.git`. Confirm artifact access from a clean clone. No tag or push is authorized as part of Stage A.
-- [ ] Confirm the five team members, factual contributions and oral demonstration readiness.
-- [ ] Write the required Milestone 1 report under `report/` when the experimental stage and publication scope are complete. Include the summary, data and splits, methods and dictionary schema, frozen ViT architecture, protocol, results with interpretations, discussion, and individual contributions.
+- [x] Build the [Milestone 1 report](../report/CSE480_Milestone1_Final_Report.pdf) with the three members' names and IDs, proposed individual attributions, and shared responsibilities.
+- [ ] Have all three team members confirm the proposed attributions and rehearse the oral demonstration.
+- [ ] For each submission update, verify that the remote `main` commit matches the commit resolved by `m1-final` and confirm tracked artifact access from a clean checkout with Git LFS.

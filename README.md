@@ -91,5 +91,9 @@ For a fresh reproduction copy, point `$images` at the official `images.tar.gz` a
 .\.venv\Scripts\python.exe -B scripts/measure_milestone1_train_cost.py --annotations $annotations --images $images
 ```
 
-This folder is a project copy without Git metadata. Before tagging, open the team checkout and use `git rev-parse --show-toplevel`, `git status --short --branch` and `git tag --list m1-final` to verify the repository and its state.
+## Milestone 1 submission
+
+The [final report](report/CSE480_Milestone1_Final_Report.pdf) includes the team roster, proposed individual attributions for team confirmation, and shared responsibilities. See the [report build instructions](report/README.md) and [submission checklist](docs/milestone1_submission_checklist.md).
+
+The submission uses the annotated `m1-final` tag. Compare the remote `main` commit with the commit resolved by the tag using `git ls-remote origin refs/heads/main 'refs/tags/m1-final^{}'`. A fresh checkout requires Git LFS for the tracked scientific artifacts.
 

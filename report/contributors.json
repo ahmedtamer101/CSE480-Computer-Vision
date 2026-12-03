@@ -1,7 +1,14 @@
 [
-  {"name_and_id": "[Member 1 name and student ID]", "contribution": "[Verified individual contributions.]"},
-  {"name_and_id": "[Member 2 name and student ID]", "contribution": "[Verified individual contributions.]"},
-  {"name_and_id": "[Member 3 name and student ID]", "contribution": "[Verified individual contributions.]"},
-  {"name_and_id": "[Member 4 name and student ID]", "contribution": "[Verified individual contributions.]"},
-  {"name_and_id": "[Member 5 name and student ID]", "contribution": "[Verified individual contributions.]"}
+  {
+    "name_and_id": "Islam Amir Mahmoud - 23P0348",
+    "contribution": "Image preprocessing techniques and preprocessing ablation experiments. Color feature extraction using RGB/HSV statistics and histograms, Local Binary Patterns (LBP) feature extraction, and Gray-Level Co-occurrence Matrix (GLCM) texture features."
+  },
+  {
+    "name_and_id": "Ahmed Tamer Abdelmomum - 23P0345",
+    "contribution": "Standard and pooled Histogram of Oriented Gradients (HOG) features. SIFT feature extraction and Bag-of-Visual-Words (BoVW) representation. Integration of ImageNet-pretrained frozen Vision Transformer (ViT) feature extraction, integration of the feature extraction pipeline, and feature matrix organization."
+  },
+  {
+    "name_and_id": "Mohamed Haitham Salah - 22P0156",
+    "contribution": "Minimum Redundancy Maximum Relevance (mRMR) feature selection and from-scratch NumPy implementation of 1-NN and KNN classifiers. Hyperparameter tuning, validation-based model selection, and performance evaluation using confusion matrices, accuracy, and macro-F1."
+  }
 ]

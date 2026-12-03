@@ -1,6 +1,6 @@
 # CSE480 Milestone 1 report source
 
-Edit **manuscript.md** for the report text and **contributors.json** for all five cover entries and contributions. The five names and contributions are the intended placeholders. **build_report.py** sets page layout, reads the verified project results, creates the PDF, and writes the figures under **figures/**. Each manuscript page begins with an @page directive, so the executive summary always occupies one page.
+Edit **manuscript.md** for the report text and shared responsibilities. **contributors.json** supplies the three members' names and student IDs for the cover and the proposed individual attributions for team confirmation. **build_report.py** sets page layout, reads the verified project results, creates the PDF, and writes the figures under **figures/**. Each manuscript page begins with an @page directive, so the executive summary always occupies one page.
 
 Run from the project root with Python 3.14.7:
 
