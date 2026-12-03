@@ -35,7 +35,7 @@ $py = '.\.venv\Scripts\python.exe'
 
 You can install the same pinned files with `uv pip install --python $py -r requirements-team-windows.txt` if you use uv.
 
-The package verifier authenticates the listed files and checks 27 canonical matrices, ordered labels, dictionaries, composite blocks and the SIFT digest. The demo command runs the seven code cells of Notebook 10 against saved artifacts. For an interactive session, open `notebooks/CSE480_10_Milestone1_Cached_Demo.ipynb` in a Jupyter-compatible editor, select a kernel with NumPy and run the cells in order. For a source checkout without the package manifest, omit `--manifest`. Historical notebooks may need Torch and TorchVision and project-specific Colab directories.
+The package verifier authenticates the listed files and checks 27 canonical matrices, ordered labels, dictionaries, composite blocks and the SIFT digest. The demo command runs Notebook 10, which loads the corrected preprocessing table and recomputes the VAL KNN grid from cached TRAIN and VAL features. For an interactive session, open `notebooks/CSE480_10_Milestone1_Cached_Demo.ipynb` and run all cells with Python 3.11+, NumPy, and threadpoolctl. For a source checkout without the package manifest, omit `--manifest`. Historical notebooks may need Torch and TorchVision and project-specific Colab directories.
 
 ## Obtain the Oxford data
 
