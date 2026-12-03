@@ -16,7 +16,7 @@ From the repository root, use the project's Python environment. The review was v
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```
 
-Open the [cached demonstration notebook](notebooks/CSE480_10_Milestone1_Cached_Demo.ipynb) with Python 3.11+, NumPy, and threadpoolctl. It displays the corrected Table 1.1 from saved report evidence and recomputes all 72 VAL accuracy and macro-F1 pairs in Table 1.3a using cached TRAIN and VAL vectors. For Colab, select a CPU runtime and set the working directory to a project copy with the Git LFS caches downloaded. Historical extraction notebooks 01–09 may require Colab/Drive, Torch and TorchVision.
+Open the [cached demonstration notebook](notebooks/CSE480_10_Milestone1_Cached_Demo.ipynb) with Python 3.11+, NumPy, and threadpoolctl. It covers all five result tables. Table 1.3a recomputes all 72 VAL accuracy and macro-F1 pairs using cached TRAIN and VAL vectors. The other tables display saved report evidence, including supplementary TEST scores, confusion-matrix paths, and scoped timing and memory measurements. For Colab, select a CPU runtime and set the working directory to a project copy with the Git LFS caches downloaded. Historical extraction notebooks 01–09 may require Colab/Drive, Torch and TorchVision.
 
 To regenerate the review CSV and figures from the saved inputs, run:
 
