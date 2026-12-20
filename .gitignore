@@ -43,6 +43,7 @@ datasets/
 !results/milestone2/CSE480_M2_Phase3_Colab_Evidence.zip
 !results/milestone2/CSE480_M2_Phase3_Models_Source_v2.zip
 !results/milestone2/CSE480_M2_Phase4_Classification_Source_v2.zip
+!results/milestone2/CSE480_M2_Phase5_Search_Source_v2.zip
 
 # Milestone 2: local scratch output
 results/milestone2/phase2-notebook-smoke-*/
