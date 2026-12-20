@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "phase": "1D",
+  "phase1b2_run_id": "phase1b2-20261211T160025Z-c2aa9322e19f",
+  "phase1c_run_id": "phase1c-20261211T164813Z-4ec6fde7588b",
+  "phase1c_completion_sha256": "3357c62bb994c4a0cfcad59e4dd813191b139c99a72ef6f345f8f15323cfb5a6",
+  "phase1c_zip_sha256": "751d976bc23147cec0996e6f3908e4b2b28407659743f7675e6955ae7e469dbc",
+  "phase1c_zip_size": 1079758,
+  "phase1c_source_sha256": "a54b3a7f833d9ac92acd58e7bcf015cb1efed9adde34be1d6cf60cf9391d5b6b",
+  "preprocessing_sha256": "0d5653e6198947ade979adba9c1a46c08fe52c13bf8637a3535a066ef0dce2f1",
+  "phase1c_test_count": 94,
+  "regression_test_count": 123,
+  "batch_size": 16,
+  "batches_per_split": 2,
+  "seed": 42
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "dataset": "Oxford-IIIT Pet",
+  "split_seed": 42,
+  "historical_test_exposure": "The Milestone 1 supplementary TEST run followed an earlier observed TEST benchmark. Phase 1B accesses TEST only for official annotation verification and structural integrity.",
+  "archives": {
+    "images.tar.gz": {
+      "size": 791918971,
+      "sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+      "root": "images"
+    },
+    "annotations.tar.gz": {
+      "size": 19173078,
+      "sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+      "root": "annotations"
+    }
+  },
+  "official_rows": {"trainval": 3680, "test": 3669},
+  "split_sizes": {"train": 2944, "val": 736, "test": 3669},
+  "split_dtype": "int64",
+  "split_sha256": {
+    "train": "d76e09cfaa5043fc418ffa199790d486f8ab3fa5cfd31c0fa6d0fc7aae647f99",
+    "val": "b8cece2fc4fdfa5d31b5cd72460f47f17af36894a59fe8c87d804a118fea6bea",
+    "test": "f745792ffd2896bb588345d6261ff62f0a7c7ac2721533ba61d691e59d5a162a"
+  },
+  "manifest_sha256": {
+    "train": "e849f2bc5801e7059d1de04abb16be81fa7a5f78d0a92c2a33c9e74d9c1b7120",
+    "val": "b8d0654daf1ae8f08c567da6d531f00bb38a7213270d84e8abf5a934f1486123",
+    "test": "1ed2edba3497386265627f9b44f0df6f4eee3191749ff519221ad527c22cf482"
+  },
+  "validation_lock_sha256": "3e504421dedeb1a4571f105ac2f1620d737ff9985391525df9656fd82f687689",
+  "feature_manifest_sha256": "062e3ce70ccbf7febeaf060a830baaba63a6bb5e5a58e595c868a346754dfd71",
+  "class_names": [
+    "Abyssinian", "American Bulldog", "American Pit Bull Terrier", "Basset Hound",
+    "Beagle", "Bengal", "Birman", "Bombay", "Boxer", "British Shorthair",
+    "Chihuahua", "Egyptian Mau", "English Cocker Spaniel", "English Setter",
+    "German Shorthaired", "Great Pyrenees", "Havanese", "Japanese Chin", "Keeshond",
+    "Leonberger", "Maine Coon", "Miniature Pinscher", "Newfoundland", "Persian",
+    "Pomeranian", "Pug", "Ragdoll", "Russian Blue", "Saint Bernard", "Samoyed",
+    "Scottish Terrier", "Shiba Inu", "Siamese", "Sphynx", "Staffordshire Bull Terrier",
+    "Wheaten Terrier", "Yorkshire Terrier"
+  ],
+  "trimap_policy": {
+    "raw_labels": {"1": "pet", "2": "background", "3": "border or unclassified boundary"},
+    "future_semantic_targets": {"1": 0, "2": 1, "3": 2},
+    "future_instance_foreground": [1]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "architectures": {
+    "resnet50": "ResNet50_Weights.IMAGENET1K_V2",
+    "vit_b_16": "ViT_B_16_Weights.IMAGENET1K_V1",
+    "efficientnet_b0": "EfficientNet_B0_Weights.IMAGENET1K_V1"
+  },
+  "transfer": {
+    "policy": "partial",
+    "head_dropout": 0.2,
+    "head_seed": 42
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schema": 1,
+  "policy_id": "cse480-oxford-iiit-pet-phase1b-resolution",
+  "policy_version": "2.0.0",
+  "source_audit": {
+    "run_id": "phase1b-20261211T151605Z-43a2af7b00b0",
+    "bundle_sha256": "8a976a17019bc79a55e9dd12328ac16ddfc271145599cb28b28e19858923da8a",
+    "audit_status": "COMPLETE",
+    "dataset_readiness": "BLOCKED",
+    "audited_records": 7349,
+    "clean_records": 7331,
+    "dataset_anomaly_count": 0,
+    "anomaly_count": 18
+  },
+  "dataset_identity": {
+    "phase1b_config_sha256": "5019c4d88e02089aab97d17f8c55de7617ea60b3285108baaf999908310bab63",
+    "archives": {
+      "images.tar.gz": {
+        "size": 791918971,
+        "sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+        "root": "images"
+      },
+      "annotations.tar.gz": {
+        "size": 19173078,
+        "sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+        "root": "annotations"
+      }
+    },
+    "split_sha256": {
+      "train": "d76e09cfaa5043fc418ffa199790d486f8ab3fa5cfd31c0fa6d0fc7aae647f99",
+      "val": "b8cece2fc4fdfa5d31b5cd72460f47f17af36894a59fe8c87d804a118fea6bea",
+      "test": "f745792ffd2896bb588345d6261ff62f0a7c7ac2721533ba61d691e59d5a162a"
+    },
+    "manifest_sha256": {
+      "train": "e849f2bc5801e7059d1de04abb16be81fa7a5f78d0a92c2a33c9e74d9c1b7120",
+      "val": "b8d0654daf1ae8f08c567da6d531f00bb38a7213270d84e8abf5a934f1486123",
+      "test": "1ed2edba3497386265627f9b44f0df6f4eee3191749ff519221ad527c22cf482"
+    },
+    "validation_lock_sha256": "3e504421dedeb1a4571f105ac2f1620d737ff9985391525df9656fd82f687689",
+    "feature_manifest_sha256": "062e3ce70ccbf7febeaf060a830baaba63a6bb5e5a58e595c868a346754dfd71"
+  },
+  "rules": {
+    "unexpected_image_format": {
+      "severity": "warning",
+      "reason_code": "verified_png_in_jpg",
+      "classification_eligible": true,
+      "semantic_supervision_available": true,
+      "instance_supervision_available": true,
+      "requirement": "Exact reviewed row and PNG native mode, strict Pillow RGB conversion, paired native uint8 trimap with values 1, 2 and 3, matching dimensions and verified archive bytes."
+    },
+    "empty_pet_foreground": {
+      "severity": "unavailable_supervision",
+      "reason_code": "native_all_background_trimap",
+      "classification_eligible": true,
+      "semantic_supervision_available": false,
+      "instance_supervision_available": false,
+      "requirement": "Exact reviewed row and native uint8 trimap with raw value 2 at every pixel, no pet or border pixels, a valid paired image and verified archive bytes.",
+      "proposed_usage": "Exclude before predictions and from loss and metrics for both segmentation tasks. The row supplies no negative detection target."
+    },
+    "unresolved": {
+      "severity": "fatal",
+      "reason_code": "unresolved_integrity_anomaly",
+      "requirement": "A new anomaly, a changed historical observation or an unsuccessful verification requires review."
+    }
+  },
+  "known_anomalies": [
+    {
+      "split": "train",
+      "matrix_row": 208,
+      "image_id": "Egyptian_Mau_165",
+      "class_id": 11,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 553,
+      "image_id": "saint_bernard_108",
+      "class_id": 28,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1412,
+      "image_id": "leonberger_18",
+      "class_id": 19,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1420,
+      "image_id": "Egyptian_Mau_162",
+      "class_id": 11,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1427,
+      "image_id": "Egyptian_Mau_196",
+      "class_id": 11,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1518,
+      "image_id": "saint_bernard_15",
+      "class_id": 28,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1531,
+      "image_id": "miniature_pinscher_14",
+      "class_id": 21,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 1842,
+      "image_id": "Egyptian_Mau_186",
+      "class_id": 11,
+      "code": "unexpected_image_format",
+      "image_format": "PNG",
+      "image_mode": "RGBA",
+      "mask_raw_labels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "split": "train",
+      "matrix_row": 2042,
+      "image_id": "Egyptian_Mau_14",
+      "class_id": 11,
+      "code": "unexpected_image_format",
+      "image_format": "PNG",
+      "image_mode": "RGBA",
+      "mask_raw_labels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "split": "val",
+      "matrix_row": 319,
+      "image_id": "Egyptian_Mau_156",
+      "class_id": 11,
+      "code": "unexpected_image_format",
+      "image_format": "PNG",
+      "image_mode": "RGB",
+      "mask_raw_labels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 55,
+      "image_id": "Abyssinian_5",
+      "class_id": 0,
+      "code": "unexpected_image_format",
+      "image_format": "PNG",
+      "image_mode": "RGBA",
+      "mask_raw_labels": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 1093,
+      "image_id": "Egyptian_Mau_20",
+      "class_id": 11,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 1690,
+      "image_id": "japanese_chin_199",
+      "class_id": 17,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 1858,
+      "image_id": "keeshond_7",
+      "class_id": 18,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 2292,
+      "image_id": "Persian_259",
+      "class_id": 23,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 2837,
+      "image_id": "saint_bernard_60",
+      "class_id": 28,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 2856,
+      "image_id": "saint_bernard_78",
+      "class_id": 28,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    },
+    {
+      "split": "test",
+      "matrix_row": 3473,
+      "image_id": "wheaten_terrier_195",
+      "class_id": 35,
+      "code": "empty_pet_foreground",
+      "mask_raw_labels": [
+        2
+      ]
+    }
+  ],
+  "expected_counts": {
+    "split_membership": {
+      "train": 2944,
+      "val": 736,
+      "test": 3669,
+      "total": 7349
+    },
+    "classification_eligible": {
+      "train": 2944,
+      "val": 736,
+      "test": 3669,
+      "total": 7349
+    },
+    "semantic_supervision_available": {
+      "train": 2937,
+      "val": 736,
+      "test": 3662,
+      "total": 7335
+    },
+    "instance_supervision_available": {
+      "train": 2937,
+      "val": 736,
+      "test": 3662,
+      "total": 7335
+    }
+  },
+  "approval": {
+    "status": "PENDING",
+    "required_authority": "CSE480 course TA",
+    "provenance": null
+  },
+  "historical_test_exposure": "The Milestone 1 supplementary TEST run followed an earlier observed TEST benchmark. Phase 1B accesses TEST only for official annotation verification and structural integrity."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "trials": [
+    {"id": "resnet50-lr1e-4", "architecture": "resnet50", "learning_rate": 0.0001},
+    {"id": "resnet50-lr3e-4", "architecture": "resnet50", "learning_rate": 0.0003},
+    {"id": "vit-b16-lr1e-4", "architecture": "vit_b_16", "learning_rate": 0.0001},
+    {"id": "vit-b16-lr3e-4", "architecture": "vit_b_16", "learning_rate": 0.0003},
+    {"id": "efficientnet-b0-lr1e-4", "architecture": "efficientnet_b0", "learning_rate": 0.0001},
+    {"id": "efficientnet-b0-lr3e-4", "architecture": "efficientnet_b0", "learning_rate": 0.0003}
+  ]
+}

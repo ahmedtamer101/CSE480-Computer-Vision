@@ -3,3 +3,15 @@
 *.joblib filter=lfs diff=lfs merge=lfs -text
 *.pkl filter=lfs diff=lfs merge=lfs -text
 *.pdf -text -diff
+
+# Keep hash-checked files byte-for-byte
+configs/milestone2/** -text
+src/milestone2/** -text
+tests/milestone2/** -text
+notebooks/milestone2/** -text
+docs/milestone2/** -text
+results/milestone2/** -text
+features/milestone1_comprehensive_v3/*_row_manifest.csv text eol=crlf
+results/milestone1_comprehensive_v3/knn_grid_val.csv text eol=crlf
+features/milestone1_comprehensive_v3/feature_manifest.json text eol=lf
+results/milestone1_comprehensive_v3/validation_lock.json text eol=lf

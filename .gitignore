@@ -33,3 +33,19 @@ tmp/
 data/
 dataset/
 datasets/
+
+# Milestone 2: ZIP files the code and its records need
+!results/milestone2/CSE480_M2_Phase1B2_Colab_Evidence.zip
+!results/milestone2/CSE480_M2_Phase1C_Colab_Evidence.zip
+!results/milestone2/CSE480_M2_Phase1D_Colab_Evidence.zip
+!results/milestone2/CSE480_M2_Phase2_Colab_Evidence.zip
+!results/milestone2/CSE480_M2_Phase2_Training_Source_v1.zip
+!results/milestone2/CSE480_M2_Phase3_Colab_Evidence.zip
+!results/milestone2/CSE480_M2_Phase3_Models_Source_v2.zip
+!results/milestone2/CSE480_M2_Phase4_Classification_Source_v2.zip
+
+# Milestone 2: local scratch output
+results/milestone2/phase2-notebook-smoke-*/
+results/milestone2/pymp-*/
+results/milestone2/tmp*/
+results/milestone2/torchinductor_*/
