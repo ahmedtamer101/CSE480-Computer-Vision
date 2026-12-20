@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "registered": "before any search trial was trained",
+  "plan_sha256": "4cf4c203c416262ea0329595f6e81fa54d0c503322d1ff466a634c23bd9fdca7",
+  "replaces": "The field initial_trials_role of classification_search_v1.json. That file is unchanged, because the plan hash covers it.",
+  "initial_trial": {
+    "trial_index": 0,
+    "trial_id": "vit-b16-lr1e-4",
+    "label": "trial 0 (initial trial, not part of the 20 searched trials)",
+    "completion_sha256": "a3428d5491db62fd70e6416bea130ddc739d3f64f47f6e1c31a577e22f7248a8",
+    "val_accuracy_rounded": 0.955163,
+    "retrained": false,
+    "settings": {
+      "learning_rate": 0.0001,
+      "weight_decay": 0.0001,
+      "effective_batch_size": 16,
+      "dropout": 0.2,
+      "unfrozen_blocks": 1,
+      "label_smoothing": 0.0
+    }
+  },
+  "searched_trials": 20,
+  "total_candidates": 21,
+  "course_trial_limit": 30,
+  "selection_split": "val",
+  "selection_rule": [
+    "highest VAL accuracy",
+    "highest VAL macro-F1",
+    "lowest trial index"
+  ],
+  "tie_note": "Trial 0 has the lowest index, so it wins exact ties. This is the conservative choice: the original setting is replaced only if a search trial is strictly better on VAL."
+}

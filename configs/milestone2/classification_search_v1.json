@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "model": "vit-b16",
+  "architecture": "vit_b_16",
+  "pretrained_weights": "ViT_B_16_Weights.IMAGENET1K_V1",
+  "sampler_seed": 42,
+  "trial_count": 20,
+  "course_trial_limit": 30,
+  "selection_rule": ["highest VAL accuracy", "highest VAL macro-F1", "lowest trial index"],
+  "selection_split": "val",
+  "initial_trials_role": "reference only, not candidates for the chosen setting",
+  "fixed_protocol": {
+    "loss": "cross_entropy",
+    "optimizer": "adamw",
+    "scheduler": "cosine_annealing",
+    "minimum_learning_rate": 0.0,
+    "max_epochs": 15,
+    "early_stopping_patience": 4,
+    "physical_batch_size": 16,
+    "precision": "fp16",
+    "allow_fp32_fallback": false,
+    "training_seed": 42,
+    "head_seed": 42,
+    "preprocessing_sha256": "0d5653e6198947ade979adba9c1a46c08fe52c13bf8637a3535a066ef0dce2f1"
+  },
+  "amp_grad_scaler": {
+    "init_scale": 1.0,
+    "growth_factor": 2.0,
+    "backoff_factor": 0.5,
+    "growth_interval": 2000
+  },
+  "search_space": {
+    "learning_rate": {
+      "kind": "log_uniform", "low": 0.00005, "high": 0.0005,
+      "reason": "Contains both initial learning rates (1e-4 and 3e-4) with room on each side. Log scale, because learning rates matter by ratio."
+    },
+    "weight_decay": {
+      "kind": "log_uniform", "low": 0.00001, "high": 0.01,
+      "reason": "Contains the initial 1e-4 and reaches the PyTorch AdamW default of 1e-2. Log scale, because useful values span three powers of ten."
+    },
+    "effective_batch_size": {
+      "kind": "choice", "values": [16, 32],
+      "reason": "16 is the initial setting. 32 gives smoother gradients and half as many updates. The physical batch stays 16, so GPU memory does not double. The learning rate is not rescaled."
+    },
+    "dropout": {
+      "kind": "choice", "values": [0.0, 0.1, 0.2, 0.3, 0.5],
+      "reason": "From no head dropout to the classic strong value of 0.5, with the initial 0.2 in the middle."
+    },
+    "unfrozen_blocks": {
+      "kind": "choice", "values": [1, 2, 4],
+      "reason": "1 is the initial setting. More trainable blocks adapt the features more, but they also raise overfitting risk, time and checkpoint size. 4 of the 12 blocks keeps the trial size manageable."
+    },
+    "label_smoothing": {
+      "kind": "choice", "values": [0.0, 0.05, 0.1, 0.2],
+      "reason": "0 is the initial setting and 0.1 is the common default. 0.2 tests whether stronger smoothing helps with similar-looking breeds."
+    }
+  }
+}
