@@ -1,0 +1,1307 @@
+{
+  "actual_test_metrics_computed": 0,
+  "actual_test_tensors_loaded": 0,
+  "amp_skipped_steps": 0,
+  "architecture": "resnet50",
+  "attempted_steps": 2208,
+  "best_checkpoint": {
+    "checkpoint": {
+      "sha256": "ff4f283e0699c107d3750edfd2b764357dd08e227ef0a86d98279b5a0e423a97",
+      "size": 181076916
+    },
+    "history": {
+      "sha256": "9b20533753c4ca0fecf99ee0a94f9320ee28f0aed1c3ea68fa89dce19a6af68b",
+      "size": 1000953
+    },
+    "name": "epoch-000008-d889722def3f",
+    "sha256": "c5dab166e87b732d39340c92a4171939aa530b8ec75b20f0f1bdc13c359afe43"
+  },
+  "best_checkpoint_bytes": 181076916,
+  "best_checkpoint_replay_forward_seconds": 1.336618064004142,
+  "best_checkpoint_replay_prediction_changes": 0,
+  "best_epoch": 8,
+  "epochs_completed": 12,
+  "finalization_runtime": {
+    "cuda": {
+      "available": true,
+      "count": 1,
+      "cudnn": {
+        "available": true,
+        "enabled": true,
+        "status": "PASS",
+        "version": 92900
+      },
+      "devices": [
+        {
+          "compute_capability": [
+            7,
+            5
+          ],
+          "index": 0,
+          "memory": {
+            "allocated_bytes": 0,
+            "allocator_query": {
+              "allocated_bytes": 0,
+              "reserved_bytes": 0,
+              "status": "PASS"
+            },
+            "capacity_query": {
+              "free_bytes": 15527116800,
+              "status": "PASS",
+              "total_bytes": 15637086208
+            },
+            "free_bytes": 15527116800,
+            "reserved_bytes": 0,
+            "status": "PASS",
+            "total_bytes": 15637086208
+          },
+          "name": "Tesla T4",
+          "status": "PASS"
+        }
+      ],
+      "selected_device": "cuda:0",
+      "status": "PASS",
+      "torch_build_type": "CUDA",
+      "torch_cuda_build": "13.0"
+    },
+    "device": "cuda:0",
+    "driver": {
+      "banner_query": {
+        "status": "PASS"
+      },
+      "devices": [
+        {
+          "driver_version": "580.82.07",
+          "free_mib": 14750,
+          "index": 0,
+          "name": "Tesla T4",
+          "total_mib": 15360
+        }
+      ],
+      "driver_reported_cuda_version": "13.0",
+      "status": "PASS"
+    },
+    "fp16": {
+      "device": "cuda:0",
+      "finite_gradient": true,
+      "finite_output": true,
+      "initial_scale": 16.0,
+      "output_dtype": "torch.float16",
+      "scaler_interface": "torch.amp.GradScaler",
+      "status": "PASS",
+      "synthetic_update": true,
+      "unscaled_gradient": true
+    },
+    "fp32": {
+      "autograd": true,
+      "cpu_to_cuda": true,
+      "cuda_to_cpu": true,
+      "device": "cuda:0",
+      "dtype": "torch.float32",
+      "finite": true,
+      "gradient": [
+        [
+          2.0,
+          3.0
+        ],
+        [
+          2.0,
+          3.0
+        ]
+      ],
+      "output": [
+        [
+          2.0,
+          6.0
+        ],
+        [
+          6.0,
+          12.0
+        ]
+      ],
+      "status": "PASS",
+      "synchronized": true
+    }
+  },
+  "identity": {
+    "architecture": {
+      "id": "resnet50:322a5e475d02b55286165268402ce7acf4390c5bfab3e42a3aa9754155c683cb",
+      "module_layout_sha256": "05f6f8d21041ab4cb561d961a4e9c5a02b00fc00800729fe3d2973e2f196b483",
+      "parameter_layout_sha256": "4ec0208bc38cd77f2c7ac5002c9fe9a3a2215a1806a49229b10831473420dbef",
+      "total_parameters": 23583845,
+      "trainable_parameters": 15040549
+    },
+    "configuration": {
+      "allow_fp32_fallback": false,
+      "early_stopping_patience": 4,
+      "effective_batch_size": 16,
+      "learning_rate": 0.0003,
+      "loss": "cross_entropy",
+      "max_epochs": 15,
+      "minimum_learning_rate": 0.0,
+      "num_classes": 37,
+      "optimizer": "adamw",
+      "physical_batch_size": 16,
+      "precision": "fp16",
+      "preprocessing_version": "1.0.0",
+      "scheduler": "cosine_annealing",
+      "schema": 1,
+      "seed": 42,
+      "version": "1.0.0",
+      "weight_decay": 0.0001
+    },
+    "configuration_sha256": "231b62539a7da21a07e4c71b079426f3b256e763f58004fad93455f8d942bac9",
+    "dataset": {
+      "archive_specs": {
+        "annotations.tar.gz": {
+          "root": "annotations",
+          "sha256": "52425fb6de5c424942b7626b428656fcbd798db970a937df61750c0f1d358e91",
+          "size": 19173078
+        },
+        "images.tar.gz": {
+          "root": "images",
+          "sha256": "67195c5e1c01f1ab5f9b6a5d22b8c27a580d896ece458917e61d459337fa318d",
+          "size": 791918971
+        }
+      },
+      "audit_completion_sha256": "f940259957978403c1203307f313d2b7cd38ff2c10f652e1cdb7feaf36b7b3eb",
+      "cache_inventory_sha256": "6de73bdbd7bc9c2f76153141b7b1193436124849ce900380fbc9e0d78760e828",
+      "class_names": [
+        "Abyssinian",
+        "American Bulldog",
+        "American Pit Bull Terrier",
+        "Basset Hound",
+        "Beagle",
+        "Bengal",
+        "Birman",
+        "Bombay",
+        "Boxer",
+        "British Shorthair",
+        "Chihuahua",
+        "Egyptian Mau",
+        "English Cocker Spaniel",
+        "English Setter",
+        "German Shorthaired",
+        "Great Pyrenees",
+        "Havanese",
+        "Japanese Chin",
+        "Keeshond",
+        "Leonberger",
+        "Maine Coon",
+        "Miniature Pinscher",
+        "Newfoundland",
+        "Persian",
+        "Pomeranian",
+        "Pug",
+        "Ragdoll",
+        "Russian Blue",
+        "Saint Bernard",
+        "Samoyed",
+        "Scottish Terrier",
+        "Shiba Inu",
+        "Siamese",
+        "Sphynx",
+        "Staffordshire Bull Terrier",
+        "Wheaten Terrier",
+        "Yorkshire Terrier"
+      ],
+      "dataset_sha256": "777d89ffaf408dda254974ae3c76970ac0f33842ed1b1f2fda4115fd141163f2",
+      "fixed_splits": {
+        "anomalies": [],
+        "image_id_overlap": {
+          "train_test": {
+            "count": 0,
+            "image_ids": []
+          },
+          "train_val": {
+            "count": 0,
+            "image_ids": []
+          },
+          "val_test": {
+            "count": 0,
+            "image_ids": []
+          }
+        },
+        "namespace_checks": {
+          "test": {
+            "covers_test_in_original_order": true
+          },
+          "train_val": {
+            "covers_trainval": true,
+            "missing_trainval_indices": [],
+            "outside_trainval_indices": [],
+            "overlap_indices": []
+          }
+        },
+        "split_sizes": {
+          "test": 3669,
+          "train": 2944,
+          "val": 736
+        },
+        "splits": {
+          "test": {
+            "comparison": {
+              "breed_label_matches": 3669,
+              "compared_rows": 3669,
+              "exact_row_order": true,
+              "exact_rows": true,
+              "image_id_matches": 3669,
+              "manifest_rows": 3669,
+              "official_rows": 3669
+            },
+            "dtype": "int64",
+            "expected_rows": 3669,
+            "manifest_file": {
+              "expected_sha256": "1ed2edba3497386265627f9b44f0df6f4eee3191749ff519221ad527c22cf482",
+              "match": true,
+              "sha256": "1ed2edba3497386265627f9b44f0df6f4eee3191749ff519221ad527c22cf482"
+            },
+            "namespace": "test",
+            "per_breed": [
+              {
+                "breed": "Abyssinian",
+                "class_id": 0,
+                "count": 98
+              },
+              {
+                "breed": "American Bulldog",
+                "class_id": 1,
+                "count": 100
+              },
+              {
+                "breed": "American Pit Bull Terrier",
+                "class_id": 2,
+                "count": 100
+              },
+              {
+                "breed": "Basset Hound",
+                "class_id": 3,
+                "count": 100
+              },
+              {
+                "breed": "Beagle",
+                "class_id": 4,
+                "count": 100
+              },
+              {
+                "breed": "Bengal",
+                "class_id": 5,
+                "count": 100
+              },
+              {
+                "breed": "Birman",
+                "class_id": 6,
+                "count": 100
+              },
+              {
+                "breed": "Bombay",
+                "class_id": 7,
+                "count": 88
+              },
+              {
+                "breed": "Boxer",
+                "class_id": 8,
+                "count": 99
+              },
+              {
+                "breed": "British Shorthair",
+                "class_id": 9,
+                "count": 100
+              },
+              {
+                "breed": "Chihuahua",
+                "class_id": 10,
+                "count": 100
+              },
+              {
+                "breed": "Egyptian Mau",
+                "class_id": 11,
+                "count": 97
+              },
+              {
+                "breed": "English Cocker Spaniel",
+                "class_id": 12,
+                "count": 100
+              },
+              {
+                "breed": "English Setter",
+                "class_id": 13,
+                "count": 100
+              },
+              {
+                "breed": "German Shorthaired",
+                "class_id": 14,
+                "count": 100
+              },
+              {
+                "breed": "Great Pyrenees",
+                "class_id": 15,
+                "count": 100
+              },
+              {
+                "breed": "Havanese",
+                "class_id": 16,
+                "count": 100
+              },
+              {
+                "breed": "Japanese Chin",
+                "class_id": 17,
+                "count": 100
+              },
+              {
+                "breed": "Keeshond",
+                "class_id": 18,
+                "count": 99
+              },
+              {
+                "breed": "Leonberger",
+                "class_id": 19,
+                "count": 100
+              },
+              {
+                "breed": "Maine Coon",
+                "class_id": 20,
+                "count": 100
+              },
+              {
+                "breed": "Miniature Pinscher",
+                "class_id": 21,
+                "count": 100
+              },
+              {
+                "breed": "Newfoundland",
+                "class_id": 22,
+                "count": 100
+              },
+              {
+                "breed": "Persian",
+                "class_id": 23,
+                "count": 100
+              },
+              {
+                "breed": "Pomeranian",
+                "class_id": 24,
+                "count": 100
+              },
+              {
+                "breed": "Pug",
+                "class_id": 25,
+                "count": 100
+              },
+              {
+                "breed": "Ragdoll",
+                "class_id": 26,
+                "count": 100
+              },
+              {
+                "breed": "Russian Blue",
+                "class_id": 27,
+                "count": 100
+              },
+              {
+                "breed": "Saint Bernard",
+                "class_id": 28,
+                "count": 100
+              },
+              {
+                "breed": "Samoyed",
+                "class_id": 29,
+                "count": 100
+              },
+              {
+                "breed": "Scottish Terrier",
+                "class_id": 30,
+                "count": 99
+              },
+              {
+                "breed": "Shiba Inu",
+                "class_id": 31,
+                "count": 100
+              },
+              {
+                "breed": "Siamese",
+                "class_id": 32,
+                "count": 100
+              },
+              {
+                "breed": "Sphynx",
+                "class_id": 33,
+                "count": 100
+              },
+              {
+                "breed": "Staffordshire Bull Terrier",
+                "class_id": 34,
+                "count": 89
+              },
+              {
+                "breed": "Wheaten Terrier",
+                "class_id": 35,
+                "count": 100
+              },
+              {
+                "breed": "Yorkshire Terrier",
+                "class_id": 36,
+                "count": 100
+              }
+            ],
+            "rows": 3669,
+            "shape": [
+              3669
+            ],
+            "split_file": {
+              "expected_sha256": "f745792ffd2896bb588345d6261ff62f0a7c7ac2721533ba61d691e59d5a162a",
+              "match": true,
+              "sha256": "f745792ffd2896bb588345d6261ff62f0a7c7ac2721533ba61d691e59d5a162a"
+            }
+          },
+          "train": {
+            "comparison": {
+              "breed_label_matches": 2944,
+              "compared_rows": 2944,
+              "exact_row_order": true,
+              "exact_rows": true,
+              "image_id_matches": 2944,
+              "manifest_rows": 2944,
+              "official_rows": 2944
+            },
+            "dtype": "int64",
+            "expected_rows": 2944,
+            "manifest_file": {
+              "expected_sha256": "e849f2bc5801e7059d1de04abb16be81fa7a5f78d0a92c2a33c9e74d9c1b7120",
+              "match": true,
+              "sha256": "e849f2bc5801e7059d1de04abb16be81fa7a5f78d0a92c2a33c9e74d9c1b7120"
+            },
+            "namespace": "trainval",
+            "per_breed": [
+              {
+                "breed": "Abyssinian",
+                "class_id": 0,
+                "count": 80
+              },
+              {
+                "breed": "American Bulldog",
+                "class_id": 1,
+                "count": 80
+              },
+              {
+                "breed": "American Pit Bull Terrier",
+                "class_id": 2,
+                "count": 80
+              },
+              {
+                "breed": "Basset Hound",
+                "class_id": 3,
+                "count": 80
+              },
+              {
+                "breed": "Beagle",
+                "class_id": 4,
+                "count": 80
+              },
+              {
+                "breed": "Bengal",
+                "class_id": 5,
+                "count": 80
+              },
+              {
+                "breed": "Birman",
+                "class_id": 6,
+                "count": 80
+              },
+              {
+                "breed": "Bombay",
+                "class_id": 7,
+                "count": 77
+              },
+              {
+                "breed": "Boxer",
+                "class_id": 8,
+                "count": 80
+              },
+              {
+                "breed": "British Shorthair",
+                "class_id": 9,
+                "count": 80
+              },
+              {
+                "breed": "Chihuahua",
+                "class_id": 10,
+                "count": 80
+              },
+              {
+                "breed": "Egyptian Mau",
+                "class_id": 11,
+                "count": 74
+              },
+              {
+                "breed": "English Cocker Spaniel",
+                "class_id": 12,
+                "count": 77
+              },
+              {
+                "breed": "English Setter",
+                "class_id": 13,
+                "count": 80
+              },
+              {
+                "breed": "German Shorthaired",
+                "class_id": 14,
+                "count": 80
+              },
+              {
+                "breed": "Great Pyrenees",
+                "class_id": 15,
+                "count": 80
+              },
+              {
+                "breed": "Havanese",
+                "class_id": 16,
+                "count": 80
+              },
+              {
+                "breed": "Japanese Chin",
+                "class_id": 17,
+                "count": 80
+              },
+              {
+                "breed": "Keeshond",
+                "class_id": 18,
+                "count": 80
+              },
+              {
+                "breed": "Leonberger",
+                "class_id": 19,
+                "count": 80
+              },
+              {
+                "breed": "Maine Coon",
+                "class_id": 20,
+                "count": 80
+              },
+              {
+                "breed": "Miniature Pinscher",
+                "class_id": 21,
+                "count": 80
+              },
+              {
+                "breed": "Newfoundland",
+                "class_id": 22,
+                "count": 77
+              },
+              {
+                "breed": "Persian",
+                "class_id": 23,
+                "count": 80
+              },
+              {
+                "breed": "Pomeranian",
+                "class_id": 24,
+                "count": 80
+              },
+              {
+                "breed": "Pug",
+                "class_id": 25,
+                "count": 80
+              },
+              {
+                "breed": "Ragdoll",
+                "class_id": 26,
+                "count": 80
+              },
+              {
+                "breed": "Russian Blue",
+                "class_id": 27,
+                "count": 80
+              },
+              {
+                "breed": "Saint Bernard",
+                "class_id": 28,
+                "count": 80
+              },
+              {
+                "breed": "Samoyed",
+                "class_id": 29,
+                "count": 80
+              },
+              {
+                "breed": "Scottish Terrier",
+                "class_id": 30,
+                "count": 80
+              },
+              {
+                "breed": "Shiba Inu",
+                "class_id": 31,
+                "count": 80
+              },
+              {
+                "breed": "Siamese",
+                "class_id": 32,
+                "count": 79
+              },
+              {
+                "breed": "Sphynx",
+                "class_id": 33,
+                "count": 80
+              },
+              {
+                "breed": "Staffordshire Bull Terrier",
+                "class_id": 34,
+                "count": 80
+              },
+              {
+                "breed": "Wheaten Terrier",
+                "class_id": 35,
+                "count": 80
+              },
+              {
+                "breed": "Yorkshire Terrier",
+                "class_id": 36,
+                "count": 80
+              }
+            ],
+            "rows": 2944,
+            "shape": [
+              2944
+            ],
+            "split_file": {
+              "expected_sha256": "d76e09cfaa5043fc418ffa199790d486f8ab3fa5cfd31c0fa6d0fc7aae647f99",
+              "match": true,
+              "sha256": "d76e09cfaa5043fc418ffa199790d486f8ab3fa5cfd31c0fa6d0fc7aae647f99"
+            }
+          },
+          "val": {
+            "comparison": {
+              "breed_label_matches": 736,
+              "compared_rows": 736,
+              "exact_row_order": true,
+              "exact_rows": true,
+              "image_id_matches": 736,
+              "manifest_rows": 736,
+              "official_rows": 736
+            },
+            "dtype": "int64",
+            "expected_rows": 736,
+            "manifest_file": {
+              "expected_sha256": "b8d0654daf1ae8f08c567da6d531f00bb38a7213270d84e8abf5a934f1486123",
+              "match": true,
+              "sha256": "b8d0654daf1ae8f08c567da6d531f00bb38a7213270d84e8abf5a934f1486123"
+            },
+            "namespace": "trainval",
+            "per_breed": [
+              {
+                "breed": "Abyssinian",
+                "class_id": 0,
+                "count": 20
+              },
+              {
+                "breed": "American Bulldog",
+                "class_id": 1,
+                "count": 20
+              },
+              {
+                "breed": "American Pit Bull Terrier",
+                "class_id": 2,
+                "count": 20
+              },
+              {
+                "breed": "Basset Hound",
+                "class_id": 3,
+                "count": 20
+              },
+              {
+                "breed": "Beagle",
+                "class_id": 4,
+                "count": 20
+              },
+              {
+                "breed": "Bengal",
+                "class_id": 5,
+                "count": 20
+              },
+              {
+                "breed": "Birman",
+                "class_id": 6,
+                "count": 20
+              },
+              {
+                "breed": "Bombay",
+                "class_id": 7,
+                "count": 19
+              },
+              {
+                "breed": "Boxer",
+                "class_id": 8,
+                "count": 20
+              },
+              {
+                "breed": "British Shorthair",
+                "class_id": 9,
+                "count": 20
+              },
+              {
+                "breed": "Chihuahua",
+                "class_id": 10,
+                "count": 20
+              },
+              {
+                "breed": "Egyptian Mau",
+                "class_id": 11,
+                "count": 19
+              },
+              {
+                "breed": "English Cocker Spaniel",
+                "class_id": 12,
+                "count": 19
+              },
+              {
+                "breed": "English Setter",
+                "class_id": 13,
+                "count": 20
+              },
+              {
+                "breed": "German Shorthaired",
+                "class_id": 14,
+                "count": 20
+              },
+              {
+                "breed": "Great Pyrenees",
+                "class_id": 15,
+                "count": 20
+              },
+              {
+                "breed": "Havanese",
+                "class_id": 16,
+                "count": 20
+              },
+              {
+                "breed": "Japanese Chin",
+                "class_id": 17,
+                "count": 20
+              },
+              {
+                "breed": "Keeshond",
+                "class_id": 18,
+                "count": 20
+              },
+              {
+                "breed": "Leonberger",
+                "class_id": 19,
+                "count": 20
+              },
+              {
+                "breed": "Maine Coon",
+                "class_id": 20,
+                "count": 20
+              },
+              {
+                "breed": "Miniature Pinscher",
+                "class_id": 21,
+                "count": 20
+              },
+              {
+                "breed": "Newfoundland",
+                "class_id": 22,
+                "count": 19
+              },
+              {
+                "breed": "Persian",
+                "class_id": 23,
+                "count": 20
+              },
+              {
+                "breed": "Pomeranian",
+                "class_id": 24,
+                "count": 20
+              },
+              {
+                "breed": "Pug",
+                "class_id": 25,
+                "count": 20
+              },
+              {
+                "breed": "Ragdoll",
+                "class_id": 26,
+                "count": 20
+              },
+              {
+                "breed": "Russian Blue",
+                "class_id": 27,
+                "count": 20
+              },
+              {
+                "breed": "Saint Bernard",
+                "class_id": 28,
+                "count": 20
+              },
+              {
+                "breed": "Samoyed",
+                "class_id": 29,
+                "count": 20
+              },
+              {
+                "breed": "Scottish Terrier",
+                "class_id": 30,
+                "count": 20
+              },
+              {
+                "breed": "Shiba Inu",
+                "class_id": 31,
+                "count": 20
+              },
+              {
+                "breed": "Siamese",
+                "class_id": 32,
+                "count": 20
+              },
+              {
+                "breed": "Sphynx",
+                "class_id": 33,
+                "count": 20
+              },
+              {
+                "breed": "Staffordshire Bull Terrier",
+                "class_id": 34,
+                "count": 20
+              },
+              {
+                "breed": "Wheaten Terrier",
+                "class_id": 35,
+                "count": 20
+              },
+              {
+                "breed": "Yorkshire Terrier",
+                "class_id": 36,
+                "count": 20
+              }
+            ],
+            "rows": 736,
+            "shape": [
+              736
+            ],
+            "split_file": {
+              "expected_sha256": "b8cece2fc4fdfa5d31b5cd72460f47f17af36894a59fe8c87d804a118fea6bea",
+              "match": true,
+              "sha256": "b8cece2fc4fdfa5d31b5cd72460f47f17af36894a59fe8c87d804a118fea6bea"
+            }
+          }
+        },
+        "status": "PASS"
+      },
+      "historical_seed": 42,
+      "historical_test_exposure": "The Milestone 1 supplementary TEST run followed an earlier observed TEST benchmark. Phase 1B accesses TEST only for official annotation verification and structural integrity.",
+      "kind": "oxford-iiit-pet"
+    },
+    "device": "cuda:0",
+    "environment": {
+      "capability": [
+        7,
+        5
+      ],
+      "cpu_threads": 1,
+      "cuda_build": "13.0",
+      "cuda_devices": 1,
+      "cudnn": 92900,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "deterministic_algorithms": false,
+      "device": "cuda:0",
+      "float32_matmul_precision": "highest",
+      "gpu": "Tesla T4",
+      "interop_threads": 1,
+      "numpy": "2.4.6",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "torch": "2.14.1+cu130"
+    },
+    "experiment_id": "resnet50-lr3e-4",
+    "experiment_protocol": {
+      "amp": {
+        "backoff_factor": 0.5,
+        "growth_factor": 2.0,
+        "growth_interval": 2000,
+        "init_scale": 1.0
+      },
+      "architecture_evidence_sha256": "4bf82ea03cab2ca9412e571b13c6902e21d8a0f17d93062b8e685c385cef86c8",
+      "checkpoint_format": {
+        "checked_batchnorm_buffers": [
+          "backbone.bn1.running_mean",
+          "backbone.bn1.running_var",
+          "backbone.bn1.num_batches_tracked",
+          "backbone.layer1.0.bn1.running_mean",
+          "backbone.layer1.0.bn1.running_var",
+          "backbone.layer1.0.bn1.num_batches_tracked",
+          "backbone.layer1.0.bn2.running_mean",
+          "backbone.layer1.0.bn2.running_var",
+          "backbone.layer1.0.bn2.num_batches_tracked",
+          "backbone.layer1.0.bn3.running_mean",
+          "backbone.layer1.0.bn3.running_var",
+          "backbone.layer1.0.bn3.num_batches_tracked",
+          "backbone.layer1.0.downsample.1.running_mean",
+          "backbone.layer1.0.downsample.1.running_var",
+          "backbone.layer1.0.downsample.1.num_batches_tracked",
+          "backbone.layer1.1.bn1.running_mean",
+          "backbone.layer1.1.bn1.running_var",
+          "backbone.layer1.1.bn1.num_batches_tracked",
+          "backbone.layer1.1.bn2.running_mean",
+          "backbone.layer1.1.bn2.running_var",
+          "backbone.layer1.1.bn2.num_batches_tracked",
+          "backbone.layer1.1.bn3.running_mean",
+          "backbone.layer1.1.bn3.running_var",
+          "backbone.layer1.1.bn3.num_batches_tracked",
+          "backbone.layer1.2.bn1.running_mean",
+          "backbone.layer1.2.bn1.running_var",
+          "backbone.layer1.2.bn1.num_batches_tracked",
+          "backbone.layer1.2.bn2.running_mean",
+          "backbone.layer1.2.bn2.running_var",
+          "backbone.layer1.2.bn2.num_batches_tracked",
+          "backbone.layer1.2.bn3.running_mean",
+          "backbone.layer1.2.bn3.running_var",
+          "backbone.layer1.2.bn3.num_batches_tracked",
+          "backbone.layer2.0.bn1.running_mean",
+          "backbone.layer2.0.bn1.running_var",
+          "backbone.layer2.0.bn1.num_batches_tracked",
+          "backbone.layer2.0.bn2.running_mean",
+          "backbone.layer2.0.bn2.running_var",
+          "backbone.layer2.0.bn2.num_batches_tracked",
+          "backbone.layer2.0.bn3.running_mean",
+          "backbone.layer2.0.bn3.running_var",
+          "backbone.layer2.0.bn3.num_batches_tracked",
+          "backbone.layer2.0.downsample.1.running_mean",
+          "backbone.layer2.0.downsample.1.running_var",
+          "backbone.layer2.0.downsample.1.num_batches_tracked",
+          "backbone.layer2.1.bn1.running_mean",
+          "backbone.layer2.1.bn1.running_var",
+          "backbone.layer2.1.bn1.num_batches_tracked",
+          "backbone.layer2.1.bn2.running_mean",
+          "backbone.layer2.1.bn2.running_var",
+          "backbone.layer2.1.bn2.num_batches_tracked",
+          "backbone.layer2.1.bn3.running_mean",
+          "backbone.layer2.1.bn3.running_var",
+          "backbone.layer2.1.bn3.num_batches_tracked",
+          "backbone.layer2.2.bn1.running_mean",
+          "backbone.layer2.2.bn1.running_var",
+          "backbone.layer2.2.bn1.num_batches_tracked",
+          "backbone.layer2.2.bn2.running_mean",
+          "backbone.layer2.2.bn2.running_var",
+          "backbone.layer2.2.bn2.num_batches_tracked",
+          "backbone.layer2.2.bn3.running_mean",
+          "backbone.layer2.2.bn3.running_var",
+          "backbone.layer2.2.bn3.num_batches_tracked",
+          "backbone.layer2.3.bn1.running_mean",
+          "backbone.layer2.3.bn1.running_var",
+          "backbone.layer2.3.bn1.num_batches_tracked",
+          "backbone.layer2.3.bn2.running_mean",
+          "backbone.layer2.3.bn2.running_var",
+          "backbone.layer2.3.bn2.num_batches_tracked",
+          "backbone.layer2.3.bn3.running_mean",
+          "backbone.layer2.3.bn3.running_var",
+          "backbone.layer2.3.bn3.num_batches_tracked",
+          "backbone.layer3.0.bn1.running_mean",
+          "backbone.layer3.0.bn1.running_var",
+          "backbone.layer3.0.bn1.num_batches_tracked",
+          "backbone.layer3.0.bn2.running_mean",
+          "backbone.layer3.0.bn2.running_var",
+          "backbone.layer3.0.bn2.num_batches_tracked",
+          "backbone.layer3.0.bn3.running_mean",
+          "backbone.layer3.0.bn3.running_var",
+          "backbone.layer3.0.bn3.num_batches_tracked",
+          "backbone.layer3.0.downsample.1.running_mean",
+          "backbone.layer3.0.downsample.1.running_var",
+          "backbone.layer3.0.downsample.1.num_batches_tracked",
+          "backbone.layer3.1.bn1.running_mean",
+          "backbone.layer3.1.bn1.running_var",
+          "backbone.layer3.1.bn1.num_batches_tracked",
+          "backbone.layer3.1.bn2.running_mean",
+          "backbone.layer3.1.bn2.running_var",
+          "backbone.layer3.1.bn2.num_batches_tracked",
+          "backbone.layer3.1.bn3.running_mean",
+          "backbone.layer3.1.bn3.running_var",
+          "backbone.layer3.1.bn3.num_batches_tracked",
+          "backbone.layer3.2.bn1.running_mean",
+          "backbone.layer3.2.bn1.running_var",
+          "backbone.layer3.2.bn1.num_batches_tracked",
+          "backbone.layer3.2.bn2.running_mean",
+          "backbone.layer3.2.bn2.running_var",
+          "backbone.layer3.2.bn2.num_batches_tracked",
+          "backbone.layer3.2.bn3.running_mean",
+          "backbone.layer3.2.bn3.running_var",
+          "backbone.layer3.2.bn3.num_batches_tracked",
+          "backbone.layer3.3.bn1.running_mean",
+          "backbone.layer3.3.bn1.running_var",
+          "backbone.layer3.3.bn1.num_batches_tracked",
+          "backbone.layer3.3.bn2.running_mean",
+          "backbone.layer3.3.bn2.running_var",
+          "backbone.layer3.3.bn2.num_batches_tracked",
+          "backbone.layer3.3.bn3.running_mean",
+          "backbone.layer3.3.bn3.running_var",
+          "backbone.layer3.3.bn3.num_batches_tracked",
+          "backbone.layer3.4.bn1.running_mean",
+          "backbone.layer3.4.bn1.running_var",
+          "backbone.layer3.4.bn1.num_batches_tracked",
+          "backbone.layer3.4.bn2.running_mean",
+          "backbone.layer3.4.bn2.running_var",
+          "backbone.layer3.4.bn2.num_batches_tracked",
+          "backbone.layer3.4.bn3.running_mean",
+          "backbone.layer3.4.bn3.running_var",
+          "backbone.layer3.4.bn3.num_batches_tracked",
+          "backbone.layer3.5.bn1.running_mean",
+          "backbone.layer3.5.bn1.running_var",
+          "backbone.layer3.5.bn1.num_batches_tracked",
+          "backbone.layer3.5.bn2.running_mean",
+          "backbone.layer3.5.bn2.running_var",
+          "backbone.layer3.5.bn2.num_batches_tracked",
+          "backbone.layer3.5.bn3.running_mean",
+          "backbone.layer3.5.bn3.running_var",
+          "backbone.layer3.5.bn3.num_batches_tracked"
+        ],
+        "format": "frozen-parameters-v1",
+        "omitted_parameters": [
+          "backbone.conv1.weight",
+          "backbone.bn1.weight",
+          "backbone.bn1.bias",
+          "backbone.layer1.0.conv1.weight",
+          "backbone.layer1.0.bn1.weight",
+          "backbone.layer1.0.bn1.bias",
+          "backbone.layer1.0.conv2.weight",
+          "backbone.layer1.0.bn2.weight",
+          "backbone.layer1.0.bn2.bias",
+          "backbone.layer1.0.conv3.weight",
+          "backbone.layer1.0.bn3.weight",
+          "backbone.layer1.0.bn3.bias",
+          "backbone.layer1.0.downsample.0.weight",
+          "backbone.layer1.0.downsample.1.weight",
+          "backbone.layer1.0.downsample.1.bias",
+          "backbone.layer1.1.conv1.weight",
+          "backbone.layer1.1.bn1.weight",
+          "backbone.layer1.1.bn1.bias",
+          "backbone.layer1.1.conv2.weight",
+          "backbone.layer1.1.bn2.weight",
+          "backbone.layer1.1.bn2.bias",
+          "backbone.layer1.1.conv3.weight",
+          "backbone.layer1.1.bn3.weight",
+          "backbone.layer1.1.bn3.bias",
+          "backbone.layer1.2.conv1.weight",
+          "backbone.layer1.2.bn1.weight",
+          "backbone.layer1.2.bn1.bias",
+          "backbone.layer1.2.conv2.weight",
+          "backbone.layer1.2.bn2.weight",
+          "backbone.layer1.2.bn2.bias",
+          "backbone.layer1.2.conv3.weight",
+          "backbone.layer1.2.bn3.weight",
+          "backbone.layer1.2.bn3.bias",
+          "backbone.layer2.0.conv1.weight",
+          "backbone.layer2.0.bn1.weight",
+          "backbone.layer2.0.bn1.bias",
+          "backbone.layer2.0.conv2.weight",
+          "backbone.layer2.0.bn2.weight",
+          "backbone.layer2.0.bn2.bias",
+          "backbone.layer2.0.conv3.weight",
+          "backbone.layer2.0.bn3.weight",
+          "backbone.layer2.0.bn3.bias",
+          "backbone.layer2.0.downsample.0.weight",
+          "backbone.layer2.0.downsample.1.weight",
+          "backbone.layer2.0.downsample.1.bias",
+          "backbone.layer2.1.conv1.weight",
+          "backbone.layer2.1.bn1.weight",
+          "backbone.layer2.1.bn1.bias",
+          "backbone.layer2.1.conv2.weight",
+          "backbone.layer2.1.bn2.weight",
+          "backbone.layer2.1.bn2.bias",
+          "backbone.layer2.1.conv3.weight",
+          "backbone.layer2.1.bn3.weight",
+          "backbone.layer2.1.bn3.bias",
+          "backbone.layer2.2.conv1.weight",
+          "backbone.layer2.2.bn1.weight",
+          "backbone.layer2.2.bn1.bias",
+          "backbone.layer2.2.conv2.weight",
+          "backbone.layer2.2.bn2.weight",
+          "backbone.layer2.2.bn2.bias",
+          "backbone.layer2.2.conv3.weight",
+          "backbone.layer2.2.bn3.weight",
+          "backbone.layer2.2.bn3.bias",
+          "backbone.layer2.3.conv1.weight",
+          "backbone.layer2.3.bn1.weight",
+          "backbone.layer2.3.bn1.bias",
+          "backbone.layer2.3.conv2.weight",
+          "backbone.layer2.3.bn2.weight",
+          "backbone.layer2.3.bn2.bias",
+          "backbone.layer2.3.conv3.weight",
+          "backbone.layer2.3.bn3.weight",
+          "backbone.layer2.3.bn3.bias",
+          "backbone.layer3.0.conv1.weight",
+          "backbone.layer3.0.bn1.weight",
+          "backbone.layer3.0.bn1.bias",
+          "backbone.layer3.0.conv2.weight",
+          "backbone.layer3.0.bn2.weight",
+          "backbone.layer3.0.bn2.bias",
+          "backbone.layer3.0.conv3.weight",
+          "backbone.layer3.0.bn3.weight",
+          "backbone.layer3.0.bn3.bias",
+          "backbone.layer3.0.downsample.0.weight",
+          "backbone.layer3.0.downsample.1.weight",
+          "backbone.layer3.0.downsample.1.bias",
+          "backbone.layer3.1.conv1.weight",
+          "backbone.layer3.1.bn1.weight",
+          "backbone.layer3.1.bn1.bias",
+          "backbone.layer3.1.conv2.weight",
+          "backbone.layer3.1.bn2.weight",
+          "backbone.layer3.1.bn2.bias",
+          "backbone.layer3.1.conv3.weight",
+          "backbone.layer3.1.bn3.weight",
+          "backbone.layer3.1.bn3.bias",
+          "backbone.layer3.2.conv1.weight",
+          "backbone.layer3.2.bn1.weight",
+          "backbone.layer3.2.bn1.bias",
+          "backbone.layer3.2.conv2.weight",
+          "backbone.layer3.2.bn2.weight",
+          "backbone.layer3.2.bn2.bias",
+          "backbone.layer3.2.conv3.weight",
+          "backbone.layer3.2.bn3.weight",
+          "backbone.layer3.2.bn3.bias",
+          "backbone.layer3.3.conv1.weight",
+          "backbone.layer3.3.bn1.weight",
+          "backbone.layer3.3.bn1.bias",
+          "backbone.layer3.3.conv2.weight",
+          "backbone.layer3.3.bn2.weight",
+          "backbone.layer3.3.bn2.bias",
+          "backbone.layer3.3.conv3.weight",
+          "backbone.layer3.3.bn3.weight",
+          "backbone.layer3.3.bn3.bias",
+          "backbone.layer3.4.conv1.weight",
+          "backbone.layer3.4.bn1.weight",
+          "backbone.layer3.4.bn1.bias",
+          "backbone.layer3.4.conv2.weight",
+          "backbone.layer3.4.bn2.weight",
+          "backbone.layer3.4.bn2.bias",
+          "backbone.layer3.4.conv3.weight",
+          "backbone.layer3.4.bn3.weight",
+          "backbone.layer3.4.bn3.bias",
+          "backbone.layer3.5.conv1.weight",
+          "backbone.layer3.5.bn1.weight",
+          "backbone.layer3.5.bn1.bias",
+          "backbone.layer3.5.conv2.weight",
+          "backbone.layer3.5.bn2.weight",
+          "backbone.layer3.5.bn2.bias",
+          "backbone.layer3.5.conv3.weight",
+          "backbone.layer3.5.bn3.weight",
+          "backbone.layer3.5.bn3.bias"
+        ],
+        "sha256": "9cc257bbc37e897578adf1aadd125c38035e52c8d832a6800d5ddc1f29b805c0"
+      },
+      "fallback_reason": "",
+      "gpu_total_memory_bytes": 15637086208,
+      "model": {
+        "architecture": "resnet50",
+        "configuration": {
+          "feature_dimension": 2048,
+          "head_dropout": 0.2,
+          "head_seed": 42,
+          "input_size": [
+            3,
+            224,
+            224
+          ],
+          "model_protocol_version": "1.0.0",
+          "num_classes": 37,
+          "policy": "partial"
+        },
+        "head_initialization_seed": 42,
+        "id": "resnet50:322a5e475d02b55286165268402ce7acf4390c5bfab3e42a3aa9754155c683cb",
+        "module_layout_sha256": "05f6f8d21041ab4cb561d961a4e9c5a02b00fc00800729fe3d2973e2f196b483",
+        "official_source_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+        "parameter_layout_sha256": "4ec0208bc38cd77f2c7ac5002c9fe9a3a2215a1806a49229b10831473420dbef",
+        "pretrained_loaded": true,
+        "torchvision": "0.29.1+cu130",
+        "total_parameters": 23583845,
+        "trainable_parameters": 15040549,
+        "weight_enum": "ResNet50_Weights.IMAGENET1K_V2",
+        "weight_file": {
+          "architecture": "resnet50",
+          "enum": "ResNet50_Weights.IMAGENET1K_V2",
+          "resolved_url": "https://download-r2.pytorch.org/models/resnet50-11ad3fa6.pth",
+          "sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+          "size_bytes": 102540417,
+          "url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth"
+        }
+      },
+      "ordered_manifest_sha256": "fca65b05ffca31857942f0a7bfbcd088ac43cf12453ce07d8752118e82ff9b18",
+      "overflow_limit": {
+        "consecutive_epochs": 2,
+        "skipped_fraction_strictly_above": 0.1
+      },
+      "pillow_version": "13.0.0",
+      "profile": "fp16-b16",
+      "trial": {
+        "architecture": "resnet50",
+        "id": "resnet50-lr3e-4",
+        "learning_rate": 0.0003
+      }
+    },
+    "precision": "fp16",
+    "preprocessing_sha256": "0d5653e6198947ade979adba9c1a46c08fe52c13bf8637a3535a066ef0dce2f1",
+    "schema": 1,
+    "source_bundle_sha256": "8e6d30c975fd54f5177bcaa22786a4137e515bcaf02998f1ed1d5231b493bf1f",
+    "splits": {
+      "train": {
+        "ordered_image_sha256": "8e35193463a11a5217160b1d194e5e860a175c6d332f03a70f09b8ca98abfa55",
+        "ordered_rows_sha256": "3192a207e7de3ffb7709648a343abebd4b4ea1b25b44f7247a6b74b08b53b0d8",
+        "samples": 2944
+      },
+      "val": {
+        "ordered_image_sha256": "35bb61440f6e16f97f7855706d8b4d600747b6b88982f9604ccfbc9bcf41afcc",
+        "ordered_rows_sha256": "f7b6a85f5383ad680f559ee22426af559e161f42f28a93f61bba119d645b34b2",
+        "samples": 736
+      }
+    }
+  },
+  "inference_precision": "fp16",
+  "latest_checkpoint": {
+    "checkpoint": {
+      "sha256": "300db54fd0a2b09e92e201ab46e80c5806f7ede738a8ef8a6928c14297585f7b",
+      "size": 181184692
+    },
+    "history": {
+      "sha256": "be21e0ab77f92372dfc0bbb9e5e6eec128092d99f8e73931829eaa47e5a69cb0",
+      "size": 1482428
+    },
+    "name": "epoch-000012-6c190f0ca7df",
+    "sha256": "87112c7b82b8de8cc45a73d6d6209c5d77f4687cad8f05b804d3eab64bb8cf94"
+  },
+  "latest_checkpoint_bytes": 181184692,
+  "learning_rate": 0.0003,
+  "model_tensor_bytes": 94548284,
+  "model_weights_bytes": 94656181,
+  "parameter_counts": {
+    "buffer_bytes": 212904,
+    "frozen": 8543296,
+    "head": 75813,
+    "parameter_bytes": 94335380,
+    "total": 23583845,
+    "trainable": 15040549
+  },
+  "peak_allocated_bytes": 336154112,
+  "peak_reserved_bytes": 459276288,
+  "runtime_attempt_records": {
+    "attempt-3e6f5cf4c4cf48eb82f16608f72403c1.json": {
+      "sha256": "82fa2afbab893cd8dbbb76ee9a75d25bdda8711ca6645386fd9a9910c0c47e0f",
+      "size": 2662
+    }
+  },
+  "schema": 1,
+  "stop_reason": "patience",
+  "successful_steps": 2208,
+  "training_precision": "fp16",
+  "training_seconds": 465.8146860539987,
+  "training_timing_scope": "Committed TRAIN epochs including data iteration, transfer and updates, excluding VAL, checkpoint I/O, setup and discarded work",
+  "trial_id": "resnet50-lr3e-4",
+  "val_accuracy": 0.9497282608695652,
+  "val_macro_f1": 0.9497306329289653,
+  "val_samples": 736,
+  "validation_forward_scope": "Synchronized neural model forwards over preprocessed VAL image tensors, excluding decode, transfer and metrics",
+  "validation_forward_seconds": 1.3333513409979787,
+  "validation_forward_seconds_per_image": 0.00181161866983421,
+  "validation_pipeline_scope": "Best-checkpoint VAL wall time including image reads, integrity checks, decoding, transforms, device transfer, forwards and metrics",
+  "validation_pipeline_seconds": 7.132225839000057,
+  "validation_pipeline_seconds_per_image": 0.009690524237771817
+}

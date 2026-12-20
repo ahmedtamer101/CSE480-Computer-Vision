@@ -1,0 +1,13 @@
+{
+  "files": {
+    "comparison.csv": {
+      "sha256": "471261c890c391921def4192cdeb3e8a82db7610f1aee6032654d177522a6330",
+      "size": 3785
+    },
+    "comparison.json": {
+      "sha256": "cca9064b151efa47cff442a5c7efff68c24c152cfd03cd7ab8aa48deb2657268",
+      "size": 7437
+    }
+  },
+  "schema": 1
+}

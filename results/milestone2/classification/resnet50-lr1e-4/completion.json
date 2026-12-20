@@ -1,0 +1,42 @@
+{
+  "files": {
+    "best_model_state.pt": {
+      "sha256": "d50015303731b281106890935eaaed6fcb390cfbdbc5987a368e438e0492aa4c",
+      "size": 94656181
+    },
+    "confusion_matrix.json": {
+      "sha256": "fcc1aeb3f64d55aa6a904def22e43312eaf88acda8c7a6455976ce4045fc7cfd",
+      "size": 13623
+    },
+    "confusion_matrix.png": {
+      "sha256": "f4569039abd47fa69bfa16d3e785380024ec0c66c3ea1da871b1dcacdffc477f",
+      "size": 254436
+    },
+    "history.json": {
+      "sha256": "ca622a061eaad033a467f1db1f76188927cd823aff5df9f54e0c1089003ea84e",
+      "size": 1482453
+    },
+    "learning_curves.png": {
+      "sha256": "3b10ceac99e65317d6e2ad2c82369cce0bed267d3508e9f491d1b17b647054ac",
+      "size": 142337
+    },
+    "per_class.csv": {
+      "sha256": "2778f8084af5cd2df694f03536562d35b8e33289c2701728caa52e3e58e85fed",
+      "size": 1800
+    },
+    "result.json": {
+      "sha256": "44215fcb4a7c90b8a55385442e0fee7fbb0ba57331970d3692c2e3f40d922f91",
+      "size": 42780
+    },
+    "val_examples.png": {
+      "sha256": "71b6d7a7771325db1ae135807932d0480430d322c3b0272c895a573682c2fed1",
+      "size": 2275915
+    },
+    "val_predictions.csv": {
+      "sha256": "5c20868c781003d7cd3dfa89ae04b7ffa7858ad9031987088786c9632e47681e",
+      "size": 41496
+    }
+  },
+  "schema": 1,
+  "trial_id": "resnet50-lr1e-4"
+}

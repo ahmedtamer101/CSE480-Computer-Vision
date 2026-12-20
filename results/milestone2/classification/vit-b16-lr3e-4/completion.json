@@ -1,0 +1,42 @@
+{
+  "files": {
+    "best_model_state.pt": {
+      "sha256": "fe11c5ea5878e3c64d4f12ea57d49ac4d5ee0421eb54ff3ddd2a4883d5429f83",
+      "size": 343371293
+    },
+    "confusion_matrix.json": {
+      "sha256": "27038c60361d808797febeddeba83fcdfb5fbbe1c472cb400793dc148fcc5644",
+      "size": 13623
+    },
+    "confusion_matrix.png": {
+      "sha256": "af9d57da742b6a21cbdcdfba31fc4559c8f5568293a5accb324296584d45a374",
+      "size": 254410
+    },
+    "history.json": {
+      "sha256": "841f60efb76feb1ebc134cf03a666122327b79766e6d7df5a5f57910dcb4517a",
+      "size": 1720546
+    },
+    "learning_curves.png": {
+      "sha256": "e07a08f97c5dc9690eaf3ee054c69f34b9a54fc5a40d609c05ec620e424df90f",
+      "size": 154426
+    },
+    "per_class.csv": {
+      "sha256": "baf55fea91886a4579f3847b927c4824b4582882aac728e33e46e271732b43f7",
+      "size": 1705
+    },
+    "result.json": {
+      "sha256": "d158ffc82a0239197311175affa79e183cf0b86d5f2dc7b594dd9b9dcc54fc8f",
+      "size": 40263
+    },
+    "val_examples.png": {
+      "sha256": "d210530eb5d10bb1c1e9d0ef404d914ab0cec0b39bdddf84272ccf08550bbcae",
+      "size": 2380971
+    },
+    "val_predictions.csv": {
+      "sha256": "8273e9c9894b8b2e5b6c5ff531735f304c7fff2cf42e35c50aff0e2284b27440",
+      "size": 41477
+    }
+  },
+  "schema": 1,
+  "trial_id": "vit-b16-lr3e-4"
+}
