@@ -1,0 +1,39 @@
+{
+  "config_sha256": "118bb5ceb3c68d652a1322b7eefe14fa34dedd72aced7f6620860b36fc9453ab",
+  "files": {
+    "chosen_ap_per_iou_threshold.png": {
+      "sha256": "2001e437d90a0cb4f07a54352517f64c2fda9bc6a55ea9cd12c62ed46ce0ddb5",
+      "size": 68441
+    },
+    "chosen_coco_metrics.json": {
+      "sha256": "d7afa0b027739f43fdd557b6a97330b35dcb4ae9142f5bbb608255190980ed5d",
+      "size": 3154
+    },
+    "chosen_setting.json": {
+      "sha256": "30d16df6fecf6f2e6ff0c0a0117cebcb275dead20ea62013b3cafdc296477182",
+      "size": 1300
+    },
+    "chosen_val_examples.png": {
+      "sha256": "fa8431a939fb788f0970921effa0273c0aef2eca79b87911c7b3ef7e6e601f01",
+      "size": 3198090
+    },
+    "instance_trials.csv": {
+      "sha256": "9c7acd3dd9da45d1edad07e6a8669c0e17e8dc32a3d1e786590d4b2c1fdf0c02",
+      "size": 2246
+    },
+    "table_2_3.csv": {
+      "sha256": "5bd21e2419160948d581ff8e1a7aec43275211d5ba434a34c8dc3eb77730e938",
+      "size": 901
+    },
+    "training_curves.png": {
+      "sha256": "2051f8ccad17acd86b026d4d03ffa33b9a3e33e7a5a743a37d73310cde2c012f",
+      "size": 357587
+    },
+    "val_ap_bars.png": {
+      "sha256": "5df1b75de9cb184e671d445f8cd9307727e97275bfed95df90225c7e766f04bd",
+      "size": 42876
+    }
+  },
+  "plan_sha256": "a9a52be70ec35555ebf4f0f879270822e82a3aedba0d5f261fa8231568e9fd32",
+  "schema": 1
+}

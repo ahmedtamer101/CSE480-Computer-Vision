@@ -1,0 +1,4 @@
+Trial,Learning rate,Status,Best epoch,Epochs run,VAL box AP (IoU 0.50),VAL box AP (IoU 0.50:0.95),VAL mask AP (IoU 0.50),VAL mask AP (IoU 0.50:0.95),Training time (s),"Inference time (ms per image, GPU forward, FP16)",Chosen setting,TEST box AP (IoU 0.50) (filled once at final evaluation),TEST box AP (IoU 0.50:0.95) (filled once at final evaluation),TEST mask AP (IoU 0.50) (filled once at final evaluation),TEST mask AP (IoU 0.50:0.95) (filled once at final evaluation)
+1,0.0025,completed,10,10,0.9898131501831698,0.8411125113888929,0.9897227102861672,0.7765484845107884,3819.049426713,48.40288596470975,yes,,,,
+2,0.005,completed,10,10,0.9900446079326551,0.8377699022234893,0.989864616268696,0.7729515864422217,3821.9641789669995,48.43302450408299,,,,,
+3,0.01,completed,10,10,0.9992458262219666,0.8349526924272521,0.9896213563661039,0.7729609295029359,3826.9806705449973,48.69467499181808,,,,,
