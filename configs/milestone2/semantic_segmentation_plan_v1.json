@@ -1,0 +1,23 @@
+{
+  "config_sha256": "8f073e50319ec2e72b02e2f0032850c1bc9e7f93b2a2653a7c8c829ec0f212d1",
+  "plan_sha256": "ccbb4403649916f693d4ea1a6036d1156aa5c586dd3407f6ae27f998fcbf3052",
+  "schema": 1,
+  "task": "semantic_segmentation",
+  "trials": [
+    {
+      "id": "seg-lr1e-4",
+      "index": 1,
+      "learning_rate": 0.0001
+    },
+    {
+      "id": "seg-lr3e-4",
+      "index": 2,
+      "learning_rate": 0.0003
+    },
+    {
+      "id": "seg-lr1e-3",
+      "index": 3,
+      "learning_rate": 0.001
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "task": "semantic_segmentation",
+  "version": "1.0.0",
+  "purpose": "Pre-registered settings of the semantic segmentation trials. Written before any segmentation training.",
+  "data": {
+    "splits_used": ["train", "val"],
+    "split_files": {"train": "splits/train_indices.npy", "val": "splits/val_indices.npy"},
+    "split_sizes": {"train": 2944, "val": 736},
+    "test_policy": "TEST is locked. No code of this task loads, predicts on or scores TEST. The chosen setting is evaluated on TEST once, at the final gate, by a separate later task.",
+    "exclusion_policy": {
+      "source": "configs/milestone2/phase1b_resolution_v2.json",
+      "anomaly_code": "empty_pet_foreground",
+      "decision_record": "docs/milestone2/SEGMENTATION_DECISIONS.md",
+      "status": "default decision; TA confirmation pending",
+      "rule": "Masks that are background at every pixel are removed before training and are not part of any metric."
+    },
+    "excluded_counts": {"train": 7, "val": 0, "test": 7},
+    "expected_eligible": {"train": 2937, "val": 736, "test": 3662},
+    "label_mapping": {
+      "raw_trimap_to_label": {"1": 0, "2": 1, "3": 2},
+      "class_names": ["pet", "background", "border"],
+      "other_values": "rejected"
+    }
+  },
+  "preprocessing": {
+    "size": [256, 256],
+    "image_interpolation": "bilinear",
+    "antialias": true,
+    "mask_interpolation": "nearest",
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "augmentation": {
+    "train": {
+      "horizontal_flip_probability": 0.5,
+      "flip_applies_to": "image and mask together",
+      "color_jitter": {"brightness": 0.1, "contrast": 0.1, "saturation": 0.1},
+      "color_jitter_applies_to": "image only"
+    },
+    "val": "none"
+  },
+  "model": {
+    "name": "unet-resnet34",
+    "encoder": "torchvision resnet34 without its average pool and fully connected layer",
+    "encoder_weights": "ResNet34_Weights.IMAGENET1K_V1",
+    "decoder": "written for this project: nearest-neighbour upsampling by 2, concatenation with the encoder skip connection, two 3x3 convolutions with BatchNorm and ReLU",
+    "decoder_channels": [256, 128, 64, 32, 16],
+    "head": "1x1 convolution to 3 classes",
+    "num_classes": 3,
+    "input_shape": [3, 256, 256],
+    "output_shape": [3, 256, 256],
+    "fine_tuning": "every layer is trained; none is frozen",
+    "decoder_initialization_seed": 42
+  },
+  "loss": {"name": "pixel-wise cross-entropy", "class_weights": null, "label_smoothing": 0.0, "dice_term": false,
+           "reduction": "mean over all pixels of a batch"},
+  "optimizer": {"name": "adamw", "weight_decay": 0.0001, "betas": [0.9, 0.999], "eps": 1e-08},
+  "schedule": {"name": "cosine_annealing", "t_max_epochs": 25, "minimum_learning_rate": 0.0,
+               "step": "once after every epoch with at least one successful update"},
+  "training": {
+    "batch_size": 16,
+    "max_epochs": 25,
+    "early_stopping": {"metric": "val_mean_iou", "patience": 5},
+    "seed": 42,
+    "precision": "fp16",
+    "num_workers": 0,
+    "train_order": "one seeded torch.Generator shuffles TRAIN; VAL keeps its original order",
+    "amp_grad_scaler": {"init_scale": 1.0, "growth_factor": 2.0, "backoff_factor": 0.5, "growth_interval": 2000}
+  },
+  "metrics": {
+    "confusion_matrix": "3 x 3 pixel counts over the whole split, rows = true class, columns = predicted class",
+    "per_class_iou": "TP / (TP + FP + FN) for each class",
+    "undefined_iou": "When TP + FP + FN = 0 (the class is neither present nor predicted) the IoU is undefined. It is stored as null, shown as NaN, and left out of the mean.",
+    "mean_iou": "Average of the defined per-class IoU values (normally all three classes)",
+    "pixel_accuracy": "Correct pixels / all pixels",
+    "training_time": "Sum of the TRAIN epoch times, excluding VAL, checkpoint saving and setup",
+    "inference_time": "Synchronized batched forward time on the GPU in FP16 (batch 16) per VAL image, excluding image loading, transfer and metrics"
+  },
+  "selection": {
+    "split": "val",
+    "within_trial": "Best epoch = highest VAL mean IoU, then highest VAL pixel accuracy, then the earlier epoch",
+    "early_stopping": "Stop after 5 epochs in a row without a better epoch, or after 25 epochs",
+    "across_trials": "Chosen setting = highest best-epoch VAL mean IoU, then highest VAL pixel accuracy, then the lower trial index",
+    "failed_trials": "A failed trial stays in the table and counts towards the three trials"
+  },
+  "examples": {
+    "fixed_val_positions": [0, 184, 368, 552],
+    "highest_border_share": 4,
+    "rule": "Chosen from ground-truth masks only, before looking at any prediction: four fixed VAL positions and the four VAL images with the largest share of border pixels"
+  },
+  "trials": [
+    {"index": 1, "id": "seg-lr1e-4", "learning_rate": 0.0001},
+    {"index": 2, "id": "seg-lr3e-4", "learning_rate": 0.0003},
+    {"index": 3, "id": "seg-lr1e-3", "learning_rate": 0.001}
+  ],
+  "plan_sha256": "ccbb4403649916f693d4ea1a6036d1156aa5c586dd3407f6ae27f998fcbf3052"
+}
