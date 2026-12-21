@@ -1,0 +1,52 @@
+{
+  "best_checkpoint_sha256": "ae63032f736fbd26f93af3b33451879e7e930eae7013e5cb1f2b9b7bb3391182",
+  "best_epoch": 11,
+  "best_weights_sha256": "61c7205aed209e6e31f374f824531a2fa7bb60e2270ed1f04bd28d4ca2ae876d",
+  "candidate": "search trial",
+  "candidates": 21,
+  "choice": "final",
+  "completion_sha256": "eed2b123ba4080eff59652bd6e3531accfed8c0059e4d6a75d08af0dfbaee2c4",
+  "epochs_run": 15,
+  "initial_trial": {
+    "completion_sha256": "a3428d5491db62fd70e6416bea130ddc739d3f64f47f6e1c31a577e22f7248a8",
+    "trial_id": "vit-b16-lr1e-4",
+    "val_accuracy": 0.9551630434782609,
+    "val_macro_f1": 0.9559141677163928
+  },
+  "original_setting_kept": false,
+  "outcome": "Search trial 13 beat the initial trial on VAL.",
+  "plan_sha256": "4cf4c203c416262ea0329595f6e81fa54d0c503322d1ff466a634c23bd9fdca7",
+  "schema": 1,
+  "searched_trial_status_counts": {
+    "completed": 20,
+    "failed": 0,
+    "incomplete": 0,
+    "missing": 0
+  },
+  "selection_rule": [
+    "highest VAL accuracy",
+    "highest VAL macro-F1",
+    "lowest trial index"
+  ],
+  "selection_sha256": "254a90d4d2c25d5253753d6dbff2c13dbb478d538aa8888ff8f8f54df4dca2e5",
+  "selection_split": "val",
+  "settings": {
+    "dropout": 0.0,
+    "effective_batch_size": 32,
+    "label_smoothing": 0.0,
+    "learning_rate": 0.000241,
+    "unfrozen_blocks": 4,
+    "weight_decay": 2.63e-05
+  },
+  "test_accuracy": null,
+  "test_macro_f1": null,
+  "test_note": "filled once at final evaluation",
+  "tie_note": "Trial 0 has the lowest index, so it wins exact ties. This is the conservative choice: the original setting is replaced only if a search trial is strictly better on VAL.",
+  "total_parameters": 85827109,
+  "trainable_parameters": 28381477,
+  "training_seconds": 700.8340236570002,
+  "trial_id": "search-13",
+  "trial_index": 13,
+  "val_accuracy": 0.9619565217391305,
+  "val_macro_f1": 0.9623740332497227
+}

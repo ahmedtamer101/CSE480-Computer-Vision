@@ -1,0 +1,51 @@
+{
+  "files": {
+    "all_trials_val_accuracy.png": {
+      "sha256": "5838bf06fb0b558da69ea2bfc73e4280fbd44cf81ad880045e59befd4c91dd73",
+      "size": 167117
+    },
+    "chosen_confusion_matrix.json": {
+      "sha256": "007b48595fc86b3c2d81011bf4084d57bf47d2a00ab022b570b7877e863ad2bf",
+      "size": 13623
+    },
+    "chosen_confusion_matrix.png": {
+      "sha256": "dd5a87d41cad583bf3354dddfa3a59488c1b0fda7ec4329c6a8b44a3f56772cf",
+      "size": 263482
+    },
+    "chosen_per_class.csv": {
+      "sha256": "627e69c5b2f9247e5de06cd932d602cffd1a1fc39118957641aebb0d9445d43e",
+      "size": 1851
+    },
+    "chosen_per_class_f1.png": {
+      "sha256": "50b7b3f087db64228b180d5eca83d024d95ee7b08c8e16b61f7618d301e28aaf",
+      "size": 129102
+    },
+    "chosen_setting.json": {
+      "sha256": "2aa4f9798cbdf33860aea1c0c86071f2acdd60d46455910165e0f9f16216de16",
+      "size": 1873
+    },
+    "chosen_trial_curves.png": {
+      "sha256": "9f68804f1fd7d065014f7741a5a0534e8615135a26e1fab6622844e7db9b3b4f",
+      "size": 149133
+    },
+    "search_trials.csv": {
+      "sha256": "eb069475f3cd0659c07c71ea6df7b4233238c0e1f76b42b21fe08cf0ccd43698",
+      "size": 10212
+    },
+    "table_2_4.csv": {
+      "sha256": "2191ca4bbe9076fa9f1abada20684195b6dd2b611336fe0c17692c648b1c907f",
+      "size": 2086
+    },
+    "trial_table.png": {
+      "sha256": "334a8bd1629fb7d1e1f28872109b6a2b0f1cd640966f4d632bf492d036fc771a",
+      "size": 288943
+    },
+    "val_accuracy_vs_hyperparameters.png": {
+      "sha256": "1676b182a5badd4a5be16e781a07db6672079300f6e042514f7ad0a7211d36d9",
+      "size": 163504
+    }
+  },
+  "plan_sha256": "4cf4c203c416262ea0329595f6e81fa54d0c503322d1ff466a634c23bd9fdca7",
+  "schema": 1,
+  "selection_sha256": "254a90d4d2c25d5253753d6dbff2c13dbb478d538aa8888ff8f8f54df4dca2e5"
+}
