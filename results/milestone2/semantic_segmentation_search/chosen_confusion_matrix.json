@@ -1,0 +1,27 @@
+{
+  "class_names": [
+    "pet",
+    "background",
+    "border"
+  ],
+  "epoch": 19,
+  "matrix": [
+    [
+      13464856,
+      89073,
+      617608
+    ],
+    [
+      72051,
+      27938808,
+      625875
+    ],
+    [
+      748495,
+      712851,
+      3964879
+    ]
+  ],
+  "orientation": "rows=true, columns=predicted, pixel counts",
+  "split": "val"
+}

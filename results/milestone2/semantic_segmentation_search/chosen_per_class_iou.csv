@@ -1,0 +1,4 @@
+class_id,class,val_iou
+0,pet,0.8981311002613847
+1,background,0.9490516857120321
+2,border,0.5944606570482546
