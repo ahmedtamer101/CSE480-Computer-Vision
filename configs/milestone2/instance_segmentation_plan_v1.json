@@ -1,0 +1,23 @@
+{
+  "config_sha256": "45979c1065b57004fc1678b81b8196c9d828f4b8a527d9842a043d7300dce2f9",
+  "plan_sha256": "a9a52be70ec35555ebf4f0f879270822e82a3aedba0d5f261fa8231568e9fd32",
+  "schema": 1,
+  "task": "instance_segmentation",
+  "trials": [
+    {
+      "id": "maskrcnn-lr2p5e-3",
+      "index": 1,
+      "learning_rate": 0.0025
+    },
+    {
+      "id": "maskrcnn-lr5e-3",
+      "index": 2,
+      "learning_rate": 0.005
+    },
+    {
+      "id": "maskrcnn-lr1e-2",
+      "index": 3,
+      "learning_rate": 0.01
+    }
+  ]
+}

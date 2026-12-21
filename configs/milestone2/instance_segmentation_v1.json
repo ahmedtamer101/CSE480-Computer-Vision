@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "task": "instance_segmentation",
+  "version": "1.0.0",
+  "purpose": "Pre-registered settings of the instance segmentation trials (Mask R-CNN). Written before any instance segmentation training.",
+  "data": {
+    "splits_used": ["train", "val"],
+    "split_files": {"train": "splits/train_indices.npy", "val": "splits/val_indices.npy"},
+    "split_sizes": {"train": 2944, "val": 736},
+    "test_policy": "TEST is locked. No code of this task loads, predicts on or scores TEST. The chosen setting is evaluated on TEST once, at the final gate, by a separate later task.",
+    "exclusion_policy": {
+      "source": "configs/milestone2/phase1b_resolution_v2.json",
+      "anomaly_code": "empty_pet_foreground",
+      "decision_record": "docs/milestone2/SEGMENTATION_DECISIONS.md",
+      "status": "default decision; TA confirmation pending",
+      "rule": "Masks that are background at every pixel have no pet instance. They are removed before training and are not part of any metric."
+    },
+    "excluded_counts": {"train": 7, "val": 0, "test": 7},
+    "expected_eligible": {"train": 2937, "val": 736, "test": 3662},
+    "targets": {
+      "instances_per_image": 1,
+      "raw_trimap_pet_value": 1,
+      "border_merged_into_mask": false,
+      "mask": "binary mask of the pixels whose raw trimap value is 1 (pet); background (2) and border (3) are 0",
+      "box": "tight box of the instance mask pixels",
+      "box_format": "[x_min, y_min, x_max, y_max] in pixels, x_max = last pet column + 1 and y_max = last pet row + 1, so the box covers every pet pixel and has a positive width and height",
+      "class_names": ["background", "pet"],
+      "pet_label": 1,
+      "area": "number of pet pixels",
+      "iscrowd": 0,
+      "empty_masks": "rejected with an error (the 14 empty masks are excluded before this step)",
+      "other_raw_values": "rejected"
+    }
+  },
+  "preprocessing": {
+    "dataset_output": "RGB image as float32 in [0, 1] at its original size; no resizing in the dataset",
+    "model_transform": "torchvision GeneralizedRCNNTransform inside Mask R-CNN: normalise with the ImageNet mean and standard deviation, then resize so that the shorter side is min_size, unless the longer side would exceed max_size",
+    "min_size": 512,
+    "max_size": 853,
+    "size_justification": "The PDF gives no image size for instance segmentation. The torchvision default (800 / 1333) was designed for COCO scenes with many small objects. Every image here contains one large pet, so a shorter side of 512 keeps enough detail while processing (512 / 800)^2 = 41% of the pixels of the default, which lowers T4 memory and time. max_size 853 keeps the default ratio 1333 / 800 for very elongated images.",
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "evaluation_resolution": "Predicted boxes and masks are mapped back to the original image size by Mask R-CNN before scoring, so AP is computed at the original resolution"
+  },
+  "augmentation": {
+    "train": {"horizontal_flip_probability": 0.5, "flip_applies_to": "image, mask and box together"},
+    "val": "none"
+  },
+  "model": {
+    "name": "maskrcnn-resnet50-fpn",
+    "builder": "torchvision MaskRCNN with a ResNet-50 FPN backbone (resnet_fpn_backbone, FrozenBatchNorm2d with eps 0 as in the COCO weights)",
+    "weights": "MaskRCNN_ResNet50_FPN_Weights.COCO_V1",
+    "weights_note": "COCO pretraining includes the categories cat and dog. This is disclosed in the report.",
+    "new_heads": "box predictor (FastRCNNPredictor, 1024 -> 2 classes) and mask predictor (MaskRCNNPredictor, 256 channels -> 2 classes) replace the 91-class COCO heads",
+    "num_classes": 2,
+    "trainable_backbone_layers": 5,
+    "fine_tuning": "every parameter is trained; the BatchNorm statistics of the backbone stay frozen (FrozenBatchNorm2d has no trainable parameters), as in the torchvision recipe",
+    "head_initialization_seed": 42,
+    "torchvision_defaults_kept": {"box_score_thresh": 0.05, "box_nms_thresh": 0.5, "box_detections_per_img": 100,
+                                  "rpn_batch_size_per_image": 256, "box_batch_size_per_image": 512,
+                                  "mask_threshold": 0.5}
+  },
+  "loss": {"name": "built-in Mask R-CNN multi-task loss",
+           "terms": ["loss_classifier", "loss_box_reg", "loss_mask", "loss_objectness", "loss_rpn_box_reg"],
+           "combination": "plain sum of the five terms, no weights"},
+  "optimizer": {"name": "sgd", "momentum": 0.9, "weight_decay": 0.0001, "nesterov": false},
+  "schedule": {"name": "cosine_annealing_per_epoch_with_linear_warmup", "t_max_epochs": 10, "minimum_learning_rate": 0.0,
+               "warmup_factor": 0.001, "warmup_max_iterations": 1000,
+               "rule": "lr(epoch) = base * 0.5 * (1 + cos(pi * (epoch - 1) / 10)); in epoch 1 only, multiplied by a factor that grows linearly from 0.001 to 1 over the first min(1000, iterations per epoch - 1) iterations (torchvision detection reference)"},
+  "training": {
+    "batch_size": 4,
+    "val_batch_size": 4,
+    "max_epochs": 10,
+    "early_stopping": {"metric": "val_mask_ap", "patience": 3},
+    "seed": 42,
+    "precision": "fp16",
+    "num_workers": 0,
+    "train_order": "one seeded torch.Generator shuffles TRAIN; VAL keeps its original order",
+    "amp_grad_scaler": {"init_scale": 1.0, "growth_factor": 2.0, "backoff_factor": 0.5, "growth_interval": 2000},
+    "batch_size_justification": "Measured locally on an RTX 3050 (6 GB) with the real model, random weights, FP16, min_size 512 and synthetic 375 x 500 images: peak allocated GPU memory 1.67 GB with batch 2, 2.79 GB with batch 4 and 5.10 GB with batch 8. A batch of portrait and landscape images is padded to the larger height and width, which can roughly double the memory, so batch 4 (about 5.6 GB in that worst case) leaves a wide margin on a 16 GB T4. Batch 8 was only 5% faster per image."
+  },
+  "metrics": {
+    "evaluator": "pycocotools COCOeval, iouType bbox and segm, one category (pet), maxDets 100, area range all",
+    "iou_thresholds": "0.50:0.05:0.95 (10 thresholds)",
+    "reported": {"box_ap": "box AP averaged over IoU 0.50 to 0.95", "box_ap50": "box AP at IoU 0.50",
+                 "mask_ap": "mask AP averaged over IoU 0.50 to 0.95", "mask_ap50": "mask AP at IoU 0.50"},
+    "predicted_masks": "Mask R-CNN mask probabilities above 0.5 at the original image size, encoded as COCO RLE",
+    "no_detections": "If a split has no detection at all, every AP is 0 (nothing was found)",
+    "training_time": "Sum of the TRAIN epoch times, excluding VAL, checkpoint saving and setup",
+    "inference_time": "Synchronized batched model forward on the GPU in FP16 per VAL image (batch val_batch_size), including Mask R-CNN's own resizing, normalisation and mask pasting; excluding image loading, transfer to the GPU, RLE encoding and COCO evaluation",
+    "validation_loss": "The built-in multi-task loss on VAL, computed in training mode without gradients and with a separate random-number state, so it does not change the training run"
+  },
+  "pet_iou_comparison": {
+    "purpose": "PDF: compare the pet-class IoU of the instance masks with the semantic model on the same TEST images. Built now, run only at the final gate.",
+    "instance_pet_mask": "union of the predicted instance masks (probability above 0.5) of every detection with score at least 0.5",
+    "score_threshold": 0.5,
+    "grid": "256 x 256, the evaluation grid of the semantic model: the instance union mask is resized with nearest-neighbour interpolation, and the ground truth is the semantic pet label (raw value 1) resized with nearest-neighbour",
+    "pooled_iou": "TP / (TP + FP + FN) with the pixel counts summed over all images (the same definition as the semantic per-class IoU)",
+    "per_image": "IoU of each image, for the examples and the per-image differences"
+  },
+  "selection": {
+    "split": "val",
+    "within_trial": "Best epoch = highest VAL mask AP (0.50:0.95), then highest VAL box AP (0.50:0.95), then the earlier epoch",
+    "early_stopping": "Stop after 3 epochs in a row without a better epoch, or after 10 epochs",
+    "across_trials": "Chosen setting = highest best-epoch VAL mask AP, then highest VAL box AP, then the lower trial index",
+    "failed_trials": "A failed trial stays in the table and counts towards the three trials"
+  },
+  "examples": {
+    "fixed_val_positions": [0, 184, 368, 552],
+    "smallest_pet_share": 2,
+    "score_threshold": 0.5,
+    "rule": "Chosen from ground-truth masks only, before looking at any prediction: four fixed VAL positions and the two VAL images whose pet covers the smallest share of the image"
+  },
+  "trials": [
+    {"index": 1, "id": "maskrcnn-lr2p5e-3", "learning_rate": 0.0025},
+    {"index": 2, "id": "maskrcnn-lr5e-3", "learning_rate": 0.005},
+    {"index": 3, "id": "maskrcnn-lr1e-2", "learning_rate": 0.01}
+  ],
+  "trials_justification": "Linear scaling of the torchvision reference (0.02 for 16 images per batch, i.e. 0.00125 per image) gives 0.005 for 4 images per batch. The trials take half, exactly and twice this value.",
+  "plan_sha256": "a9a52be70ec35555ebf4f0f879270822e82a3aedba0d5f261fa8231568e9fd32"
+}
