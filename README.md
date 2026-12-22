@@ -1,4 +1,45 @@
-# CSE480 Machine Vision — Milestone 1
+# CSE480 Machine Vision — Milestones 1 and 2
+
+Oxford-IIIT Pet: breed classification (37 breeds), semantic segmentation and instance segmentation, on the fixed Milestone 1 splits (TRAIN 2,944, VAL 736, TEST 3,669). Milestone 2 comes first below; the Milestone 1 material follows unchanged under [Milestone 1](#milestone-1).
+
+# Milestone 2 (advanced classification and segmentation)
+
+- **Report:** [report/CSE480_M2_Report_v2.pdf](report/CSE480_M2_Report_v2.pdf), the final version, organised by task, with cover page and table of contents. Source [report/report_m2_by_task.md](report/report_m2_by_task.md), built by [report/build_report_m2_by_task.py](report/build_report_m2_by_task.py); every number is traced in [report/REPORT_CHECK_v2.md](report/REPORT_CHECK_v2.md). The earlier layout with the same content and numbers, grouped by section type, is still tracked: [report/CSE480_M2_Report.pdf](report/CSE480_M2_Report.pdf) (source `report/report_m2.md`, check `report/REPORT_CHECK.md`). Build instructions: [report/README.md](report/README.md).
+- **Tables 2.1 to 2.4 and TEST figures:** [results/milestone2/final_test_evaluation/](results/milestone2/final_test_evaluation/) (`table_2_1.csv` to `table_2_4.csv`, `pet_iou_comparison.csv`, TEST confusion matrices and prediction examples).
+- **Figures:** [results/milestone2/figures/](results/milestone2/figures/) (architecture diagrams of every network, the accuracy-against-cost figure of both milestones, the K-NN cost row). VAL learning curves and confusion matrices are in [results/milestone2/classification/](results/milestone2/classification/), [classification_search/](results/milestone2/classification_search/), [semantic_segmentation_search/](results/milestone2/semantic_segmentation_search/) and [instance_segmentation_search/](results/milestone2/instance_segmentation_search/).
+- **Demo notebook:** [notebooks/milestone2/CSE480_M2_Demo_Table_2_4.ipynb](notebooks/milestone2/CSE480_M2_Demo_Table_2_4.ipynb) rebuilds Table 2.4 from the saved results. Open it from inside the repository and run all cells with a Python kernel that has Matplotlib: it runs on a CPU in seconds, needs no GPU and no network, and reads VAL results only (no TEST data).
+- **Colab notebooks used for training and final evaluation** (in `notebooks/milestone2/`): [classification experiments](notebooks/milestone2/CSE480_M2_Classification_Experiments.ipynb), [hyper-parameter search](notebooks/milestone2/CSE480_M2_Hyperparameter_Search.ipynb), [semantic segmentation](notebooks/milestone2/CSE480_M2_Semantic_Segmentation.ipynb), [instance segmentation](notebooks/milestone2/CSE480_M2_Instance_Segmentation.ipynb) and the one-time [final TEST evaluation](notebooks/milestone2/CSE480_M2_Final_Test_Evaluation.ipynb). Notebooks `CSE480_M2_01` to `CSE480_M2_05` and `CSE480_M2_Pretrained_Classification_Models` are the earlier data and environment checks.
+- **Results notes** (in `docs/milestone2/`): [final TEST results](docs/milestone2/PHASE_8_FINAL_TEST_RESULTS.md), [random search](docs/milestone2/PHASE_5_SEARCH_RESULTS.md), [semantic segmentation](docs/milestone2/PHASE_6_SEMANTIC_RESULTS.md), [instance segmentation](docs/milestone2/PHASE_7_INSTANCE_RESULTS.md) and the [segmentation decisions](docs/milestone2/SEGMENTATION_DECISIONS.md).
+- **Tests:** see [docs/milestone2/TESTING.md](docs/milestone2/TESTING.md) (Milestone 2 needs PyTorch, TorchVision and Matplotlib; the command above under Milestone 1 runs only the Milestone 1 tests).
+
+## Headline TEST results
+
+TEST was evaluated once per model, after all selection was finished on VAL.
+
+| Task | Model | TEST result |
+|---|---|---|
+| Classification (3,669 images) | ResNet-50 (`resnet50-lr1e-4`) | accuracy 0.922322, macro-F1 0.920977 |
+| | ViT-B/16 (`vit-b16-lr1e-4`) | accuracy 0.930226, macro-F1 0.929154 |
+| | EfficientNet-B0 (`efficientnet-b0-lr3e-4`) | accuracy 0.922595, macro-F1 0.921343 |
+| | ViT-B/16 tuned (`search-13`) | accuracy 0.940583, macro-F1 0.939865 |
+| | Milestone 1 K-NN (frozen ViT-B/16 features, cosine, K=9), reported in Milestone 1 | accuracy 0.905151, macro-F1 0.903743 |
+| Semantic segmentation (3,662 images) | U-Net, ResNet-34 encoder (`seg-lr1e-4`) | mean IoU 0.8114, pixel accuracy 0.9360 |
+| Instance segmentation (3,662 images) | Mask R-CNN ResNet-50-FPN (`maskrcnn-lr2p5e-3`) | mask AP 0.7648 (AP50 0.9882), box AP 0.8410 (AP50 0.9894) |
+
+Sources: [table_2_1.csv to table_2_4.csv](results/milestone2/final_test_evaluation/) and [PHASE_8_FINAL_TEST_RESULTS.md](docs/milestone2/PHASE_8_FINAL_TEST_RESULTS.md). The segmentation tasks exclude the 7 TEST masks that contain no pet pixel (see the report, Section 2).
+
+## Team
+
+Ahmed Tamer Abdelmomum (23P0345), Mohamed Haitham Salah (22P0156), Islam Amir Mahmoud (23P0348).
+
+AI assistance: Claude (Anthropic) was used as a coding and writing assistant; the full statement is in the report's Discussion and Individual contributions sections.
+
+## Tags
+
+- `m1-final`: Milestone 1 submission (unchanged).
+- `m2-final`: Milestone 2 submission (to be created).
+
+# Milestone 1
 
 Oxford-IIIT Pet classification with 2,944 TRAIN, 736 VAL and 3,669 official TEST images across 37 breeds. The comprehensive revision uses 2,216 handcrafted features including 48 GLCM values, a 768-D frozen ImageNet ViT-B/16 embedding, a 200-word SIFT bag of visual words and their 3,184-D concatenation. It uses fixed split indices, NumPy nearest neighbors, and TRAIN-only scaling, vocabulary fitting and feature selection.
 

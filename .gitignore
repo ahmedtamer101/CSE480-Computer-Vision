@@ -48,6 +48,9 @@ datasets/
 !results/milestone2/CSE480_M2_Phase7_Instance_Source_v1.zip
 !results/milestone2/CSE480_M2_Phase8_Final_Evaluation_Source_v1.zip
 
+# Milestone 2: report build by-products (intermediate HTML written by the report build scripts; the PDFs and Markdown sources stay tracked)
+report/*.html
+
 # Milestone 2: local scratch output
 results/milestone2/phase2-notebook-smoke-*/
 results/milestone2/pymp-*/
