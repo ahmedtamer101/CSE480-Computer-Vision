@@ -1,0 +1,169 @@
+{
+  "examples": {
+    "classification_count": 8,
+    "rule": "Smallest SHA-256(salt:image name) among the TEST image names (all 3,669 for classification, the 3,662 eligible ones for segmentation); chosen from names only",
+    "salt": "cse480-m2-final-test-examples-v1",
+    "segmentation_count": 6
+  },
+  "exclusion_rule": "The 7 all-background TEST masks are excluded from the segmentation and instance metrics. The semantic metrics are also reported on all 3,669 TEST images, from the same single pass.",
+  "experiments": {
+    "classification": {
+      "directory": "experiments/classification",
+      "plan": {
+        "file": "configs/milestone2/classification_experiments_v1.json",
+        "sha256": "ec2a06fa223e2381a15e5d8f40665614b751bc55d82cbd35a884c3c66e1066b4"
+      },
+      "registered_on_drive": {},
+      "selection_record": {
+        "file": "results/milestone2/classification/comparison/comparison.csv",
+        "sha256": "471261c890c391921def4192cdeb3e8a82db7610f1aee6032654d177522a6330"
+      },
+      "selection_rule": null,
+      "selection_rule_note": "VAL accuracy, then VAL macro-F1, then manifest order (experiment_results.comparison)"
+    },
+    "classification_search": {
+      "directory": "experiments/classification_search",
+      "plan": {
+        "file": "configs/milestone2/classification_search_plan_v1.json",
+        "sha256": "4cf4c203c416262ea0329595f6e81fa54d0c503322d1ff466a634c23bd9fdca7"
+      },
+      "registered_on_drive": {
+        "registered_plan.json": "configs/milestone2/classification_search_plan_v1.json",
+        "registered_selection.json": "configs/milestone2/classification_search_selection_v1.json"
+      },
+      "selection_record": {
+        "file": "results/milestone2/classification_search/chosen_setting.json",
+        "sha256": "2aa4f9798cbdf33860aea1c0c86071f2acdd60d46455910165e0f9f16216de16"
+      },
+      "selection_rule": {
+        "file": "configs/milestone2/classification_search_selection_v1.json",
+        "sha256": "254a90d4d2c25d5253753d6dbff2c13dbb478d538aa8888ff8f8f54df4dca2e5"
+      }
+    },
+    "instance_segmentation": {
+      "directory": "experiments/instance_segmentation",
+      "plan": {
+        "file": "configs/milestone2/instance_segmentation_plan_v1.json",
+        "sha256": "a9a52be70ec35555ebf4f0f879270822e82a3aedba0d5f261fa8231568e9fd32"
+      },
+      "registered_on_drive": {
+        "registered_config.json": "configs/milestone2/instance_segmentation_v1.json",
+        "registered_plan.json": "configs/milestone2/instance_segmentation_plan_v1.json"
+      },
+      "selection_record": {
+        "file": "results/milestone2/instance_segmentation_search/chosen_setting.json",
+        "sha256": "30d16df6fecf6f2e6ff0c0a0117cebcb275dead20ea62013b3cafdc296477182"
+      },
+      "selection_rule": null,
+      "selection_rule_note": "Part of the registered configuration, which the plan hash covers"
+    },
+    "semantic_segmentation": {
+      "directory": "experiments/semantic_segmentation",
+      "plan": {
+        "file": "configs/milestone2/semantic_segmentation_plan_v1.json",
+        "sha256": "ccbb4403649916f693d4ea1a6036d1156aa5c586dd3407f6ae27f998fcbf3052"
+      },
+      "registered_on_drive": {
+        "registered_config.json": "configs/milestone2/semantic_segmentation_v1.json",
+        "registered_plan.json": "configs/milestone2/semantic_segmentation_plan_v1.json"
+      },
+      "selection_record": {
+        "file": "results/milestone2/semantic_segmentation_search/chosen_setting.json",
+        "sha256": "231103127516ee19b8e2b817626859b39764f699e15e9ae57da22212a56bc2bf"
+      },
+      "selection_rule": null,
+      "selection_rule_note": "Part of the registered configuration, which the plan hash covers"
+    }
+  },
+  "models": [
+    {
+      "architecture": "resnet50",
+      "batch_size": 16,
+      "best_weights_bytes": 94656181,
+      "best_weights_sha256": "d50015303731b281106890935eaaed6fcb390cfbdbc5987a368e438e0492aa4c",
+      "completion_sha256": "462d299fa5abae1c5bf9083bf202fa192693ed1c36b01278a8b2404cab71e99a",
+      "experiment": "classification",
+      "id": "resnet50-lr1e-4",
+      "label": "ResNet-50",
+      "precision": "fp16",
+      "table": "2.1",
+      "task": "classification"
+    },
+    {
+      "architecture": "vit_b_16",
+      "batch_size": 16,
+      "best_weights_bytes": 343371293,
+      "best_weights_sha256": "3aae819b8a423070195f6b1a98eea08f937086742a93676cc218c561046a60b0",
+      "completion_sha256": "a3428d5491db62fd70e6416bea130ddc739d3f64f47f6e1c31a577e22f7248a8",
+      "experiment": "classification",
+      "id": "vit-b16-lr1e-4",
+      "label": "ViT-B/16",
+      "precision": "fp16",
+      "table": "2.1",
+      "task": "classification"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "batch_size": 16,
+      "best_weights_bytes": 16522765,
+      "best_weights_sha256": "ae54ec94461b3a1cc86fcd5f555872803d14a28f46ec1d5b381343afbf380d4b",
+      "completion_sha256": "ecfd9e0fac3b6e44ec25b543cb53f12949ce650722c8c76797497d79fb50eae4",
+      "experiment": "classification",
+      "id": "efficientnet-b0-lr3e-4",
+      "label": "EfficientNet-B0",
+      "precision": "fp16",
+      "table": "2.1",
+      "task": "classification"
+    },
+    {
+      "architecture": "vit_b_16",
+      "batch_size": 16,
+      "best_weights_sha256": "61c7205aed209e6e31f374f824531a2fa7bb60e2270ed1f04bd28d4ca2ae876d",
+      "completion_sha256": "eed2b123ba4080eff59652bd6e3531accfed8c0059e4d6a75d08af0dfbaee2c4",
+      "experiment": "classification_search",
+      "id": "search-13",
+      "label": "ViT-B/16 (tuned)",
+      "precision": "fp16",
+      "table": "2.4",
+      "task": "classification"
+    },
+    {
+      "batch_size": 16,
+      "best_weights_sha256": "0653af785d8d086ff076d58212401f1f1e9a8df2299e98bd18e8cb3e7f6c7e7a",
+      "completion_sha256": "918b418c9059787332fe1e8a77b165622cbf47ba76d3ee80baee61fbadafe48a",
+      "experiment": "semantic_segmentation",
+      "id": "seg-lr1e-4",
+      "label": "U-Net (ResNet-34 encoder)",
+      "precision": "fp16",
+      "table": "2.2",
+      "task": "semantic_segmentation"
+    },
+    {
+      "batch_size": 4,
+      "best_weights_sha256": "5a0969ac38662ef122144d7cccc7f5ba104f5fa121a0bd9f99d2cd5b82995cf5",
+      "completion_sha256": "a10ebfdefa2ed8de14d7773303b8ac915889882ec81b599500d96fb2c38a9af7",
+      "experiment": "instance_segmentation",
+      "id": "maskrcnn-lr2p5e-3",
+      "label": "Mask R-CNN (ResNet-50 FPN)",
+      "precision": "fp16",
+      "table": "2.3",
+      "task": "instance_segmentation",
+      "union_score_threshold": 0.5
+    }
+  ],
+  "pet_iou_comparison": {
+    "grid": [
+      256,
+      256
+    ],
+    "id": "pet-iou-comparison",
+    "rule": "Same 3,662 TEST images. Ground truth = the semantic TEST mask label 'pet' (raw trimap value 1, resized to 256 x 256 with nearest-neighbour). Semantic prediction = argmax label 'pet' at 256 x 256. Instance prediction = union of the masks (probability > 0.5) of every detection with score >= 0.5 at the original size, resized to 256 x 256 with nearest-neighbour."
+  },
+  "purpose": "One-time TEST evaluation of the models chosen on VAL for the Milestone 2 tables. Registered before any TEST image is read.",
+  "schema": 1,
+  "test_split": {
+    "all_images": 3669,
+    "excluded_all_background": 7,
+    "segmentation_eligible": 3662
+  }
+}
