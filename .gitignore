@@ -46,6 +46,7 @@ datasets/
 !results/milestone2/CSE480_M2_Phase5_Search_Source_v2.zip
 !results/milestone2/CSE480_M2_Phase6_Semantic_Source_v1.zip
 !results/milestone2/CSE480_M2_Phase7_Instance_Source_v1.zip
+!results/milestone2/CSE480_M2_Phase8_Final_Evaluation_Source_v1.zip
 
 # Milestone 2: local scratch output
 results/milestone2/phase2-notebook-smoke-*/
