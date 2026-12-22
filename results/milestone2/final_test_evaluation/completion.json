@@ -1,0 +1,73 @@
+{
+  "files": {
+    "pet_iou_comparison.csv": {
+      "sha256": "0229554482c31c10f867076c3e8097f6c3d3e2357a03f5814d790fda8e25746d",
+      "size": 751
+    },
+    "sources.json": {
+      "sha256": "24ce9fb85de3c2ca6b155906ce11a3b63a3a867747915b8abb03840e2d1eaad4",
+      "size": 742
+    },
+    "table_2_1.csv": {
+      "sha256": "48a6a7b020fe145f210c1e04192ea59e16212676796f7392a4612089051a0482",
+      "size": 3058
+    },
+    "table_2_2.csv": {
+      "sha256": "3ef0b389a6c7a5bcff8e551912f96cf0f008c7d50bb4095a100cb0cc012baa07",
+      "size": 1233
+    },
+    "table_2_3.csv": {
+      "sha256": "9fc1cf82a8bcfe3f5627ef7e543f7d57df18f77a87e521c7673d3e783f9e9100",
+      "size": 1049
+    },
+    "table_2_4.csv": {
+      "sha256": "04f7e0abe325afecdd7865ea5c122492dac9b5daa30ca63d38f858af4b873545",
+      "size": 3606
+    },
+    "test_confusion_efficientnet-b0-lr3e-4.png": {
+      "sha256": "ae0e7f844328d88ad69e2cf9df3eb01045888a8b4048a2104d3c9755ab5e0f24",
+      "size": 220693
+    },
+    "test_confusion_resnet50-lr1e-4.png": {
+      "sha256": "2bd8f37cbb2ef29d7e77af979148f51ab3011b596f2b301c823fc5e4b40693fb",
+      "size": 218814
+    },
+    "test_confusion_search-13.png": {
+      "sha256": "e42149b87983afbe002d4cc2616e80aee17ffa5a25ee57c1697795f5816e457b",
+      "size": 219734
+    },
+    "test_confusion_vit-b16-lr1e-4.png": {
+      "sha256": "4d61bdbb26b72f20dc1743768fd315b7a9272d5cae490e3e62114f60bac9f1a7",
+      "size": 218539
+    },
+    "test_examples_efficientnet-b0-lr3e-4.png": {
+      "sha256": "28418ae571d1a6978793505f8864d90ecb81e11b58d5e6f43c87b3b45c682e00",
+      "size": 2647963
+    },
+    "test_examples_resnet50-lr1e-4.png": {
+      "sha256": "dc534d6e986e274c98a86f413f9ef434c4932650fec7c992b29c3301e8d11ef1",
+      "size": 2648206
+    },
+    "test_examples_search-13.png": {
+      "sha256": "37ec0436c46b365b25908b2898830f7fc3464eed47d6634acfddb525ff17e75b",
+      "size": 2648473
+    },
+    "test_examples_vit-b16-lr1e-4.png": {
+      "sha256": "f56b5a44e4589fca84eda6fe888c5583d7df4606137fda50035f16c24a001921",
+      "size": 2647550
+    },
+    "test_per_class_iou.png": {
+      "sha256": "3165ad23c47ce88b96275aa7ea13ec7882bf3ea4188e54fac1be6afe35d68517",
+      "size": 45622
+    },
+    "test_pet_iou_comparison.png": {
+      "sha256": "9974e389ee2c220c5b649fddbb058d3b4c218aa2d3ecd43840daba261e14702d",
+      "size": 3664370
+    },
+    "test_semantic_examples.png": {
+      "sha256": "b967606432edc54d67f3276025712daf4edd4354d8d4aaebff3f18821df28405",
+      "size": 2441695
+    }
+  },
+  "schema": 1
+}
