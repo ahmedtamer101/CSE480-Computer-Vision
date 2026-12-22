@@ -1,0 +1,13 @@
+quantity,value,unit,scope,hardware,source
+VAL accuracy,0.9252717391304348,fraction,"VAL, 736 images",,results/milestone1_comprehensive_v3/knn_grid_val.csv
+VAL macro-F1,0.9251010235443834,fraction,"VAL, 736 images",,results/milestone1_comprehensive_v3/knn_grid_val.csv
+Feature extraction time,11.614135869565219,ms per image,"VAL: total extraction seconds / 736 images; batched ViT-B/16 forward with input processing and transfer inside the measured loop (Milestone 1 report, Table 1.5a)","Tesla T4 GPU, batch 16, torch 2.14.1+cu130",features/vit_extraction_times.json
+K-NN search time (cached features),0.23173260869359932,ms per image,"K-NN prediction per VAL image on cached feature vectors (distances and vote), CPU, batch 128, 1 BLAS thread; excludes feature extraction and neighbour setup","Windows-11-10.0.26300-SP0 / Intel64 Family 6 Model 183 Stepping 1, GenuineIntel; numpy 2.5.5, python 3.14.7; batch 128, 1 BLAS thread",results/milestone1_comprehensive_v3/knn_grid_val.csv
+End-to-end prediction time,11.845868478258819,ms per image,"sum of the two rows above, measured separately on different hardware; not one timed run","Tesla T4 GPU, batch 16, torch 2.14.1+cu130 + CPU",features/vit_extraction_times.json + results/milestone1_comprehensive_v3/knn_grid_val.csv
+Neighbour setup time,0.013325100000656676,s,"one-off setup on the cached TRAIN features (2,944 vectors)","Windows-11-10.0.26300-SP0 / Intel64 Family 6 Model 183 Stepping 1, GenuineIntel; numpy 2.5.5, python 3.14.7; batch 128, 1 BLAS thread",results/milestone1_comprehensive_v3/knn_grid_val.csv
+TRAIN feature extraction time,31.767704,s,"one pass over 2,944 TRAIN images; this replaces training (no weights are learned)","Tesla T4 GPU, batch 16, torch 2.14.1+cu130",features/vit_extraction_times.json
+Parameters of the frozen backbone,85798656,parameters,counted from torchvision vit_b_16 with the head replaced by Identity; none is trained,,model code
+Trainable parameters,0,parameters,K-NN learns no weights,,model code
+Backbone weights in float32,343194624,bytes,"4 bytes x parameters, computed; not a measured file size",,model code
+Stored TRAIN feature matrix,9043968,bytes,"2944 x 768 float32 array, the K-NN memory",,features/X_train_vit.npy
+Peak process memory of the K-NN worker,252108800,bytes,resident set of the VAL worker; may include imports and inputs,"Windows-11-10.0.26300-SP0 / Intel64 Family 6 Model 183 Stepping 1, GenuineIntel; numpy 2.5.5, python 3.14.7; batch 128, 1 BLAS thread",results/milestone1_comprehensive_v3/cost_memory.csv
