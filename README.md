@@ -1,4 +1,4 @@
-# CSE480 Machine Vision — Milestones 1 and 2
+# CSE480 Computer Vision — Milestones 1 and 2
 
 Oxford-IIIT Pet: breed classification (37 breeds), semantic segmentation and instance segmentation, on the fixed Milestone 1 splits (TRAIN 2,944, VAL 736, TEST 3,669). Milestone 2 comes first below; the Milestone 1 material follows unchanged under [Milestone 1](#milestone-1).
 
@@ -31,14 +31,14 @@ Sources: [table_2_1.csv to table_2_4.csv](results/milestone2/final_test_evaluati
 
 ## Team
 
-Ahmed Tamer Abdelmomum (23P0345), Mohamed Haitham Salah (22P0156), Islam Amir Mahmoud (23P0348).
+Ahmed Tamer Abdelmonem (23P0345), Mohamed Haitham Salah (22P0156), Islam Amir Mahmoud (23P0348).
 
-AI assistance: Claude (Anthropic) was used as a coding and writing assistant; the full statement is in the report's Discussion and Individual contributions sections.
+
 
 ## Tags
 
 - `m1-final`: Milestone 1 submission (unchanged).
-- `m2-final`: Milestone 2 submission (to be created).
+- `m2-final`: Milestone 2 submission (created).
 
 # Milestone 1
 
